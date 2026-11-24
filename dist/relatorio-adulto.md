@@ -1,16 +1,16 @@
 # Conteudo Adulto
 
-Rodada de 2026-11-23.
+Rodada de 2026-11-24.
 
-**Publicado:** 113,401 regras (-5,716 desde a rodada anterior).
+**Publicado:** 113,273 regras (-128 desde a rodada anterior).
 
 ## Fontes
 
 | fonte | dominios | descartadas | papel |
 |---|---:|---:|---|
 | blocklistproject-porn | 953,393 | 0 | observacao |
-| hagezi-nsfw | 81,546 | 0 | publicada |
-| oisd-nsfw | 498,637 | 4 | observacao |
+| hagezi-nsfw | 81,409 | 0 | publicada |
+| oisd-nsfw | 499,865 | 4 | observacao |
 | stevenblack-porn-only | 76,811 | 0 | publicada |
 
 ## Compactacao
@@ -21,4 +21,5 @@ Rodada de 2026-11-23.
 
 Continuam valendo; se quiser enxugar proprias/, pode aposentar.
 
+- `fatalfans.com`
 - `fatalmodel.com`
