@@ -1,11 +1,11 @@
 ! Title: Conteudo Adulto
 ! Description: Lista consolidada de conteudo adulto: fontes publicas curadas + dominios observados no query log do AdGuard Home.
 ! Homepage: https://github.com/wverdi/blocklist
-! Last modified: 2026-11-29
+! Last modified: 2026-11-30
 ! Expires: 1 day
 ! License: GPL-3.0
 !
-! Regras: 132413
+! Regras: 132566
 ! Gerado automaticamente - nao edite este arquivo a mao.
 ! Bloqueios manuais ficam em proprias/, excecoes em proprias/*-excecoes.txt.
 !
@@ -70,6 +70,7 @@
 ||0202014.xyz^
 ||020t.cn^
 ||021sex.net^
+||026tousatu.com^
 ||027cutie.com^
 ||02gfw301cdn.site^
 ||02xn.com^
@@ -87,7 +88,9 @@
 ||03sex.co.il^
 ||041hh.com^
 ||042l.com^
+||048x.com^
 ||0513xpjw.com^
+||0596eh.com^
 ||06666.no^
 ||069porn.com^
 ||072project.com^
@@ -201,7 +204,6 @@
 ||101boyvideos.com^
 ||101date.com^
 ||101gaytwinks.com^
-||101girls.site^
 ||101hentai.com^
 ||101hotguys.com^
 ||101japanese.com^
@@ -309,7 +311,6 @@
 ||123fetiche.com^
 ||123gayporn.com^
 ||123love.fr^
-||123neukdating.nl^
 ||123orgasme.com^
 ||123porn.lol^
 ||123porno.org^
@@ -343,7 +344,6 @@
 ||12xhardcore.com^
 ||12xxxbluefilm.co.uk^
 ||1300escorts.net.au^
-||1314sextoy.com^
 ||131dh.buzz^
 ||131dh.com^
 ||131dh.mom^
@@ -512,7 +512,6 @@
 ||18chinaxxx.shop^
 ||18chineseporn.click^
 ||18chinesepornclips.click^
-||18chinesepornvideo.live^
 ||18chinesesex.click^
 ||18closeup.com^
 ||18closeup.net^
@@ -579,6 +578,7 @@
 ||18japanxxx.shop^
 ||18japanxxxx.shop^
 ||18jav.tv^
+||18javtv.casa^
 ||18jkk.net^
 ||18jtv.com^
 ||18kami.com^
@@ -606,6 +606,7 @@
 ||18mh.cc^
 ||18mh.net^
 ||18mh.org^
+||18mmx16mmgay.click^
 ||18mne.com^
 ||18moviesonline.org^
 ||18nakedboys.com^
@@ -1217,6 +1218,7 @@
 ||24sexmovies.com^
 ||24sn.cc^
 ||24sobre7.com^
+||24tube.me^
 ||24video-porn.xyz^
 ||24video.club^
 ||24video.online^
@@ -1431,6 +1433,7 @@
 ||321cuckold.com^
 ||321sexchat.com^
 ||321sexchat.org^
+||321sexchat.top^
 ||321tube.com^
 ||321webcams.com^
 ||327749994as.cn^
@@ -1459,6 +1462,7 @@
 ||35p-cheap-phone-sex.com^
 ||35porn.net^
 ||35sex.com^
+||35xxxbluefilm.co.uk^
 ||35xxxv.lyrics.one^
 ||360-porno.nl^
 ||3600000.xyz^
@@ -1489,7 +1493,6 @@
 ||365porno.com^
 ||365porno.name^
 ||365porno.org^
-||365porno.pro^
 ||365porno.sbs^
 ||365porno.world^
 ||365porno.xyz^
@@ -1569,11 +1572,11 @@
 ||3dcartoonporn.net^
 ||3dcartoons.net^
 ||3dcentaurporn.com^
+||3dcomix.net^
 ||3dcomixsex.com^
 ||3ddaughter.club^
 ||3derotica.plus^
 ||3deroticpics.com^
-||3devilattack.net^
 ||3dfamilyporngames.com^
 ||3dfetishgames.eu^
 ||3dfuckhouse.com^
@@ -1585,7 +1588,6 @@
 ||3dhentai.club^
 ||3dhentai.co^
 ||3dhentai.it.com^
-||3dhentai.porn^
 ||3dhentai.tube^
 ||3dhentai.tv^
 ||3dhentaihaven.com^
@@ -1657,6 +1659,7 @@
 ||3dxxxfaps.com^
 ||3dxxxtoonporn.com^
 ||3dzoo.xyz^
+||3gaytube.com^
 ||3girls1funnel.com^
 ||3go.it^
 ||3gp-porn.su^
@@ -2000,13 +2003,13 @@
 ||4kwm.buzz^
 ||4kxnxx.com^
 ||4kxxxfilms.com^
-||4kxxxhd.com^
 ||4kxxxhub.com^
 ||4kxxxporn.com^
 ||4kxxxvideo.cc^
 ||4kyespornplease.com^
 ||4lakewood.com^
 ||4len.info^
+||4love.blog^
 ||4love.ro^
 ||4m0r.com^
 ||4nbusinessexpos.biz^
@@ -2560,6 +2563,7 @@
 ||7feel.net^
 ||7fuckxxx.com^
 ||7he.top^
+||7infi.com^
 ||7koz.com^
 ||7lwg.com^
 ||7maoaq.com^
@@ -2582,7 +2586,6 @@
 ||7starhd.dating^
 ||7sttarhd.org^
 ||7tanhua.com^
-||7tb.cc^
 ||7tv008.com^
 ||7tv066.com^
 ||7tv095.com^
@@ -2678,7 +2681,6 @@
 ||88porn.mom^
 ||88porn.online^
 ||88porn.org^
-||88pron.bond^
 ||88q33.com^
 ||88square.com^
 ||88t38.com^
@@ -2700,6 +2702,7 @@
 ||8gw8.net^
 ||8h01.com^
 ||8hentai.net^
+||8jzwtxt.com^
 ||8kcash.com^
 ||8kcosplay.com^
 ||8kfreeporn.com^
@@ -2742,6 +2745,7 @@
 ||8teen.us^
 ||8teenbay.net^
 ||8teenboy.com^
+||8teengayboy.com^
 ||8teenhub.com^
 ||8teenstars.com^
 ||8teenxxx.com^
@@ -2802,6 +2806,7 @@
 ||91guochankanpianw3.cn^
 ||91he.cn^
 ||91heiliao.sbs^
+||91heisi.top^
 ||91hubs.com^
 ||91hubw.com^
 ||91icg.com^
@@ -2843,7 +2848,9 @@
 ||91porna84.com^
 ||91pornapp.com^
 ||91pornav.com^
+||91pornaw.xyz^
 ||91pornd.com^
+||91pornduanju-go.com^
 ||91pornfree608.jinmamedia.com^
 ||91pornhub.eu.cc^
 ||91pornhubsite.com^
@@ -2854,13 +2861,13 @@
 ||91pornweb.com^
 ||91porny.com^
 ||91porny.life^
-||91pornyw.wiki^
 ||91quanji.com^
 ||91rb.com^
 ||91rb.net^
 ||91rb01.com^
 ||91rb99.com^
 ||91selfie.com^
+||91selfie.top^
 ||91sess.com^
 ||91sextube.com^
 ||91short.com^
@@ -2869,6 +2876,7 @@
 ||91sos.com^
 ||91spx.com^
 ||91syx.buzz^
+||91tanhuahd.top^
 ||91torture.com^
 ||91tulu.com^
 ||91wm.buzz^
@@ -2892,7 +2900,6 @@
 ||9453dz.com^
 ||9453fs.com^
 ||9453jo.com^
-||9453xx.com^
 ||94baxa.com^
 ||94ero.com^
 ||94hg.cc^
@@ -3015,7 +3022,6 @@
 ||9xmovie.lat^
 ||9xmovie.org^
 ||9xmovie.promo^
-||9xmovie.spa^
 ||9xmovies.cologne^
 ||9xmovies.exposed^
 ||9xmovies.fit^
@@ -3025,7 +3031,6 @@
 ||9xmovies.shiksha^
 ||9xmovies.work^
 ||9xvideo.net^
-||9xxx.net^
 ||9xxxbluefilm.co.uk^
 ||9y3d.com^
 ||9yaohanman.com^
@@ -3043,6 +3048,7 @@
 ||a-mega.biz^
 ||a-moe.com^
 ||a-one-tokyo.com^
+||a-shemaletube.com^
 ||a-side.com^
 ||a-table.paris^
 ||a-tribute-to.com^
@@ -3084,7 +3090,6 @@
 ||a72h28.com^
 ||a7km.cn^
 ||a7lamsr.lol^
-||a9e.net^
 ||aa3xx4.com^
 ||aa77uakk.com^
 ||aa77yyy.com^
@@ -3291,7 +3296,6 @@
 ||abmilf.net^
 ||abmwmw.blogspot.com^
 ||abnormalextreme.com^
-||abnys.com^
 ||abootyful.com^
 ||abootyful.xyz^
 ||abortionisnotlove.com^
@@ -3309,6 +3313,12 @@
 ||aboutsexxx.com^
 ||aboutsexyteen.com^
 ||abouttwinks.com^
+||abovea0abuse.cn^
+||abovea0aim.cn^
+||abovea0approach.cn^
+||abovea0assist.cn^
+||abovea0associate.cn^
+||abovea0assume.cn^
 ||aboyfriendai.com^
 ||aboylovegarden4.blogspot.com^
 ||abozeb.click^
@@ -3395,8 +3405,6 @@
 ||access.rachelaziani.com^
 ||accessmatures.com^
 ||accessoires-bdsm.com^
-||accesstoporn.com^
-||accesstoxxx.com^
 ||accicargoagentedecargayaduanas.online^
 ||accidentalgangbang.com^
 ||accompagnamento-focoso.com^
@@ -3545,8 +3553,8 @@
 ||adanademirsporkulubu.com^
 ||adanaescort.club^
 ||adanaescort.com^
+||adanaescort.mom^
 ||adanaescortaleyna.com^
-||adanaescortelit.com^
 ||adanaescortgercek.com^
 ||adanaescortgo.com^
 ||adanaescorthot2.com^
@@ -3556,6 +3564,7 @@
 ||adanaescortsbayan.com^
 ||adanaescortsude.com^
 ||adanaescortsudenaz.com^
+||adanaescorttr.info^
 ||adanaescortxvip.com^
 ||adanagercekescort.com^
 ||adanagranit.com^
@@ -3736,7 +3745,6 @@
 ||adult-dating-ads.com^
 ||adult-dating-apps.com^
 ||adult-dating-sites.net^
-||adult-dating.net^
 ||adult-deep-fakes.ru^
 ||adult-doctor.com^
 ||adult-doujin-game.com^
@@ -3911,7 +3919,6 @@
 ||adultbox.hu^
 ||adultbox.info^
 ||adultbox.net^
-||adultbull.com^
 ||adultbusiness.live^
 ||adultcam.name^
 ||adultcam.net^
@@ -3993,6 +4000,7 @@
 ||adultcomixxx.net^
 ||adultcommercial.net^
 ||adultconfessions.com^
+||adultcontent.world^
 ||adultcontentforyou.pages.dev^
 ||adultcosplay.pro^
 ||adultcoven.com^
@@ -4091,7 +4099,6 @@
 ||adultfriendfinder.co.uk^
 ||adultfriendfinder.com^
 ||adultfriendfinder.onl^
-||adultfriendfinderevents.com^
 ||adultfriendfinders.com^
 ||adultfriendfinders.net^
 ||adultfriendfinders.us^
@@ -4218,6 +4225,7 @@
 ||adultluxury.tv^
 ||adultm3u.com^
 ||adultmagazine.net^
+||adultmagazines.net^
 ||adultmagazinespdf.com^
 ||adultmagazineworld.co.uk^
 ||adultmagz.com^
@@ -4258,6 +4266,7 @@
 ||adultocitas.com^
 ||adultoffers.co^
 ||adultoffline.com^
+||adultomegle.online^
 ||adultonlinechat.net^
 ||adultonlinegame.net^
 ||adultonlineplay.net^
@@ -4281,6 +4290,7 @@
 ||adultphonesex.us^
 ||adultphotoset.com^
 ||adultphotosets.best^
+||adultpicklist.com^
 ||adultpixie.com^
 ||adultplace.top^
 ||adultplay.newgrounds.com^
@@ -4491,6 +4501,7 @@
 ||adultvibesuae.com^
 ||adultvibetube.com^
 ||adultvideo.info^
+||adultvideocall.online^
 ||adultvideocdn.com^
 ||adultvideochat.com^
 ||adultvideochat.online^
@@ -4500,6 +4511,7 @@
 ||adultvideonews.com^
 ||adultvideos.co^
 ||adultvideos.com^
+||adultvideos18.top^
 ||adultvideoscript.com^
 ||adultvideosdrcsyr.blogspot.com^
 ||adultvideosfree.com^
@@ -4562,6 +4574,7 @@
 ||adultxxx.asia^
 ||adultxxx.cc^
 ||adultxxx.gr^
+||adultxxx.info^
 ||adultxxxarea.com^
 ||adultxxxclips.com^
 ||adultxxxclips.net^
@@ -4769,6 +4782,7 @@
 ||agavatube.mobi^
 ||agayapidekorasyon.com^
 ||agayboy.com^
+||agaydk.boats^
 ||agaymanandastraightwomenwalkintoyourbedrooms.com^
 ||agaysex.com^
 ||agcbokep.my.id^
@@ -4920,7 +4934,6 @@
 ||ahporntube.com^
 ||ahraribeauty.com^
 ||ahri-gallery.com^
-||ahri-hentai.com^
 ||ahri8-2025-10-01-yhhmc.monster^
 ||ahri8-2025-12-31-c.monster^
 ||ahsexfilme.com^
@@ -4981,7 +4994,14 @@
 ||ai-porno.top^
 ||ai-pornzone.com^
 ||ai-sex-chat.net^
+||ai-sex-video-generator.app^
+||ai-sex-video-generator.cc^
+||ai-sex-video-generator.com^
+||ai-sex-video-generator.ink^
+||ai-sex-video-generator.life^
 ||ai-sex-video-generator.online^
+||ai-sex-video-generator.org^
+||ai-sex-video-generator.video^
 ||ai-sexting.pro^
 ||ai-solutionsexpert.com^
 ||ai-stories.org^
@@ -5001,6 +5021,7 @@
 ||aibbwi.online^
 ||aibdsm.chat^
 ||aibeautysupplies.com^
+||aibimov.cc^
 ||aiboobs.net^
 ||aibooru.download^
 ||aibooru.online^
@@ -5019,6 +5040,7 @@
 ||aidol.asia^
 ||aidreamlesbian.com^
 ||aidungeon.com^
+||aieroticaguide.com^
 ||aies.cn^
 ||aiexiuren.com^
 ||aiexotic.com^
@@ -5163,6 +5185,7 @@
 ||aipornfeed.com^
 ||aipornforge.com^
 ||aipornforyou.com^
+||aipornfree.com^
 ||aipornfrench.com^
 ||aiporngalaxy.com^
 ||aiporngalleries.com^
@@ -5203,6 +5226,7 @@
 ||aipornshemale.com^
 ||aipornshortseries.com^
 ||aipornsites.com^
+||aipornsites.org^
 ||aipornsites.top^
 ||aipornssbbw.com^
 ||aipornteen.com^
@@ -5234,6 +5258,7 @@
 ||airfh.live^
 ||airfold.sbs^
 ||airfucks.com^
+||airhomeistanbul.online^
 ||airhostessdelhiescort.in^
 ||airikacal.com^
 ||airikacal.pics^
@@ -5270,6 +5295,7 @@
 ||aisexscenes.com^
 ||aisexseries.com^
 ||aisexstorygenerator.com^
+||aisexypartner.com^
 ||aishaansari.com^
 ||aishabajaj.com^
 ||aishaescorts.com^
@@ -5290,7 +5316,6 @@
 ||aiteentube.com^
 ||aiterapeuten.com^
 ||aitube.kz^
-||aiveibaby.com^
 ||aivfree.com^
 ||aiwankey.com^
 ||aiwards.com^
@@ -5528,7 +5553,6 @@
 ||alicetube.com^
 ||aliciabraidsbeauty.com^
 ||aliciadollshouse.com^
-||aliciakaine.com^
 ||alicialovesacracker.com^
 ||alicialoveschickfila.com^
 ||alicja.in^
@@ -5628,7 +5652,6 @@
 ||all-pornvideos.com^
 ||all-shemale-video.com^
 ||all-usanomination.com^
-||all-voyeur.com^
 ||all-xxxmovies.com^
 ||all-xxxvideos.com^
 ||all18xxx.com^
@@ -5690,7 +5713,6 @@
 ||allblacksvscanada.live^
 ||allblackx.com^
 ||allboner.com^
-||allbonercom.shop^
 ||allbritishescorts.com^
 ||allbrutaldrawings.com^
 ||allbuttpics.com^
@@ -6069,7 +6091,6 @@
 ||alluresensuality.co.za^
 ||alluretube.com^
 ||alluringartprints.com^
-||alluringdates.com^
 ||alluringintros.eu^
 ||alluringporn.com^
 ||alluringsextoys.com^
@@ -6279,7 +6300,7 @@
 ||altyazihub5.fun^
 ||altyazili.org^
 ||altyazilihdturkceporno.online^
-||altyazilipornofilmler.info^
+||altyazilipornofix.online^
 ||altyazilipornohdxxz.cfd^
 ||altyazilipornohdzzx.lat^
 ||altyazilipornomun.shop^
@@ -6299,6 +6320,7 @@
 ||altyazilixxxxxz.cfd^
 ||altyazilixxxzzx.lat^
 ||altyazipornosexhd.online^
+||altyazisexfilmizle.online^
 ||altyazitube.com^
 ||altyazitube18.pw^
 ||altyazitube19.pw^
@@ -6382,6 +6404,7 @@
 ||amasyaescorts.com^
 ||amasyamusakoyu.com^
 ||amasyaxkizlar.site^
+||amasyaxsitesi.xyz^
 ||amatchat.com^
 ||amateri.com^
 ||amateri.com.hr^
@@ -6679,7 +6702,6 @@
 ||amateursexchange.com^
 ||amateursexdates.com^
 ||amateursexdvd.com^
-||amateursexhub.com^
 ||amateursexkr.click^
 ||amateursexpert.com^
 ||amateursexphotos.org^
@@ -6712,6 +6734,7 @@
 ||amateursraw.com^
 ||amateurstate.com^
 ||amateursteen.net^
+||amateurstraightmen.com^
 ||amateurstreams.pw^
 ||amateursubs.com^
 ||amateurswild.com^
@@ -6811,6 +6834,7 @@
 ||amaturetube.com^
 ||amaturpicsteen.site^
 ||amatuteca.com^
+||amauterasianporn.click^
 ||amayaescorts.in^
 ||amazing-asses.com^
 ||amazing-babes.com^
@@ -6828,7 +6852,6 @@
 ||amazingtrannies.com^
 ||amazingvintagesex.com^
 ||amazonlodgesafaris.com^
-||amazono.xyz^
 ||amazonsexshop.com^
 ||ambarbeautyclinic.com^
 ||ambercutie.com^
@@ -7008,7 +7031,6 @@
 ||amusecraft.com^
 ||amut.club^
 ||amvhealthandbeauty.com^
-||amxkds-aomen-xxxx.com^
 ||amxnetwork.com^
 ||amy-starr.com^
 ||amy-sweet.com^
@@ -7052,6 +7074,7 @@
 ||anal-matome.com^
 ||anal-online.org^
 ||anal-penetration.com^
+||anal-porn-tube.org^
 ||anal-porn.top^
 ||anal-porno.pro^
 ||anal-porno.top^
@@ -7294,7 +7317,6 @@
 ||analporn.pro^
 ||analporn.ru^
 ||analporn.top^
-||analporn.tube^
 ||analporn.tv^
 ||analpornfan.com^
 ||analporngallery.com^
@@ -7602,7 +7624,6 @@
 ||angelacappetta.com^
 ||angeladevi.com^
 ||angeladevi.free.fr^
-||angelaescortmarbella.com^
 ||angelaescortvip.com^
 ||angelafick.com^
 ||angelagrant.com^
@@ -7783,7 +7804,6 @@
 ||angelphoto.over-blog.com^
 ||angelphotos.dr.ag^
 ||angelplace.com^
-||angelporn.bond^
 ||angelporn.buzz^
 ||angelporno.com^
 ||angelporno.mom^
@@ -8020,7 +8040,6 @@
 ||animalsexhost.com^
 ||animalsexhouse.com^
 ||animalsexlist.com^
-||animalsexmania.com^
 ||animalsexmania.net^
 ||animalsexporn.net^
 ||animalsexporntube.com^
@@ -8204,6 +8223,8 @@
 ||ankara-escort-06.com^
 ||ankara-escort06.com^
 ||ankara-izmir-rail-vacation-packages.today^
+||ankara.golf^
+||ankara06escort.com^
 ||ankaraajans.website^
 ||ankaraaltin.com^
 ||ankaraanlasmasi.biz^
@@ -8219,6 +8240,7 @@
 ||ankarabayanescortlari.com^
 ||ankarabayanescortsitesi.com^
 ||ankarabayaneskort.cfd^
+||ankarabayanevi.com^
 ||ankarabayanlar.net^
 ||ankarabayanlarilani.com^
 ||ankarabayanmodel.com^
@@ -8239,6 +8261,7 @@
 ||ankaracenter.monster^
 ||ankarachatodalari.com^
 ||ankaracozum.sbs^
+||ankaradabayanescortbul.com^
 ||ankaradaescort-bayan.com^
 ||ankaradaescortlar.com^
 ||ankaradaescortlar.net^
@@ -8286,8 +8309,10 @@
 ||ankaraescorteser.com^
 ||ankaraescortex.com^
 ||ankaraescortf.com^
+||ankaraescortgirl.com^
 ||ankaraescortgizem.com^
 ||ankaraescortgo.com^
+||ankaraescorthizmeti.com^
 ||ankaraescorthot2.com^
 ||ankaraescortilanlar.com^
 ||ankaraescortiste.com^
@@ -8296,13 +8321,12 @@
 ||ankaraescortkoruma1.com^
 ||ankaraescortlar.com^
 ||ankaraescortlari.cfd^
-||ankaraescortmekan.com^
 ||ankaraescortp.com^
-||ankaraescortrehberi.com^
 ||ankaraescortreklam.com^
 ||ankaraescortsiteleri.com^
 ||ankaraescorttablet.com^
 ||ankaraescorttel.com^
+||ankaraescortum06.com^
 ||ankaraescortuz.com^
 ||ankaraescortv.biz^
 ||ankaraescortvip.cfd^
@@ -8312,7 +8336,6 @@
 ||ankaraeskort.cfd^
 ||ankaraeskort.live^
 ||ankaraeskortbayan.cfd^
-||ankaraeskortiste.com^
 ||ankaraeskortvip.cfd^
 ||ankaraeskortx.com^
 ||ankaraevdenevenakliyat.club^
@@ -8359,6 +8382,7 @@
 ||ankarahaber.info^
 ||ankarahavadurumu.info^
 ||ankarahizmet.monster^
+||ankarahobibahce.online^
 ||ankarahu.info^
 ||ankarailan.site^
 ||ankarailanescort.com^
@@ -8378,7 +8402,6 @@
 ||ankarakizilaydapansiyon.com^
 ||ankarakizilaykurs.site^
 ||ankarakizillarnakliyat.com^
-||ankarakizlikzaridikimi.net^
 ||ankarakizyurdunihan.com^
 ||ankarakonsept.cfd^
 ||ankarakonser.live^
@@ -8387,7 +8410,6 @@
 ||ankarakule.cfd^
 ||ankarakurgu.site^
 ||ankaralab.cfd^
-||ankaralazerepilasyon.biz^
 ||ankaralianneler.com^
 ||ankaralidernakliyat.com^
 ||ankaralidinle.com^
@@ -8400,18 +8422,18 @@
 ||ankaralifeestetikdilekozcan.com^
 ||ankaralifegayrimenkul.com^
 ||ankaralifeinsurance.com^
+||ankaralifesitedemo.com^
 ||ankaraliftlinakliyat.com^
-||ankaraligelin.com^
 ||ankaralihukuk.com^
 ||ankaraliibocan.com^
 ||ankaraliigelin.com^
 ||ankaralike.com^
 ||ankaralikimya.com^
-||ankaralikit.com^
 ||ankaralilarozelservis.com^
 ||ankaraliman.cfd^
 ||ankaraline.com^
 ||ankaraliseliler.com^
+||ankaraliusta.com^
 ||ankaralive.net^
 ||ankaraliveplus.life^
 ||ankaraliyiz.biz^
@@ -8420,12 +8442,16 @@
 ||ankaramasaj.vip^
 ||ankaramasozbayan.xyz^
 ||ankaramax.monster^
+||ankaramehdi1.help^
 ||ankaramehdi1.world^
 ||ankaramehdisi99.click^
 ||ankaramekan.cfd^
 ||ankaramelegi.pro^
 ||ankaramimari.sbs^
+||ankaramithatpasaescort.com^
+||ankaramodelbayan.com^
 ||ankaramodern.cfd^
+||ankaramotortamir.xyz^
 ||ankaranakliye.biz^
 ||ankaraneo.xyz^
 ||ankaraocakbasi.com^
@@ -8434,6 +8460,7 @@
 ||ankaraonarim.site^
 ||ankaraonline.site^
 ||ankaraorganizasyon.sbs^
+||ankaraotokurtarma06.xyz^
 ||ankaraotoyolyardim.info^
 ||ankaraozeleskort.cfd^
 ||ankarapark.monster^
@@ -8441,15 +8468,16 @@
 ||ankarapazar.site^
 ||ankarapazari.xyz^
 ||ankaraperakende.sbs^
-||ankarapimapenbayii.top^
 ||ankarapixel.xyz^
 ||ankaraplus.monster^
+||ankarapoliuretankopuk.online^
 ||ankaraportali.site^
 ||ankaraprestij.monster^
 ||ankarapro.monster^
 ||ankaraprojeler.sbs^
 ||ankarapsikologum.com^
 ||ankarapusula.cfd^
+||ankararestoranmarketotomasyon.com^
 ||ankararobotaxi.xyz^
 ||ankararus.net^
 ||ankararusescort.com^
@@ -8462,6 +8490,7 @@
 ||ankarasektor.site^
 ||ankarasepet.sbs^
 ||ankaraservis.monster^
+||ankarasev.club^
 ||ankarasever.blog^
 ||ankarasevgilibul.com^
 ||ankaraseyahat.sbs^
@@ -8478,6 +8507,7 @@
 ||ankarastream.life^
 ||ankarastudio.website^
 ||ankarasync.xyz^
+||ankaratarimturizmi.xyz^
 ||ankaratasarim.website^
 ||ankaratasinmaz.sbs^
 ||ankarateam.website^
@@ -8497,7 +8527,6 @@
 ||ankaraveescort.com^
 ||ankaraveri.info^
 ||ankaravideo.sbs^
-||ankaravip.club^
 ||ankaravip.monster^
 ||ankaravizyoner.sbs^
 ||ankaravizyonerlik.cfd^
@@ -8512,8 +8541,6 @@
 ||ankarayasam.life^
 ||ankarayelin.info^
 ||ankarayerel.site^
-||ankarayildirim10.uno^
-||ankarayildirim12.uno^
 ||ankarayildirim45.uno^
 ||ankarayonetim.website^
 ||ankarazirve.cfd^
@@ -8577,7 +8604,6 @@
 ||annoncelight.dk^
 ||annonces-salopes.com^
 ||annonces-travesti.fr^
-||annoncesgays.com^
 ||annoncestransexuelle.fr^
 ||annoncetravesti.fr^
 ||annoncexxx.com^
@@ -8659,6 +8685,7 @@
 ||antalyaescort.pro^
 ||antalyaescort201.xyz^
 ||antalyaescort202.xyz^
+||antalyaescortbayan.mobi^
 ||antalyaescortbayanlar.net^
 ||antalyaescortbayanx.info^
 ||antalyaescortbul.net^
@@ -8710,6 +8737,7 @@
 ||antikpopfangirl.blogspot.com^
 ||antikrestos.blogspot.com^
 ||antinude.com^
+||antipathti.com^
 ||antipodeswife.xyz^
 ||antipont.ru^
 ||antiporno.org^
@@ -8867,7 +8895,6 @@
 ||anyxxxvideo.cc^
 ||anyxxxvideo.com^
 ||anyxxxvideos.com^
-||anyxxxx.bond^
 ||anyxxxx.buzz^
 ||anzeigenonline.net^
 ||anzwers.net^
@@ -9014,6 +9041,8 @@
 ||app.wemena.com^
 ||app5578.com^
 ||app567lives.com^
+||app95yy.com^
+||app9696.com^
 ||appampattueggsweet.com^
 ||appareloverclocked.com^
 ||apparitionwife.xyz^
@@ -9061,6 +9090,7 @@
 ||aqua-days.ch^
 ||aqua-therapeutics.com^
 ||aquafan.com^
+||aquahere.com^
 ||aqualovedating.com^
 ||aquamans.net^
 ||aquariumgays.com^
@@ -9117,6 +9147,9 @@
 ||arab39xnxxsex.co.uk^
 ||arab40xnxxsex.co.uk^
 ||arab43xnxxsex.co.uk^
+||arab44xnxxsex.co.uk^
+||arab45xnxxsex.co.uk^
+||arab46xnxxsex.co.uk^
 ||arab4porn.com^
 ||arab66.com^
 ||arab6ex.net^
@@ -9235,6 +9268,7 @@
 ||arabsex.xxx^
 ||arabsex1.blog^
 ||arabsex1.com^
+||arabsex2.blog^
 ||arabsex4.lol^
 ||arabsex4a.lol^
 ||arabsex4b.lol^
@@ -9247,6 +9281,7 @@
 ||arabsexflesh.com^
 ||arabsexhub.com^
 ||arabsexi.info^
+||arabsexnar.com^
 ||arabsexposed.com^
 ||arabsexpro.com^
 ||arabsexvid.com^
@@ -9391,10 +9426,12 @@
 ||arcwave.com^
 ||ard.sexplaycam.com^
 ||ard.xxxblackbook.com^
+||ardaaslankara.fun^
 ||ardahanescort.cfd^
 ||ardahanescortgo.com^
 ||ardahanescorthot2.com^
 ||ardahanxkizlar.site^
+||ardahanxsitesi.xyz^
 ||ardaporno.live^
 ||ardaporno3.live^
 ||ardentcunt.com^
@@ -9418,6 +9455,7 @@
 ||areajav.com^
 ||arealporn.com^
 ||areaporn.net^
+||areaporntube.com^
 ||arena-spa.com^
 ||arenabg.ch^
 ||arenaporno.com^
@@ -9481,6 +9519,7 @@
 ||armenian-porn2.top^
 ||armenianalphabetblanket.com^
 ||armenianteens.com^
+||armesindo.com^
 ||armmonitorsingle.pro^
 ||armor-al-strip.com^
 ||armorytexas.com^
@@ -9515,12 +9554,9 @@
 ||arouse.garden^
 ||arouse.vip^
 ||aroused.ai^
-||arouseddates.com^
-||arousedhotties.com^
 ||arousedteens.com^
 ||arousetv.vip^
 ||arousingaffairs.com^
-||arousingdates.com^
 ||arousingredheads.com^
 ||arousingvids.life^
 ||arousr.com^
@@ -9626,6 +9662,7 @@
 ||artvinescorthot2.com^
 ||artvintagegallery.com^
 ||artvinxkizlar.site^
+||artvinxkizlari.site^
 ||artvinxsitesi.xyz^
 ||artx.at^
 ||artxgirl.com^
@@ -9690,6 +9727,7 @@
 ||asaakira.com^
 ||asad-babel.org^
 ||asafeplacetogo.com^
+||asaingayporn.online^
 ||asaingirlsvids.com^
 ||asambleabenidorm2019.com^
 ||asansolboysescort.online^
@@ -9751,7 +9789,6 @@
 ||ashemaletubept.com^
 ||ashemaletune.com^
 ||ashemaletv.com^
-||ashemalevideo.com^
 ||ashikabhatia.in^
 ||ashikasoni.com^
 ||ashiqa.in^
@@ -9795,7 +9832,6 @@
 ||asiacarrera.com^
 ||asiacollection.net^
 ||asiacollection.org^
-||asiacryptobank.com^
 ||asiafilme.com^
 ||asiafind.com^
 ||asiafrigs.com^
@@ -9932,6 +9968,8 @@
 ||asianbimbos.com^
 ||asianblowjob.club^
 ||asianblowjobs.com^
+||asianblporn.shop^
+||asianblsex.space^
 ||asianbondage.net^
 ||asianboom.com^
 ||asianboybuck.com^
@@ -9956,8 +9994,10 @@
 ||asiancapitolrestaurantbar.com^
 ||asiancastlerestaurant.com^
 ||asiancatalog.online^
+||asianchinagay.store^
 ||asianchinaporn.click^
 ||asianchinaporn.shop^
+||asianchubbyporn.online^
 ||asianclips.icu^
 ||asianclipsm.com^
 ||asianclipsp.com^
@@ -9974,7 +10014,9 @@
 ||asiancream.pro^
 ||asiancult.com^
 ||asianculturemuseum.com^
+||asiancutegayporn.website^
 ||asiancutexxx.com^
+||asiandaddygayporn.shop^
 ||asiandancemusic.com^
 ||asiandaten.nl^
 ||asiandating.com^
@@ -10024,10 +10066,14 @@
 ||asiangay.click^
 ||asiangay.tv^
 ||asiangay4.cc^
+||asiangayav.store^
 ||asiangayboy.click^
 ||asiangayclips.store^
+||asiangaycock.pro^
 ||asiangayfuckmovies.click^
 ||asiangayfuckvideos.click^
+||asiangaygifporn.click^
+||asiangaygorngif.click^
 ||asiangaylove.com^
 ||asiangaymale.click^
 ||asiangayporn.click^
@@ -10037,23 +10083,35 @@
 ||asiangayporn.site^
 ||asiangayporn.vip^
 ||asiangaypornboy.click^
+||asiangaypornhd.website^
 ||asiangaypornmovies.click^
+||asiangayporno.website^
+||asiangaypornvideo.store^
 ||asiangaypornvideos.click^
 ||asiangayroom.casa^
 ||asiangayroomsite.online^
 ||asiangaysex.cam^
 ||asiangaysex.net^
 ||asiangaysex.site^
+||asiangaysex.website^
 ||asiangaysexbag.click^
 ||asiangaysexclips.click^
 ||asiangaysexcn.online^
 ||asiangaysexedge.click^
+||asiangaysexfirst.click^
+||asiangaysexnew.click^
+||asiangaysexpod.click^
+||asiangaysexreal.click^
+||asiangaysexroom.click^
+||asiangaysexspot.click^
 ||asiangaysexvideos.click^
 ||asiangaysexxx.online^
 ||asiangaysp.work^
 ||asiangaystv.com^
+||asiangaytube.shop^
 ||asiangaytv.online^
 ||asiangayvideo.casa^
+||asiangayx.site^
 ||asiangayxxx.cam^
 ||asiangayxxx.click^
 ||asiangayxxxclips.click^
@@ -10070,16 +10128,23 @@
 ||asiangirlfriendclub.com^
 ||asiangirlfriendship.blogspot.com^
 ||asiangirlnaked.org^
+||asiangirlporn.online^
 ||asiangirls.life^
 ||asiangirls.pics^
 ||asiangirlscave.com^
+||asiangirlsex.casa^
 ||asiangirlsex.club^
 ||asiangirlsex.shop^
 ||asiangirlsgalleries.com^
 ||asiangirlslivecam.com^
 ||asiangirlsnextdoor.com^
 ||asiangirlsporn.xyz^
+||asiangirlspornmovies.click^
+||asiangirlspornvideos.click^
+||asiangirlssexvideos.click^
 ||asiangirlssexygirls.blogspot.com^
+||asiangirlsxxx.click^
+||asiangirlsxxxmovies.click^
 ||asiangoon.com^
 ||asiangroupsex.xyz^
 ||asianguysex.space^
@@ -10095,6 +10160,7 @@
 ||asianhistorymuseum.org^
 ||asianholidayresorts.com^
 ||asianhotfuck.com^
+||asianhotgay.site^
 ||asianhotlips.com^
 ||asianhottietube.com^
 ||asianhotvideos.net^
@@ -10108,6 +10174,7 @@
 ||asianhumps.com^
 ||asianiporn.com^
 ||asianjapanporn.com^
+||asianjockgayporn.site^
 ||asiankingtwink.com^
 ||asiankitchen.org^
 ||asiankitties.com^
@@ -10132,9 +10199,14 @@
 ||asianluxporn.com^
 ||asianluxuryescort.com^
 ||asianmaga.org^
+||asianmalegay.site^
+||asianmalegaytube.site^
+||asianmaleporn.online^
+||asianmalesex.click^
 ||asianmanwhitegirl.com^
 ||asianmassage.xyz^
 ||asianmassagedowntown.com^
+||asianmassageporn.online^
 ||asianmassagespas.com^
 ||asianmatchmate.com^
 ||asianmatureporn.com^
@@ -10148,11 +10220,13 @@
 ||asianmilf.name^
 ||asianmilfhub.com^
 ||asianmilfporn.xyz^
+||asianmodelgayporn.shop^
 ||asianmoviesnow.com^
 ||asianmoviestube.com^
 ||asianmovs.com^
 ||asianmuffin.com^
 ||asianmummy.com^
+||asianmusclegayporn.store^
 ||asianmystery.com^
 ||asiannationlogistics.com^
 ||asiannature.org^
@@ -10167,6 +10241,7 @@
 ||asiannudestube.com^
 ||asiannudestubetv.com^
 ||asiannudity.me^
+||asianogay.click^
 ||asianones.com^
 ||asianosexx.com^
 ||asianotube.com^
@@ -10200,11 +10275,13 @@
 ||asianporn-base.com^
 ||asianporn-best.com^
 ||asianporn-chat.com^
+||asianporn-clip.com^
 ||asianporn-data.com^
 ||asianporn-dirty.com^
 ||asianporn-fuck.com^
 ||asianporn-fun.com^
 ||asianporn-japan.com^
+||asianporn-sex.online^
 ||asianporn-x.com^
 ||asianporn-xxx.com^
 ||asianporn.cc^
@@ -10293,6 +10370,7 @@
 ||asianpornspace.com^
 ||asianpornspot.com^
 ||asianpornstage.com^
+||asianpornstargay.site^
 ||asianpornstars.net^
 ||asianpornteens.b-cdn.net^
 ||asianpornteens.com^
@@ -10412,6 +10490,7 @@
 ||asiansexvideo.buzz^
 ||asiansexvideo.cc^
 ||asiansexvideo.life^
+||asiansexvideocom.click^
 ||asiansexvideos.pro^
 ||asiansexyshemales.com^
 ||asiansexyteen.com^
@@ -10428,6 +10507,7 @@
 ||asianshookers.com^
 ||asianshooters.com^
 ||asiansingles.com^
+||asiansissygay.cam^
 ||asiansister.com^
 ||asiansjav.com^
 ||asianslave.biz^
@@ -10514,6 +10594,7 @@
 ||asiantwink.click^
 ||asiantwinkporn.click^
 ||asiantwinkpornmovies.click^
+||asiantwinkpornnode.click^
 ||asiantwinkpornvideos.click^
 ||asiantwinksex.click^
 ||asiantwinksexclips.click^
@@ -10620,7 +10701,6 @@
 ||asiaprivat.cz^
 ||asiapron.net^
 ||asiapussy.blogspot.com^
-||asiasex.click^
 ||asiasexscene.com^
 ||asiasexvids.com^
 ||asiasexy.net^
@@ -10715,7 +10795,9 @@
 ||asmrgay.com^
 ||asmrgay.org^
 ||asmrgay.top^
+||asmrgay2027.top^
 ||asmrgayaa.top^
+||asmrgayaaa.top^
 ||asmrgaygga.top^
 ||asmrgaytinx.top^
 ||asmrgayyy.top^
@@ -10761,6 +10843,7 @@
 ||assamesesexvideos.dev^
 ||assamesesexvideos.guru^
 ||assamesesexvideos.live^
+||assamesesexvideos.one^
 ||assamesesexvideos.pro^
 ||assamesesexvideos.video^
 ||assamesesexvideos.watch^
@@ -10777,6 +10860,7 @@
 ||asscams.club^
 ||asscj.com^
 ||assclownbrewing.com^
+||assdelivery.com^
 ||assdeluxe.com^
 ||assdevotion.com^
 ||assdumper.com^
@@ -10810,6 +10894,7 @@
 ||assistantdolls.com^
 ||assistchicago.xyz^
 ||assistiranimehentai.com^
+||assistirhentai.cc^
 ||assistirhentai.com^
 ||assistirxvideos.com^
 ||asslickinghd.com^
@@ -10879,6 +10964,7 @@
 ||astroloveai.com^
 ||astrumanalysis.com^
 ||astuces.mom^
+||asujalelu.com^
 ||asuka.design^
 ||asukoe.xyz^
 ||asupanbocil.cfd^
@@ -10949,6 +11035,7 @@
 ||athensescorts.gr^
 ||athenssexstudios.gr^
 ||athinafetish.com^
+||athleticfieldsofamerica.com^
 ||atib.az^
 ||atibt.com^
 ||atidatherapeutics.com^
@@ -11051,7 +11138,6 @@
 ||audiodesires.com^
 ||audiosex18.ru^
 ||audiosexstories.net^
-||audiosv.com^
 ||audisex.com^
 ||audit-analytics.org^
 ||audreybloompreloved.com^
@@ -11186,7 +11272,6 @@
 ||aussiepornlinks.com^
 ||aussiepov.com^
 ||aussiesdoit.com^
-||aussiesluts.shop^
 ||aussiespeedoguy.org^
 ||aussietopescorts.com^
 ||aussiexxxhookups.com^
@@ -11405,6 +11490,7 @@
 ||avfay.com^
 ||avfhd.com^
 ||avflix.org^
+||avflixhd.com^
 ||avfolder.com^
 ||avforme.com^
 ||avfront.com^
@@ -11412,6 +11498,7 @@
 ||avgia.com^
 ||avgle.com^
 ||avgle.mobi^
+||avgle.org^
 ||avgle.pro^
 ||avgo78.org^
 ||avgod.club^
@@ -11459,6 +11546,7 @@
 ||avjok.com^
 ||avjoy.live^
 ||avjoy.me^
+||avjoyme.website^
 ||avjub.com^
 ||avktv.com^
 ||avkuy.com^
@@ -11480,7 +11568,6 @@
 ||avmaturevideos.click^
 ||avmaxplay.com^
 ||avmeme.com^
-||avminny.com^
 ||avminox.com^
 ||avmisi.com^
 ||avmisohd.cc^
@@ -11511,6 +11598,7 @@
 ||avplay.net^
 ||avple.app^
 ||avple.tv^
+||avpletv.store^
 ||avporn.co^
 ||avporn.com.es^
 ||avporner.com^
@@ -11691,6 +11779,7 @@
 ||aydinescortilan.info^
 ||aydineskort.com^
 ||aydinxkizlar.site^
+||aydinxkizlari.site^
 ||aydinxsitesi.xyz^
 ||ayebeautystore.com^
 ||ayeshakhan.in^
@@ -12069,7 +12158,6 @@
 ||babooshka.live^
 ||baboporn.com^
 ||babosas.com^
-||babosas.live^
 ||babus-games.itch.io^
 ||babushky.club^
 ||babushky.name^
@@ -12326,6 +12414,7 @@
 ||baisepartout.com^
 ||baisexiangbu1.com^
 ||baisexiangbu2.com^
+||baisiav.top^
 ||baist-gmbh.de^
 ||baitbuddies.com^
 ||baitbus.com^
@@ -12356,7 +12445,6 @@
 ||bakunin2024.com^
 ||bakunyu-love.com^
 ||bakunyu-love.work^
-||balajiwashim.org^
 ||balalaek.net^
 ||balamchiapasexpeditions.com^
 ||balanceanalyze.xyz^
@@ -12382,6 +12470,8 @@
 ||balikesirescorthot2.com^
 ||balikesirescorts.com^
 ||balikesirescortt.com^
+||balikesirxkizlar.site^
+||balikesirxsitesi.xyz^
 ||balisex.co.il^
 ||balisexstore.com^
 ||balisj.com^
@@ -12603,9 +12693,12 @@
 ||bangladeshisexvideo.deals^
 ||bangladeshisexvideo.fund^
 ||bangladeshisexvideo.hair^
+||bangladeshisexvideo.me^
 ||bangladeshisexvideo.site^
+||bangladeshisexvideo.today^
 ||bangladeshisexvideo.vip^
 ||bangladeshisexvideo.watch^
+||bangladeshixxx.site^
 ||bangladeshixxxvideos.com^
 ||bangladeshsex.pro^
 ||bangladeshsexvideo.com^
@@ -12614,11 +12707,12 @@
 ||bangladeshxxxvideo.com^
 ||banglapanugolpo.com^
 ||banglapornvideos.com^
-||banglasex.beauty^
 ||banglasex.guru^
+||banglasex.homes^
 ||banglasex.life^
 ||banglasex.one^
 ||banglasex.site^
+||banglasex.today^
 ||banglasexgolpo.xyz^
 ||banglasexvideo.food^
 ||banglasexvideo.guru^
@@ -12627,6 +12721,7 @@
 ||banglasexvideo.team^
 ||banglasexvideo.watch^
 ||banglasexvideo.xyz^
+||banglasexvideos.beauty^
 ||banglasexvideos.best^
 ||banglasexvideos.center^
 ||banglasexvideos.cyou^
@@ -12796,7 +12891,9 @@
 ||bartinescortgo.com^
 ||bartinescorthot2.com^
 ||bartinndiyaliz.com^
+||bartinxkizlar.site^
 ||bartinxkizlari.site^
+||bartinxsitesi.xyz^
 ||bartinyasam.com^
 ||bartopool.com^
 ||barzoon.info^
@@ -12816,8 +12913,8 @@
 ||basikacai.com^
 ||basilbutterco.com^
 ||basiskeleescortnomad.xyz^
+||baskentankara.biz^
 ||baskevin.lol^
-||basnoirs.biz^
 ||basquepeaceprocess.info^
 ||bassamfellows.com^
 ||bassspotchicago.com^
@@ -12841,6 +12938,8 @@
 ||batmanescorthot2.com^
 ||batmanescortlar.com^
 ||batmanescortlari.com^
+||batmanxkizlar.site^
+||batmanxsitesi.xyz^
 ||bato.to^
 ||batolbeauty.com^
 ||batonoflove.com^
@@ -12872,6 +12971,7 @@
 ||bayanescortlar.info^
 ||bayanescortsirinevler.com^
 ||bayanim.org^
+||bayanportal.com^
 ||bayansehri.com^
 ||bayanur.com^
 ||bayareaplaywrightsfestival.org^
@@ -12881,6 +12981,7 @@
 ||bayburtescorthot2.com^
 ||bayburtescortucuz.com^
 ||bayburtxkizlar.site^
+||bayburtxsitesi.xyz^
 ||baybutton.com^
 ||baybuttons.com^
 ||bayern-models.com^
@@ -12918,6 +13019,7 @@
 ||bbbwebsiteprogram.com^
 ||bbc-anal.com^
 ||bbc-porn.vip^
+||bbcblackedxxx.cyou^
 ||bbcblackedxxx.shop^
 ||bbcfreak.com^
 ||bbchoe.com^
@@ -12957,6 +13059,7 @@
 ||bbp.juggcrew.com^
 ||bbpeoplemeet.com^
 ||bbpornteen.com^
+||bbqistanbulleicester.co.uk^
 ||bbrdbr.com^
 ||bbs-tw.com^
 ||bbs.geilepornos.de^
@@ -13123,6 +13226,7 @@
 ||bbwpornmpegs.com^
 ||bbwporno.sbs^
 ||bbwpornone.com^
+||bbwpornoxz1.cfd^
 ||bbwpornp.com^
 ||bbwpornpics.com^
 ||bbwpornpics.xyz^
@@ -13154,6 +13258,7 @@
 ||bbwsex.su^
 ||bbwsexbook.com^
 ||bbwsexcam.net^
+||bbwsexchat.org^
 ||bbwsexdates.net^
 ||bbwsexgals.com^
 ||bbwsexhub.com^
@@ -13165,6 +13270,7 @@
 ||bbwsexv.com^
 ||bbwsexvideos.com^
 ||bbwsky.com^
+||bbwspa.com^
 ||bbwspace.info^
 ||bbwsplanet.com^
 ||bbwstar.com^
@@ -13303,6 +13409,7 @@
 ||bdsm123.com^
 ||bdsm123.xyz^
 ||bdsm2.com^
+||bdsm22.com^
 ||bdsm28.de^
 ||bdsm365.biz^
 ||bdsm365.net^
@@ -13393,6 +13500,7 @@
 ||bdsmforyou.nl^
 ||bdsmfplace.com^
 ||bdsmfreep.com^
+||bdsmfreeporn.com^
 ||bdsmfreevideos.com^
 ||bdsmfuckbook.com^
 ||bdsmgalls.net^
@@ -13428,6 +13536,7 @@
 ||bdsmlive.com^
 ||bdsmlivewebcam.com^
 ||bdsmlon.com^
+||bdsmlovers.jp^
 ||bdsmlr.com^
 ||bdsmlust.com^
 ||bdsmmagic.com^
@@ -13546,13 +13655,14 @@
 ||bdsmtube.com^
 ||bdsmtubebox.com^
 ||bdsmtubeclub.com^
-||bdsmtubegal.xyz^
 ||bdsmtubegalore.beauty^
 ||bdsmtubegalore.com^
 ||bdsmtubehd.com^
 ||bdsmtubeo.com^
 ||bdsmtubepass.com^
 ||bdsmtubeporn.org^
+||bdsmtubeporn.pro^
+||bdsmtubevids.com^
 ||bdsmtv.cc^
 ||bdsmtw.com^
 ||bdsmu.com^
@@ -13615,7 +13725,6 @@
 ||beaconvirginia.xyz^
 ||beagle.mom^
 ||beamer-app.pro^
-||beandsexy.com^
 ||beanflixxx.com^
 ||beanflixxx.info^
 ||beanflixxx.online^
@@ -13624,6 +13733,7 @@
 ||bear411.com^
 ||bearback.com^
 ||bearchive.com^
+||bearcockgay.click^
 ||bearcutemerchandise.info^
 ||beardedplaidxxx.com^
 ||beardybabesons.com^
@@ -13641,6 +13751,7 @@
 ||bearsexuality.com^
 ||bearsgayx.com^
 ||bearsporn.cam^
+||beartwinkvideo.click^
 ||bearworld.com^
 ||bearwww.com^
 ||beasexworker.com^
@@ -13908,7 +14019,6 @@
 ||beautyporn.tv^
 ||beautyporngirls.pro^
 ||beautypornmovies.com^
-||beautyporno.com^
 ||beautypornvids.com^
 ||beautyportalhub.com^
 ||beautypreview.online^
@@ -14017,7 +14127,6 @@
 ||bedpari.com^
 ||bedroombondage.net^
 ||bedroomeyesescorts.com.au^
-||bedroomjoytoys.com^
 ||bedroompleasures.co.uk^
 ||bedroomwallbabesthree.blogspot.com^
 ||bedtalks.org^
@@ -14207,6 +14316,7 @@
 ||befuck.net^
 ||befuck.pro^
 ||befuck.video^
+||begenieus.online^
 ||begformistress.com^
 ||beggarsdaughter.com^
 ||beginninggranny.com^
@@ -14325,6 +14435,7 @@
 ||belviorabeauty.com^
 ||bemar.info^
 ||bemefi.com^
+||bemembers.com^
 ||bemorekinky.com^
 ||bempir.net^
 ||bemydate.ch^
@@ -14379,6 +14490,7 @@
 ||berkeley-asian-girls.com^
 ||berkeliot.lol^
 ||berkshiregirls.com^
+||berlin-istanbul-train-tour-packages.sbs^
 ||berlinable.com^
 ||berlindark.com^
 ||berlinerescort.com^
@@ -14398,6 +14510,7 @@
 ||berufsbildungsbericht.info^
 ||beshine.com^
 ||besiktas-escort.biz^
+||besiktasotocekiciistanbul.xyz^
 ||besiktassu.com^
 ||besniescortadresi.xyz^
 ||besplatnipornici.org^
@@ -14523,6 +14636,7 @@
 ||bestbdsm24.com^
 ||bestbdsmgifs.com^
 ||bestbdsmp.com^
+||bestbeautymakeup.com^
 ||bestbeautyproductreviews.com^
 ||bestbeautyskincare.com^
 ||bestbeeg.top^
@@ -14592,6 +14706,7 @@
 ||bestepornospiele.com^
 ||besteroticapics.com^
 ||besteroticpornsites.com^
+||besterotiksite10.blog^
 ||besterotiksite4.blog^
 ||besterotiksite5.blog^
 ||besterotiksite9.blog^
@@ -14650,10 +14765,12 @@
 ||bestgaypornvids.com^
 ||bestgaysexmovies.click^
 ||bestgaysites.com^
+||bestgaysource.site^
 ||bestgaythumbs.com^
 ||bestgayvids.com^
 ||bestgayxxxmovies.click^
 ||bestgermanporn.com^
+||bestgfvideos.com^
 ||bestgirlfriendexperience.com^
 ||bestgirlsexposed.com^
 ||bestgirlsexy.com^
@@ -14694,6 +14811,7 @@
 ||bestiality-video.site^
 ||bestiality.guru^
 ||bestiality.party^
+||bestiality.pics^
 ||bestiality.rapeinsleep.homes^
 ||bestiality.red^
 ||bestiality.sex^
@@ -14828,6 +14946,7 @@
 ||bestoldsex.com^
 ||bestonedollarporn.com^
 ||bestonlinesex.org^
+||bestpaidporn.com^
 ||bestpaidpornsite.net^
 ||bestpaidpornsites.com^
 ||bestpaidpornsites.net^
@@ -14932,7 +15051,6 @@
 ||bestpornsubscription.com^
 ||bestpornsubscriptions.com^
 ||bestporntranny.com^
-||bestporntub.bond^
 ||bestporntub.buzz^
 ||bestporntub.lat^
 ||bestporntube.cc^
@@ -15419,7 +15537,6 @@
 ||bigassmilf.com^
 ||bigassmonster.com^
 ||bigassnaked.com^
-||bigassnakedmoms.com^
 ||bigassnude.com^
 ||bigassphotos.com^
 ||bigasspictures.net^
@@ -15552,7 +15669,6 @@
 ||bigcockcam.net^
 ||bigcocker.com^
 ||bigcockfreetube.com^
-||bigcockfuck.com^
 ||bigcockhookup.com^
 ||bigcockhub.com^
 ||bigcockinserts.com^
@@ -15743,7 +15859,6 @@
 ||bigtitscam.net^
 ||bigtitscartoons.com^
 ||bigtitscelebrities.com^
-||bigtitsclips.com^
 ||bigtitscum.com^
 ||bigtitsdiscounts.com^
 ||bigtitsdoctor.com^
@@ -15825,8 +15940,8 @@
 ||bigtitsx.net^
 ||bigtitsxl.com^
 ||bigtitsxxl.com^
+||bigtitsxxx.pics^
 ||bigtitsxxxfree.com^
-||bigtitsxxxpics.com^
 ||bigtitszone.com^
 ||bigtitterrynova.com^
 ||bigtittyfeed.com^
@@ -15881,6 +15996,7 @@
 ||bijouluna.jp^
 ||bijouworld.com^
 ||bijyo-douga.com^
+||bikabikamhu.cn^
 ||bikerplanet.com^
 ||bikerplanet.com.au^
 ||bikerschoice.com^
@@ -15890,7 +16006,6 @@
 ||bikincoli.blogspot.com^
 ||bikini-angels.com^
 ||bikini-heat.com^
-||bikini-photo.blogspot.com^
 ||bikini-pleasure.com^
 ||bikiniav.com^
 ||bikinibabesusa.com^
@@ -15918,10 +16033,13 @@
 ||bilder-von-frauen.ru^
 ||bildkontakte.de^
 ||bildschirmarbeiter.com^
+||bildtelefonsex.com^
 ||bilecikescort.cfd^
 ||bilecikescort.info^
 ||bilecikescortgo.com^
 ||bilecikescorthot2.com^
+||bilecikxkizlar.site^
+||bilecikxsitesi.xyz^
 ||bilgiarsiv.net^
 ||bilix.cc^
 ||bill4399.buzz^
@@ -15930,6 +16048,7 @@
 ||billcosbyrapes.com^
 ||billerw.buzz^
 ||billiger-telefonsex-privat.com^
+||billionairebabes.com.au^
 ||billionairegoddess.com^
 ||billionairesforlove.org^
 ||billionchicago.xyz^
@@ -15973,6 +16092,8 @@
 ||bingolescorthot2.com^
 ||bingolescortred.xyz^
 ||bingolisrehberi.com^
+||bingolxkizlar.site^
+||bingolxsitesi.xyz^
 ||bingoporno.com^
 ||bingosexe.com^
 ||binhoted.com^
@@ -16066,6 +16187,7 @@
 ||bitchmaker.com^
 ||bitchmist.com^
 ||bitchmomporn.com^
+||bitchok.com^
 ||bitchord.org^
 ||bitchpornx.info^
 ||bitchpornxxx.com^
@@ -16090,6 +16212,8 @@
 ||bitlisescort.cfd^
 ||bitlisescortgo.com^
 ||bitlisescorthot2.com^
+||bitlisxkizlar.site^
+||bitlisxsitesi.xyz^
 ||bitloverstudio.com^
 ||bitporn.eu^
 ||bitpornhub.xyz^
@@ -16207,6 +16331,7 @@
 ||blackangelvideo.com^
 ||blackassangels.com^
 ||blackasslovers.org^
+||blackassnpussy.com^
 ||blackasswebcam.com^
 ||blackbarbara.com^
 ||blackbbw.xyz^
@@ -16287,6 +16412,7 @@
 ||blackgodz.com^
 ||blackhardcore.free.fr^
 ||blackhatwebmasters.com^
+||blackheartmagazine.com^
 ||blackhoetube.com^
 ||blackhomemadeporntube.com^
 ||blackhottits.com^
@@ -16447,6 +16573,7 @@
 ||blasianbytch.com^
 ||blastoffwebsite.co.uk^
 ||blautube.com^
+||blavgay.click^
 ||blazedandbizarre.com^
 ||blazinggrace.org^
 ||blazinghosted.com^
@@ -16676,7 +16803,6 @@
 ||bluedominion.com^
 ||bluedoor.com^
 ||bluefrogchicago.com^
-||bluefucking.com^
 ||bluegirlfriends.com^
 ||bluelinesweetss.com^
 ||bluemarialingerie.com^
@@ -16733,7 +16859,6 @@
 ||bndvb.com^
 ||bndvc.com^
 ||bndvg.com^
-||bnescorts.com^
 ||bnewporn.com^
 ||bngpst.com^
 ||bngpt.com^
@@ -16784,6 +16909,7 @@
 ||bobytoys.com^
 ||bocai995.com^
 ||bocaidaquanwang.com^
+||bocekilaclamaistanbul.biz^
 ||bochuang99.com^
 ||bocilbokep.in^
 ||bocilov.world^
@@ -16850,6 +16976,7 @@
 ||bokeb.cc^
 ||bokeb.vip^
 ||bokeb.world^
+||bokebhub.study^
 ||bokeh.wapka.cc^
 ||bokep-indo.com^
 ||bokep-jepang.co^
@@ -16938,6 +17065,7 @@
 ||bokepcrot.business^
 ||bokepcrot.cash^
 ||bokepcrot.coupons^
+||bokepcrot.cv^
 ||bokepcrot.dog^
 ||bokepcrot.fitness^
 ||bokepcrot.gay^
@@ -16967,6 +17095,7 @@
 ||bokepflix.org^
 ||bokepfree.icu^
 ||bokepfull.com^
+||bokepgaycina.online^
 ||bokepgayindonesia.cc^
 ||bokepgayjapan.website^
 ||bokepgaykorea.top^
@@ -17037,6 +17166,7 @@
 ||bokepindo13.bio^
 ||bokepindo13.bond^
 ||bokepindo13.center^
+||bokepindo13.christmas^
 ||bokepindo13.com^
 ||bokepindo13.courses^
 ||bokepindo13.design^
@@ -17093,6 +17223,8 @@
 ||bokepindohd.pro^
 ||bokepindohijab.com^
 ||bokepindohot.net^
+||bokepindoit.com^
+||bokepindolive.vip^
 ||bokepindon.beer^
 ||bokepindon.biz^
 ||bokepindon.buzz^
@@ -17135,6 +17267,7 @@
 ||bokepindoxxi.cfd^
 ||bokepinfo.blog^
 ||bokepinfo.fit^
+||bokepinfo.fitness^
 ||bokepinfo.icu^
 ||bokepinfo.info^
 ||bokepinfo.rent^
@@ -17321,6 +17454,8 @@
 ||boluescorthot2.com^
 ||boluescorts.com^
 ||boluescortx.club^
+||boluxkizlar.site^
+||boluxsitesi.xyz^
 ||bomb-comics.com^
 ||bomba.su^
 ||bombacams.com^
@@ -17733,7 +17868,6 @@
 ||boobse.com^
 ||boobsfan.com^
 ||boobsforfun.com^
-||boobsgames.itch.io^
 ||boobsgifs.com^
 ||boobsgirls.com^
 ||boobshere.com^
@@ -17935,6 +18069,8 @@
 ||borwap.xxx^
 ||borwapxxx.com^
 ||bos.so^
+||boschizmirservisi.xyz^
+||boschservisiizmir.xyz^
 ||boshsoz.com^
 ||boskabeauty.com^
 ||bosnaescortgo.xyz^
@@ -18010,6 +18146,7 @@
 ||boutique69.com^
 ||boutiqueerotic.dk^
 ||boutiqueerotica.com.uy^
+||boutiqueistanbul.co.uk^
 ||boutiquetravesuras.es^
 ||bouttaboo.com^
 ||bovinesexclub.com^
@@ -18022,6 +18159,7 @@
 ||box2you.se^
 ||boxapo.com^
 ||boxav.net^
+||boxbangs.com^
 ||boxbonks.com^
 ||boxcoquine.fr^
 ||boxfrigs.com^
@@ -18152,6 +18290,7 @@
 ||boyjackpot.com^
 ||boykissers.net^
 ||boykoreanxxx.website^
+||boykoreanxxxx.click^
 ||boylove.cc^
 ||boylove.com^
 ||boyloving.com^
@@ -18173,7 +18312,6 @@
 ||boypornsex.com^
 ||boyporntube.com^
 ||boypost.com^
-||boyprencom.shop^
 ||boyprofits.com^
 ||boys-asia.com^
 ||boys-hardcore-pics.com^
@@ -18208,6 +18346,7 @@
 ||boysfucks.com^
 ||boysgayxxx.com^
 ||boyshalfwayhouse.com^
+||boysiq.com^
 ||boyslivecams.com^
 ||boysnaboys.com^
 ||boysnation.com^
@@ -18230,12 +18369,14 @@
 ||boytoyflirt.com^
 ||boytube.tv^
 ||boytubegay.com^
+||boytwinksex.click^
 ||boyvid.com^
 ||boyvideotube.com^
 ||boywankblog.com^
 ||boywankers.cam^
 ||boywankers.com^
 ||boyweek.com^
+||boyxgay.click^
 ||boyxxx.click^
 ||boyxxxkoren.online^
 ||boyxxxtube.com^
@@ -18279,6 +18420,7 @@
 ||braless-public.b-cdn.net^
 ||bralessblog.com^
 ||bralessforever.com^
+||brallofi.info^
 ||bramasacscadi.com^
 ||brameho.nl^
 ||brancosdotados.com^
@@ -18458,6 +18600,7 @@
 ||brazzers.pics^
 ||brazzers.pw^
 ||brazzers.watch^
+||brazzers.ws^
 ||brazzers.xxx^
 ||brazzers3x.com^
 ||brazzers3x.la^
@@ -18602,6 +18745,7 @@
 ||britcambabes.co.uk^
 ||britedirectory.com^
 ||british-mature.com^
+||british-uk-porn.com^
 ||britishamateurporn.net^
 ||britishbabeslive.com^
 ||britishbukkake.com^
@@ -18754,7 +18898,6 @@
 ||brutalbdsmtube.com^
 ||brutalcams.com^
 ||brutalcastings.com^
-||brutalcatfight.com^
 ||brutaldesigner.com^
 ||brutaldiablo.com^
 ||brutaldildos.com^
@@ -18816,7 +18959,6 @@
 ||bstrulydivinesweets.online^
 ||bsxiaoshuo.com^
 ||bszip.com^
-||bt-webworld.com^
 ||bt4.cc^
 ||btas.juggcrew.com^
 ||btbf-vip.com^
@@ -18852,7 +18994,6 @@
 ||bubichat.com^
 ||buby.xyz^
 ||bucaescortgo.xyz^
-||bucaescortilan.com^
 ||bucaescortlar.com^
 ||bucaescortnews.xyz^
 ||bucaescortvitrin.xyz^
@@ -18925,6 +19066,7 @@
 ||bugfucks.com^
 ||bugilonly.com^
 ||bugoutbutter.com^
+||bugstopinc.com^
 ||bugwa.com^
 ||buhaogv.cn^
 ||buharkentescortadresi.xyz^
@@ -19094,6 +19236,9 @@
 ||burdurescortcaddesi.xyz^
 ||burdurescortgo.com^
 ||burdurescorthot2.com^
+||burdurkizlari.site^
+||burdurxkizlar.site^
+||burdurxsitesi.xyz^
 ||bureauofwildaffairs.com^
 ||burero.com^
 ||burgerbarporuba.cz^
@@ -19129,7 +19274,10 @@
 ||bursaeskortbayan.com^
 ||bursahaliyikamak.com^
 ||bursasporteam.com^
+||bursaxkizlar.site^
+||bursaxsitesi.xyz^
 ||burstyourseo.com^
+||burunestetigiankara.biz^
 ||burungbergaris.xyz^
 ||busansexcrimelaw.com^
 ||busbitches.com^
@@ -19189,6 +19337,7 @@
 ||bustyasia.net^
 ||bustyasian.pro^
 ||bustyasiangirls.net^
+||bustyasianporn.online^
 ||bustyasians.click^
 ||bustyasiansmovies.com^
 ||bustyaudra.com^
@@ -19259,6 +19408,7 @@
 ||bustymomsvideo.com^
 ||bustymummy.com^
 ||bustynudebabes.com^
+||bustynudepics.com^
 ||bustynympha.com^
 ||bustyoldsluts.com^
 ||bustyoupi.com^
@@ -19346,7 +19496,6 @@
 ||butterfly-touch.co.uk^
 ||butterflyafrica.com^
 ||butterflyalert.com^
-||butterflyalgaeeg.online^
 ||butterflyargentina.com.ar^
 ||butterflyautumneg.online^
 ||butterflybabes.com.au^
@@ -19519,6 +19668,7 @@
 ||buysex.es^
 ||buytretinoin.online^
 ||buyukcekmeceescortgo.xyz^
+||buyukcekmeceotocekiciistanbul.online^
 ||buyukgoguslerporno.shop^
 ||buyyournudes.com^
 ||buzz.porn^
@@ -19554,6 +19704,7 @@
 ||bvbescu.ro^
 ||bvibe.com^
 ||bvporno.shop^
+||bvty1396.com^
 ||bw7.com^
 ||bwcbeautywellnessco.com^
 ||bwcporn.top^
@@ -19571,7 +19722,9 @@
 ||bxtao.com^
 ||bxum.com^
 ||by75kk.com^
+||byankarali.com^
 ||bybeegiftshop.com^
+||bybqge.com^
 ||bydu.ru^
 ||byfuck.top^
 ||bygoods.com^
@@ -19709,6 +19862,7 @@
 ||calcinhamolhada.com.br^
 ||calculaanalytics.org^
 ||calculadoraperuigv.com^
+||calculatorsgpt.com^
 ||caldamoglie.com^
 ||calendarauditions.com^
 ||calendargirls.co.nz^
@@ -20085,6 +20239,7 @@
 ||cambabes.sex^
 ||cambabes.tube^
 ||cambaddies.com^
+||cambalkonizmir.info^
 ||cambalkontamirat.com^
 ||cambang.com^
 ||cambanger.com^
@@ -20197,7 +20352,6 @@
 ||cambro.tv^
 ||cambro.video^
 ||cambro.vip^
-||cambro.wtf^
 ||cambronadvisory.com^
 ||cambros.tv^
 ||cambrotv.net^
@@ -21344,7 +21498,6 @@
 ||cams4us.org^
 ||cams4videos.com^
 ||cams4you.com^
-||cams6.com^
 ||cams66.com^
 ||cams69.org^
 ||cams88.com^
@@ -21418,7 +21571,6 @@
 ||camsex4.cam^
 ||camsex69.tv^
 ||camsexaction.com^
-||camsexadvisor.com^
 ||camsexamateure.net^
 ||camsexbabe.com^
 ||camsexcams.com^
@@ -21452,6 +21604,7 @@
 ||camsfinder.com^
 ||camsflare.com^
 ||camsfling.com^
+||camsforadults.com^
 ||camsforfree.biz^
 ||camsfree.eu^
 ||camsfree.pl^
@@ -21478,6 +21631,7 @@
 ||camshowsrecorded.com^
 ||camshowstorage.to^
 ||camshowswild.com^
+||camshowtransex.eu^
 ||camshq.info^
 ||camshub.com^
 ||camshubsex.com^
@@ -21550,6 +21704,7 @@
 ||camsrip.com^
 ||camsrips.com^
 ||camssoda.com^
+||camsss.com^
 ||camsstaxus.com^
 ||camsstream.com^
 ||camstandish.ca^
@@ -21610,6 +21765,7 @@
 ||camtocamsex.cam^
 ||camtocamsex.org^
 ||camtocamsexchat.com^
+||camtocamsexe.live^
 ||camtomycam.com^
 ||camtoo.org^
 ||camtool.cfd^
@@ -21827,6 +21983,9 @@
 ||canakkaleescortgo.com^
 ||canakkaleescorthot.com^
 ||canakkaleescorthot2.com^
+||canakkalexkizlar.site^
+||canakkalexkizlari.site^
+||canakkalexsitesi.xyz^
 ||canakkalezaferi.com^
 ||canal-institucional.org^
 ||canal-porno.com^
@@ -21855,7 +22014,6 @@
 ||canaldraft.xyz^
 ||canaldrone.xyz^
 ||canaleconomic.xyz^
-||canalescort.com^
 ||canalescorts.com^
 ||canalesracingstable.com^
 ||canaleuro.xyz^
@@ -21898,7 +22056,6 @@
 ||canalspark.xyz^
 ||canalstage.xyz^
 ||canalstreetloft.com^
-||canaltaronja.cat^
 ||canalthing.xyz^
 ||canalvegas.com^
 ||canalvirtual.org^
@@ -21926,7 +22083,6 @@
 ||candidcreepshots.cc^
 ||candidforum-videos.com^
 ||candidgirls.io^
-||candidladies.com^
 ||candidsexygirls.org^
 ||candidshiny.com^
 ||candidteens.net^
@@ -21986,6 +22142,7 @@
 ||cangcuc.com^
 ||cangku.moe^
 ||canhs.net^
+||canizmirviptransfer.xyz^
 ||cankayaescortgo.xyz^
 ||cankayaescortkim.xyz^
 ||cankayakadin.com^
@@ -21996,8 +22153,10 @@
 ||cankiriescorthot2.com^
 ||cankiriescorts.com^
 ||cankiriescortucuz.com^
+||cankirixkizlar.site^
+||cankirixkizlari.site^
+||cankirixsitesi.xyz^
 ||canli-sex-6.site^
-||canlidiziizle.click^
 ||canlimachd.com^
 ||canliporno.net^
 ||canlisex.net^
@@ -22007,6 +22166,7 @@
 ||canlisex93.site^
 ||canlisex95.site^
 ||canlisex99.site^
+||cannabisindustryexpos.com^
 ||cannaslutz.com^
 ||cannaweed.com^
 ||cannonclam.com^
@@ -22110,6 +22270,7 @@
 ||carlsnellsellschicago.com^
 ||carlsteenlaw.com^
 ||carlystgcaptions.blogspot.com^
+||carlyswrldxxx.vip^
 ||carma.jp^
 ||carmanfox.com^
 ||carmelitaearlsforchicago.com^
@@ -22145,6 +22306,7 @@
 ||carsunpower.cn^
 ||cartclovernotes.com^
 ||cartoon-3x.com^
+||cartoon-freeporn.com^
 ||cartoon-porn-world.com^
 ||cartoon-porn.xxx^
 ||cartoon-pornmovies.com^
@@ -22244,6 +22406,8 @@
 ||casadasgurias.com.br^
 ||casadoscontos.com.br^
 ||casadosnudes.com^
+||casaitaliaizmir.online^
+||casaitaliaizmir.xyz^
 ||casalara-granalacant.com^
 ||casalexibido69.com^
 ||casalingheporno.it^
@@ -22299,6 +22463,7 @@
 ||castingporn.info^
 ||castingporn.org^
 ||castingporn.tv^
+||castingporno.lat^
 ||castingporntube.com^
 ||castingpornvideo.com^
 ||castingvideos.com^
@@ -22322,7 +22487,6 @@
 ||casualglasgow.co.uk^
 ||casualgrannysex.com^
 ||casualhampshire.co.uk^
-||casualhookup.com^
 ||casualindiansex.com^
 ||casualleicester.co.uk^
 ||casualliverpool.co.uk^
@@ -22336,7 +22500,9 @@
 ||casualscotland.co.uk^
 ||casualsex.live^
 ||casualsex69.com^
+||casualsexcontacts.net^
 ||casualsexmeetup.com^
+||casualsexvibe.co.uk^
 ||casualsexwithcrumb.com^
 ||casualteensex.com^
 ||casualwales.co.uk^
@@ -22362,6 +22528,7 @@
 ||catchyporn.com^
 ||catcoxx.com^
 ||categorieporno.com^
+||cateringfirmalariistanbul.xyz^
 ||caterpillarape.xyz^
 ||catertits.com^
 ||catewalk.com^
@@ -22381,6 +22548,7 @@
 ||catoonfuck.com^
 ||catop.ru^
 ||catsis.info^
+||catslovefish.cn^
 ||catty.xyz^
 ||cattysweet.com^
 ||caucasian-porno.top^
@@ -22457,7 +22625,6 @@
 ||cdaxycw.com^
 ||cdcconinc.com^
 ||cddxhy.com.cn^
-||cdeck.info^
 ||cdek-payments.com^
 ||cdek.click^
 ||cdescorts.com^
@@ -22549,6 +22716,7 @@
 ||cdnnb.com^
 ||cdnon.org^
 ||cdnporner.xyz^
+||cdnprn.com^
 ||cdnsexu.com^
 ||cdntraffic.com^
 ||cdntrex-jav.b-cdn.net^
@@ -22713,6 +22881,7 @@
 ||celebrationoflifepetcentre.com^
 ||celebrationoflifepetcentres.com^
 ||celebrationofqueens.com^
+||celebrationofthesea.com^
 ||celebrationpost.com^
 ||celebrationsbasketsandmore.com^
 ||celebratios.com^
@@ -22737,7 +22906,6 @@
 ||celebrity-fakes.net^
 ||celebrity-feet.com^
 ||celebrity-gifting-suite.com^
-||celebrity-leaks.net^
 ||celebrity-naked-pics.blogspot.com^
 ||celebrity-slips.com^
 ||celebrity-thumbs.nl^
@@ -22802,6 +22970,7 @@
 ||celebrityslide.xyz^
 ||celebrityslips.com^
 ||celebritysoftcorevideos.blogspot.com^
+||celebrityspider.com^
 ||celebritysportsnetwork.com^
 ||celebrityswatches.com^
 ||celebritytower.xyz^
@@ -22830,6 +22999,7 @@
 ||celebsepna.com^
 ||celebsex.xyz^
 ||celebsexfake.com^
+||celebsexsecrets.biz^
 ||celebsexy.top^
 ||celebsexyvideos.com^
 ||celebsheight.org^
@@ -22982,6 +23152,7 @@
 ||chadporn.com^
 ||chai-research.com^
 ||chaika.moe^
+||chainagaysex.website^
 ||chainpornhub.xyz^
 ||chajifen.cn^
 ||chakrasamvara.ru^
@@ -23198,7 +23369,6 @@
 ||chatgirl.nl^
 ||chathooker.com^
 ||chathostess.com^
-||chathour.com^
 ||chatincognito.cam^
 ||chatincognitocam.com^
 ||chatinfo.net^
@@ -23253,6 +23423,7 @@
 ||chatsex.online^
 ||chatsex.xxx^
 ||chatsexdate.com^
+||chatsexo.live^
 ||chatsexocam.com^
 ||chatsexvip.com^
 ||chatsexycam.com^
@@ -23394,7 +23565,6 @@
 ||chaudlapin.be^
 ||chauhanestate.com^
 ||chavigoel.com^
-||chavoz.com^
 ||chayk-dd.com^
 ||chaymagazine.org^
 ||chbcams.com^
@@ -23420,6 +23590,8 @@
 ||cheapescortsmumbai.com^
 ||cheapestcams.com^
 ||cheapestsexdolls.com^
+||cheapflightstoistanbul.info^
+||cheapflightstoistanbuluk.co.uk^
 ||cheaplivecams.com^
 ||cheaplivegirls.com^
 ||cheaplivesexwebcam.com^
@@ -23502,6 +23674,7 @@
 ||chemistry.garden^
 ||chengdu-escort.com^
 ||chengguodj.com^
+||chengguomgzaixian.cn^
 ||chenglm.com^
 ||chengrenaishipingong.site^
 ||chengrendouyin.site^
@@ -23518,6 +23691,7 @@
 ||chennaiescortagency.com^
 ||chennaiescortgirl.co.in^
 ||chennaiescortgirl.in^
+||chennaiescorts.net.in^
 ||chennaiescorts.org^
 ||chennaiescortsangels.com^
 ||chennaiescortsclub.com^
@@ -23577,6 +23751,7 @@
 ||chezallure.co.uk^
 ||chezangelique.free.fr^
 ||chezcathy.com^
+||chezhengav.top^
 ||chezlameresixsous.com^
 ||chezonan.fr^
 ||chiacchiere.org^
@@ -23611,6 +23786,7 @@
 ||chicagobuildingviolations.com^
 ||chicagocc.org^
 ||chicagoccapdaycare.com^
+||chicagocenter.org^
 ||chicagocentraltime.com^
 ||chicagocharger.xyz^
 ||chicagoclerkingandrecording.com^
@@ -23799,6 +23975,7 @@
 ||chigaicodon.xyz^
 ||chiggywiggy.com^
 ||chigua.com^
+||chiguamogaiju.cn^
 ||chiguawangmeiridasai.site^
 ||chihiro-subs.com^
 ||chiikawalove.com^
@@ -23834,20 +24011,27 @@
 ||china18porn.click^
 ||chinababe.net^
 ||chinabdsm.com.es^
+||chinablgay.website^
+||chinablxxx.website^
 ||chinabswl.com^
 ||chinachenyang.com^
 ||chinaescorts.org^
 ||chinafuck.art^
 ||chinafuck.click^
+||chinagayav.space^
 ||chinagayfuck.click^
 ||chinagayfuckmovies.click^
 ||chinagayfuckvideos.click^
 ||chinagayporn.one^
+||chinagayporn.store^
 ||chinagaypornclips.click^
 ||chinagaypornmovies.click^
 ||chinagaypornvideos.click^
+||chinagaysexbeat.click^
 ||chinagaysexclips.click^
 ||chinagaysexmovies.click^
+||chinagaysexnest.click^
+||chinagaysexpark.click^
 ||chinagaysexvideos.click^
 ||chinagayxxxclips.click^
 ||chinagayxxxclub.cc^
@@ -23871,7 +24055,7 @@
 ||chinaporn.top^
 ||chinaporn.tv^
 ||chinaporn24.com^
-||chinapornclip18.click^
+||chinapornagay.space^
 ||chinapornclips.shop^
 ||chinapornfree.shop^
 ||chinapornhot.shop^
@@ -23915,6 +24099,7 @@
 ||chinatwinksexvideos.click^
 ||chinatwinkxxxclips.click^
 ||chinatwinkxxxmovies.click^
+||chinatwinkxxxnew.click^
 ||chinatwinkxxxvideos.click^
 ||chinav.sex^
 ||chinawebhub.shop^
@@ -23930,6 +24115,8 @@
 ||chinaxxxvideo.asia^
 ||chinaxxxvideo.com^
 ||chinayouporn.com^
+||chineesegayporn.shop^
+||chineesegaysex.store^
 ||chinese-angels.com^
 ||chinese-pics.vip^
 ||chinese-porn-videos.com^
@@ -23941,6 +24128,8 @@
 ||chinese18pornvideos.click^
 ||chineseadultmovie.org^
 ||chineseav.net^
+||chineseblgay.store^
+||chineseblgayporn.space^
 ||chineseboyporn.cc^
 ||chineseboypornvideos.click^
 ||chineseboysexvideos.click^
@@ -23952,6 +24141,7 @@
 ||chinesecamgirlsplus.com^
 ||chinesecamsplus.com^
 ||chinesecuteboy.com^
+||chinesedramaporn.top^
 ||chineseescort.org^
 ||chinesefreeadult.com^
 ||chinesefreeadult.shop^
@@ -23959,23 +24149,36 @@
 ||chinesefucking.com^
 ||chinesefuckxxxxhd.site^
 ||chinesegay.click^
+||chinesegayav.website^
 ||chinesegayfuck.click^
 ||chinesegayfuckmovies.click^
 ||chinesegayfuckvideos.click^
+||chinesegayhub.website^
 ||chinesegaymale.online^
+||chinesegaymovies.store^
 ||chinesegayporn.click^
+||chinesegayporn.online^
 ||chinesegaypornclips.click^
 ||chinesegaypornmovies.click^
+||chinesegayporntube.website^
 ||chinesegaypornvideos.click^
+||chinesegaypornvideos.website^
+||chinesegaypron.shop^
 ||chinesegays.cc^
 ||chinesegaysex.click^
+||chinesegaysex.online^
 ||chinesegaysexclips.click^
+||chinesegaysexmovie.space^
 ||chinesegaysexmovies.click^
 ||chinesegaysexvideos.click^
+||chinesegaysite.click^
+||chinesegaytube.site^
 ||chinesegayvideo.online^
 ||chinesegayxxx.click^
+||chinesegayxxx.space^
 ||chinesegayxxxclips.click^
 ||chinesegayxxxmovies.click^
+||chinesegayxxxtube.online^
 ||chinesegayxxxvideos.click^
 ||chinesegirls.link^
 ||chinesehdsex.com^
@@ -24005,7 +24208,6 @@
 ||chineseporn.top^
 ||chineseporn.tube^
 ||chineseporn.us^
-||chineseporn18.live^
 ||chineseporn69.com^
 ||chinesepornclip18.click^
 ||chineseporner.click^
@@ -24018,10 +24220,10 @@
 ||chineseporno.pro^
 ||chinesepornonline.com^
 ||chinesepornpie.com^
+||chinesepornshortdrama.top^
 ||chinesepornstream.com^
 ||chineseporntrends.com^
 ||chineseporntube.click^
-||chinesepornvideo18.live^
 ||chinesepornvideos.com.es^
 ||chinesepornvids.com^
 ||chinesepussy.link^
@@ -24062,9 +24264,12 @@
 ||chinesexxx7.com^
 ||chinesexxxtube.com^
 ||chinesexxxvideos.shop^
+||chinessgayporn.online^
+||chinessgayxxx.online^
 ||chink4u.com^
 ||chinkerbella.vip^
 ||chinmaster.com^
+||chinsegayporn.store^
 ||chinuescort.com^
 ||chippendales.com^
 ||chiqescorts.com^
@@ -24121,7 +24326,6 @@
 ||choidangcap6.cc^
 ||choigaigoi.com^
 ||choigaigoi3.cc^
-||choiluke88.com^
 ||choitrai.net^
 ||cholitas.top^
 ||cholitas.us^
@@ -24388,6 +24592,7 @@
 ||citedbeauty.com^
 ||citegay.fr^
 ||citigroupe.com^
+||citirkizankara.net^
 ||citizenanalyst.xyz^
 ||citizensforabettervirginia.com^
 ||citrustube.com^
@@ -25007,12 +25212,14 @@
 ||cmadclicks000.com^
 ||cmangax18.com^
 ||cmature.com^
+||cmbilisimistanbul.xyz^
 ||cmd398.mom^
 ||cmdh.cc^
 ||cmdhu0d.com^
 ||cmdvd.com^
 ||cmesexpo.com^
 ||cmgrl.com^
+||cmi-imc.info^
 ||cmixmovement.xyz^
 ||cmnm.net^
 ||cms-stars.net^
@@ -25042,6 +25249,7 @@
 ||cngsgs.cn^
 ||cnhub.xyz^
 ||cnjavea.net^
+||cnlovehubx18.xyz^
 ||cnmatureporn.click^
 ||cnnamador.com^
 ||cnpics.org^
@@ -25052,6 +25260,7 @@
 ||cnsexfree.com^
 ||cntopedu.cn^
 ||cnv.com^
+||cnwxdm.com^
 ||cnxcamerarentals.com^
 ||cnxhamster.com^
 ||cnxvids.pro^
@@ -25106,7 +25315,6 @@
 ||cockcrazyamateurs.com^
 ||cockdude.click^
 ||cockdude.com^
-||cockdudecom.cam^
 ||cockempire.com^
 ||cockerspanielfolk.com^
 ||cockerspanieltraining.com^
@@ -25237,6 +25445,7 @@
 ||coimbatoreescorts.com^
 ||coinchallenges.com^
 ||coincide.garden^
+||coinmarketankara.best^
 ||coinpornhub.xyz^
 ||coiphimsex.cc^
 ||coiphimsex.icu^
@@ -25465,6 +25674,7 @@
 ||comixxx.net^
 ||comixxx.pics^
 ||comixzilla.com^
+||comizmirsohbet.biz^
 ||comlovescape.com^
 ||comment-scraper.com^
 ||commentseduire.net^
@@ -25571,7 +25781,6 @@
 ||consume.garden^
 ||consumedbykink.com^
 ||consumer.garden^
-||consumersupermall.com^
 ||consumptionjunction.com^
 ||contact-xxx.nl^
 ||contactetflirt.com^
@@ -25701,6 +25910,7 @@
 ||coorr.com^
 ||coozeporn.com^
 ||copcocks.com^
+||copenhagen-ankara-train-tour-package-offers.today^
 ||cophimsexviet.com^
 ||copine-coquine.com^
 ||copperandclover.space^
@@ -25714,6 +25924,7 @@
 ||coqfuq.com^
 ||coqnu.com^
 ||coqporno.net^
+||coqqxs.com^
 ||coqueteosproximos.com^
 ||coquette.com^
 ||coquettebikinis.com^
@@ -25730,6 +25941,8 @@
 ||coreklen.com^
 ||coresampleanalytics.com^
 ||corexxx.com^
+||coriangayporn.store^
+||coriangayxxx.online^
 ||corinalingerie.com^
 ||corinnak.com^
 ||corluescortgo.xyz^
@@ -25741,6 +25954,7 @@
 ||cornotv.com^
 ||cornporntube.com^
 ||cornsporn.com^
+||cornwallshotokankarateclub.co.uk^
 ||coroascaseiras.com^
 ||coroascaseiras.org^
 ||coroasdoxvideos.com^
@@ -25766,6 +25980,9 @@
 ||corumescortkim.xyz^
 ||corumescorts.com^
 ||corumescortu.com^
+||corumxkizlar.site^
+||corumxkizlari.site^
+||corumxsitesi.xyz^
 ||corvanalabs.com^
 ||cos-sun.com^
 ||cosara.com^
@@ -25774,7 +25991,11 @@
 ||coserslove.xyz^
 ||cosmetica-israel.ru^
 ||cosmeticlasergynecology.com^
+||cosmeticsurgerycenteristanbul.xyz^
+||cosmeticsurgeryclinicistanbul.xyz^
+||cosmeticsurgeryistanbul.xyz^
 ||cosmid.net^
+||cosmilego.pl^
 ||cosmo.pink^
 ||cosmopickle.itch.io^
 ||cosmosexy.com^
@@ -26128,7 +26349,6 @@
 ||creampiepornstars.com^
 ||creampieporntrends.com^
 ||creampiesbig.com^
-||creampiesexvideos.com^
 ||creampiesgif.com^
 ||creampietales.com^
 ||creampieteens.com^
@@ -26141,6 +26361,7 @@
 ||creamporn.ai^
 ||creampornclips.com^
 ||creamporno.com^
+||creampornvideos.click^
 ||creampornvideos.com^
 ||creamteenpics.com^
 ||creamtwinkporn.click^
@@ -26176,7 +26397,6 @@
 ||createmymodel.com^
 ||createporn.app^
 ||createporn.com^
-||createporn.eu^
 ||creatinenutbutter.com^
 ||creatingalifeyoulove.org^
 ||creatinmve.garden^
@@ -26213,7 +26433,6 @@
 ||crestedbuttecrateco.com^
 ||crestftgcaptions.blogspot.com^
 ||crewbasex.com^
-||crewemethodists.org^
 ||crgirls.com^
 ||cribbwear.com^
 ||criesuaia.shop^
@@ -26278,6 +26497,7 @@
 ||crude-fetishporn.com^
 ||crudesex.com^
 ||cruel-ballbustings.com^
+||cruel-femdom.com^
 ||cruel-furies.com^
 ||cruel-handjobs.com^
 ||cruel-mistress.net^
@@ -26288,7 +26508,6 @@
 ||cruelbdsm.vip^
 ||cruelchloe.com^
 ||crueldommes.com^
-||cruelmovies.com^
 ||cruelrape.com^
 ||crueltyparty.com^
 ||cruisebare.com^
@@ -26327,8 +26546,8 @@
 ||crymovies.pro^
 ||cryosinternational.com^
 ||cryptoaiporns.com^
+||cryptoankarabuy.best^
 ||cryptodildo.com^
-||cryptoelog.xyz^
 ||cryptoporn.com.es^
 ||cryptoporn.shop^
 ||cryptsexy.xyz^
@@ -26518,6 +26737,7 @@
 ||culturapetnat.com^
 ||culturecreatorslatina.com^
 ||cultwine.co.nz^
+||cum-cannon.com^
 ||cum-desi.com^
 ||cum-facial.com^
 ||cum-games.com^
@@ -26754,6 +26974,7 @@
 ||cumshotsnfacials.com^
 ||cumshotsurprise.com^
 ||cumshotti.com^
+||cumshotvid.vip^
 ||cumshow.org^
 ||cumshow.tv^
 ||cumslut.games^
@@ -26829,7 +27050,6 @@
 ||cup001.com^
 ||cupbutton.xyz^
 ||cupcams.com^
-||cupfox.love^
 ||cupid.com^
 ||cupidbaba.com^
 ||cupidescorts.co.uk^
@@ -26843,6 +27063,7 @@
 ||cupidseden.com^
 ||cupidsescorts.ca^
 ||cupofsingles.com^
+||cuponomics.online^
 ||curas.jp^
 ||curbate.tv^
 ||curbess.com^
@@ -27012,7 +27233,6 @@
 ||cuterussianboys.com^
 ||cutesaa.com^
 ||cutescoloringpages.com^
-||cutesex.site^
 ||cutesexcam.com^
 ||cutesexhd.com^
 ||cutesexmovies.com^
@@ -27128,6 +27348,7 @@
 ||cybersex.sexy^
 ||cybersexgames.net^
 ||cybersexpartner.com^
+||cybersexstation.com^
 ||cybersexting.com^
 ||cybersextube.online^
 ||cybersexuals.com^
@@ -27141,6 +27362,7 @@
 ||cybrothel.com^
 ||cybuzzsc.com^
 ||cycleanalysis.info^
+||cyclechicks.com^
 ||cyclopswarrior.blogspot.com^
 ||cycm2001.com^
 ||cygbw.com^
@@ -27253,7 +27475,6 @@
 ||d0000d.com^
 ||d0g.dog^
 ||d0g.monster^
-||d0g.space^
 ||d0rn.newgrounds.com^
 ||d1339.com^
 ||d17r09u85jydn7.cloudfront.net^
@@ -27284,6 +27505,8 @@
 ||d4rk.club^
 ||d510.cn^
 ||d7223.com^
+||d749.cc^
+||d784.cc^
 ||d7fxd45k9ag59.cloudfront.net^
 ||d8u.com^
 ||d8xxx.com^
@@ -27421,6 +27644,7 @@
 ||dailyhustlerides.com^
 ||dailyindianporn.com^
 ||dailyindiansex.com^
+||dailyindiansex.net^
 ||dailyiporn.com^
 ||dailyjav.co^
 ||dailylesbianclips.com^
@@ -27537,6 +27761,7 @@
 ||danalondonflower.online^
 ||danaporn.com^
 ||danaporn2.best^
+||danaporn3.best^
 ||danbooru.me^
 ||danbooru.online^
 ||dancefloorsbyswanky.com^
@@ -27572,6 +27797,7 @@
 ||danishporn.net^
 ||danitzawrites.com^
 ||danju.info^
+||dankaraokegiadinh.info^
 ||dankos.co.za^
 ||danktees.lol^
 ||dankwank.net^
@@ -27598,6 +27824,7 @@
 ||danskpornofilm.com^
 ||danslenoirparfums.com^
 ||dansmovies.com^
+||dansozkiralamaistanbul.xyz^
 ||dansporn.com^
 ||dansyaku.net^
 ||dantedionys.com^
@@ -27667,6 +27894,7 @@
 ||darkmsstressonline.blogspot.com^
 ||darknaija.com^
 ||darknessporn.com^
+||darknessporn.net^
 ||darknestfantasy.com^
 ||darknetvideos.com^
 ||darknocta.com^
@@ -27698,6 +27926,7 @@
 ||darkx.com^
 ||darkxxx.im^
 ||darkxxxtube.com^
+||darlacrane.net^
 ||darling.wien^
 ||darlingchat.ai^
 ||darlingdays.com^
@@ -27908,6 +28137,7 @@
 ||daynia.live^
 ||dayporner.com^
 ||daysgoneby-porn.blogspot.com.es^
+||daysinnwydhamistanbulhotel.online^
 ||dayspaschicago.com^
 ||daystoon.com^
 ||dayteens.com^
@@ -28075,7 +28305,6 @@
 ||dedmazay.porn^
 ||deegx.com^
 ||deeline.de^
-||deelusionsofgrandeur.blogspot.com^
 ||deep-cfnm.jp^
 ||deep-nude.ai^
 ||deep-nude.co^
@@ -28155,6 +28384,7 @@
 ||deepstrip.com^
 ||deepsukebe.io^
 ||deepsweet.ai^
+||deepthroatcn.top^
 ||deepthroatfeed.com^
 ||deepthroatfucking.vip^
 ||deepthroatgifs.com^
@@ -28235,6 +28465,7 @@
 ||dejavuloveboutique.com^
 ||dejizo.jp^
 ||dekajav.com^
+||dekardonusumistanbul.me^
 ||dekhlo.in^
 ||dekkappaijav.blogspot.com^
 ||dekoningvanalmere.nl^
@@ -28264,6 +28495,7 @@
 ||delhidreamescorts.com^
 ||delhidreamgirls.com^
 ||delhieescorts.in^
+||delhiescort.asia^
 ||delhiescort.co.in^
 ||delhiescort4u.com^
 ||delhiescortclub.com^
@@ -28298,7 +28530,6 @@
 ||delhiescortsservices.in^
 ||delhiescortssite.com^
 ||delhiexcellentescorts.in^
-||delhiexoticescorts.com^
 ||delhifemaleescorts.net^
 ||delhigirls.co.in^
 ||delhigirlsclub.com^
@@ -28389,6 +28620,7 @@
 ||demo2-ecomm.in.ua^
 ||democamp.org^
 ||demodexpreloved.com^
+||demokratizmir.online^
 ||demondeals.itch.io^
 ||demoniq24.pl^
 ||demonporn.net^
@@ -28406,11 +28638,11 @@
 ||denisenkov.org^
 ||denisexport.com^
 ||denizlibayanescortlariniz.com^
+||denizlibayanescortsitesi.com^
 ||denizlibayanescorttr.com^
 ||denizlibizescort.com^
 ||denizlicalis.xyz^
 ||denizlicelikcati.com^
-||denizlielitescort.com^
 ||denizliescort.com^
 ||denizliescort.xyz^
 ||denizliescortbayan.com^
@@ -28440,17 +28672,21 @@
 ||denizliilanlar.com^
 ||denizlikaliteliescort.com^
 ||denizlikiralikescort.com^
-||denizlimerkezescort.com^
 ||denizlimutlusonescort.com^
 ||denizlipamukkaleescort.com^
 ||denizlisaatlikescort.com^
 ||denizlisanalescort.com^
 ||denizlivipescorts.com^
+||denizlixkizlar.site^
+||denizlixsitesi.xyz^
+||denizmirroyal.xyz^
 ||denmo.tv^
 ||denofsimps.club^
 ||denpa.org^
 ||denpasoft.com^
 ||densanalytics.com^
+||dentalpolyclinicistanbul.xyz^
+||dentistanbul.co.uk^
 ||denudeart.com^
 ||denverbeautybar.com^
 ||denverdemocracy.com^
@@ -28509,9 +28745,11 @@
 ||desexoy.com^
 ||deshichudachudi.com^
 ||deshipornvideos.com^
+||deshisex.site^
 ||deshisexvideo.com^
+||deshisexvideo.site^
 ||deshixvideos.com^
-||deshixxxvideo.site^
+||deshixvideos.site^
 ||deshixxxvideos.com^
 ||desi-bhabhi-xxx.net^
 ||desi-bhabhi.site^
@@ -28584,6 +28822,7 @@
 ||desi73.com^
 ||desiadultstory.com^
 ||desiaunty.org^
+||desiauntyporn.com^
 ||desibaba.net^
 ||desibabe.co^
 ||desibabe.io^
@@ -28657,6 +28896,7 @@
 ||designerscanal.xyz^
 ||designersteens.xyz^
 ||designforenterprises.eu^
+||designwalksistanbul.biz^
 ||designyourdick.com^
 ||desihamster.pro^
 ||desihdx.com^
@@ -28918,7 +29158,6 @@
 ||desixclip.net^
 ||desixflix.com^
 ||desixflix.net^
-||desixhub.asia^
 ||desixhub.digital^
 ||desixnxx.club^
 ||desixnxx.info^
@@ -29106,6 +29345,7 @@
 ||devicebondage.com^
 ||devikagupta.in^
 ||devil-galleries.com^
+||devil69porn.cc^
 ||devil69porn.tv^
 ||devil69porn4.com^
 ||devilbutts.com^
@@ -29123,6 +29363,7 @@
 ||devilsfilm.com^
 ||devilsfilm.org^
 ||devilsfilmparodies.com^
+||devilsgals.com^
 ||devilsgangbangs.com^
 ||devilstgirls.com^
 ||devilstranny.com^
@@ -29147,6 +29388,7 @@
 ||devozki.com^
 ||devporn.net^
 ||devstvennici-porno.ru^
+||devt.cn^
 ||devushka-drochit.com^
 ||devwebporn.site^
 ||dewafilm.xyz^
@@ -29182,6 +29424,7 @@
 ||dgdqw.cn^
 ||dgirl.gay^
 ||dgjiayun.cn^
+||dgkanal.com^
 ||dgkanal.in.rs^
 ||dgmillano.com^
 ||dgyjeic.angelfire.com^
@@ -29201,7 +29444,6 @@
 ||diabloporn.mobi^
 ||diablotube.mobi^
 ||diabloverdemx.com^
-||diabloxporn.com^
 ||diabolic.com^
 ||diabpont.com^
 ||dial-rencontre.com^
@@ -29295,6 +29537,7 @@
 ||dianamumbaiescorts.net.in^
 ||dianapost.com^
 ||dianbaoqun.com^
+||dianshijuzhujuewanzhengbanguankan.cn^
 ||dianzubuluo.com^
 ||diaper.porn^
 ||diapermates.com^
@@ -29337,7 +29580,6 @@
 ||dickflash.com^
 ||dickflashvideos.com^
 ||dickflixxx.com^
-||dickflixxxcom.cam^
 ||dickfree.com^
 ||dickfuns.com^
 ||dickgirl.games^
@@ -29396,7 +29638,6 @@
 ||didiloves.com^
 ||didimescortgo.xyz^
 ||didimescorts.com^
-||didis31.xyz^
 ||didisex.com^
 ||die-domina.com^
 ||die-geschichte-der-o.ch^
@@ -29432,6 +29673,7 @@
 ||digitaldesire.com^
 ||digitaler-hotspot.de^
 ||digitalfurbelow.itch.io^
+||digitalgirlies.com^
 ||digitallover.moe^
 ||digitalonlinemommys.com^
 ||digitalpenis.com^
@@ -29455,7 +29697,6 @@
 ||dikeylimit.net^
 ||dikgames.com^
 ||dikhasingh.in^
-||dikijorgazm.ru^
 ||dikkedating.nl^
 ||dikkesexdating.nl^
 ||dikketienerdating.nl^
@@ -29567,6 +29808,7 @@
 ||dirbonks.com^
 ||direct-webcams.com^
 ||directbigboobsreloaded.net^
+||directcasualsex.co.uk^
 ||direction-x.com^
 ||directmodelslive.com^
 ||directorio-webcams.com^
@@ -29607,6 +29849,7 @@
 ||dirty-scat.com^
 ||dirty-sex-chat.co.uk^
 ||dirty-teens.com^
+||dirty-tina.tv^
 ||dirty-words.org^
 ||dirty-xxxvideos.com^
 ||dirty.com^
@@ -29806,6 +30049,7 @@
 ||dirtyrigssocialclub.com^
 ||dirtyriverlabs.com^
 ||dirtyrobotdiner.com^
+||dirtyroleplay.com^
 ||dirtyrottenwhore.com^
 ||dirtyroulette.com^
 ||dirtyroulette.one^
@@ -29827,6 +30071,7 @@
 ||dirtyship.net^
 ||dirtyship.org^
 ||dirtyship.to^
+||dirtyship1.com^
 ||dirtyships.net^
 ||dirtyslut.cfd^
 ||dirtyslut.vip^
@@ -29840,6 +30085,7 @@
 ||dirtysquirrty.com^
 ||dirtysquirters.com^
 ||dirtytalk-ai.com^
+||dirtytalk-app.com^
 ||dirtytalk-live.com^
 ||dirtytalk-telefonsex.com^
 ||dirtytalk101com.skimlinks.com^
@@ -29853,6 +30099,7 @@
 ||dirtytranny.com^
 ||dirtytrannyporn.com^
 ||dirtytransdolls.com^
+||dirtytube.click^
 ||dirtytube.com^
 ||dirtytube.site^
 ||dirtytubes.com^
@@ -29892,7 +30139,6 @@
 ||disciplinaryarts.com^
 ||discordify.net^
 ||discount-escort.ch^
-||discountadult.co.uk^
 ||discountedgayporn.com^
 ||discountedporn.club^
 ||discountedporn.com^
@@ -29982,7 +30228,6 @@
 ||diverseasianvoice.org^
 ||diversionlatina.com^
 ||diversual.com^
-||divinasgt.com^
 ||divinasmendoza.com^
 ||divine-dd.com^
 ||divine-girls.com^
@@ -30044,6 +30289,8 @@
 ||diyarbakirofisescortlari.com^
 ||diyarbakirsitesi.com^
 ||diyarbakirvho.com^
+||diyarbakirxkizlari.site^
+||diyarbakirxsitesi.xyz^
 ||diyarmedya.com^
 ||diyashetty.com^
 ||diyatripathi.com^
@@ -30171,7 +30418,6 @@
 ||docesexo.blogspot.com^
 ||dochki.net^
 ||dochoitinhduc24h.com^
-||docilely.cn^
 ||docjaygirls.com^
 ||docjohnson.com^
 ||docklandet.com^
@@ -30294,6 +30540,8 @@
 ||dogtaboo.com^
 ||dogxxx.net^
 ||dogzoofiliatube.fun^
+||dohaescorts11.me^
+||dohaescorts19.me^
 ||doheraporno.net^
 ||doits.top^
 ||dojing.net^
@@ -30461,6 +30709,7 @@
 ||dominas-muenchen.de^
 ||dominas-privat.com^
 ||dominas.net^
+||dominascout.de^
 ||dominastudio.de^
 ||dominatebeacon.xyz^
 ||dominateclean.com^
@@ -30546,14 +30795,16 @@
 ||donghentai.app^
 ||donghentai.vip^
 ||dongkangsheng.com^
+||dongman11.net^
 ||dongmanmanhua.cn^
 ||dongmantiantang.site^
-||dongsaodi.xxx^
+||dongmanzhuzaigebidejinglingjiangshenmegushi.cn^
 ||dongsex.net^
 ||dongtoico.com^
 ||dongtoico.live^
 ||dongtoico.tv^
 ||dongtoico.us^
+||donhentai.com^
 ||donheroe.com^
 ||donk69.com^
 ||donkparty.com^
@@ -30611,6 +30862,7 @@
 ||doolz.cn^
 ||doomer.org^
 ||doomgirls.com^
+||doommaidens.com^
 ||dooodster.com^
 ||dooporn.com^
 ||dooporn24.com^
@@ -30660,7 +30912,6 @@
 ||dosexvideo.com^
 ||dosexybabes.com^
 ||dosexybabes.mom^
-||dosisdiarias.com^
 ||dostube.com^
 ||dosug-gid.net^
 ||dosug-hub.xyz^
@@ -30825,6 +31076,7 @@
 ||dpptables.com^
 ||dpselection.net^
 ||dpshots.com^
+||dpslutsxxx.com^
 ||dqbedu.com^
 ||dqzs1688.com^
 ||dr-xxxtube.com^
@@ -30956,6 +31208,7 @@
 ||dreamygirls.com^
 ||dreamyporn.ai^
 ||dreamysextube.com^
+||dreamyshortsporn.com^
 ||dreamytransexuals.com^
 ||dreamz.ai^
 ||dreemy.ai^
@@ -31002,6 +31255,7 @@
 ||drklive.xyz^
 ||drknull.org^
 ||drknull.se^
+||drkurtajankara.online^
 ||drlesbianporn.com^
 ||drloribethbisbey.com^
 ||drmad.itch.io^
@@ -31287,6 +31541,7 @@
 ||dumppix.com^
 ||dumps69.com^
 ||dunato.mobi^
+||duncanboats.com^
 ||dunescorts.in^
 ||dungeon-lab.com^
 ||dungeon.com^
@@ -31348,6 +31603,8 @@
 ||duzceescortbayan.org^
 ||duzceescortgo.com^
 ||duzceescorthot2.com^
+||duzcexkizlar.site^
+||duzcexsitesi.xyz^
 ||dv8house.com^
 ||dvangels.com^
 ||dvarenysh-blog.ru^
@@ -31390,6 +31647,7 @@
 ||dycgweb.com^
 ||dygod.com^
 ||dygrafilms.es^
+||dyhu.com.cn^
 ||dyke4k.com^
 ||dyked.com^
 ||dykehq.com^
@@ -31397,7 +31655,6 @@
 ||dylanryder.com^
 ||dymanie.pl^
 ||dynamatures.com^
-||dynamicguide.blogspot.com^
 ||dynamite.mom^
 ||dynamiteprive.nl^
 ||dynasty-portantonio.com^
@@ -31524,8 +31781,10 @@
 ||eastorangewithlove.com^
 ||eastorangewithlove.online^
 ||eastorgies.com^
+||eastpornstudio.com^
 ||eastsussexclinic.com^
 ||eastvideos.com^
+||easy-asianporn.com^
 ||easy-pornvideos.com^
 ||easy-xxxtube.com^
 ||easycamsex.com^
@@ -31539,7 +31798,6 @@
 ||easygaytube.com^
 ||easygayxxx.com^
 ||easyhotpics.com^
-||easyhousewives.com^
 ||easylove-shop.com^
 ||easymilftube.net^
 ||easypic.com^
@@ -31548,6 +31806,7 @@
 ||easypornvideos.cc^
 ||easysex.cc^
 ||easysex.com^
+||easysexcontacts.com^
 ||easysexdate.com^
 ||easysexporn.com^
 ||easysextv.com^
@@ -31856,6 +32115,7 @@
 ||eco-matras.com^
 ||ecoleautoplus.fr^
 ||economicsingle.xyz^
+||econopizza.co.uk^
 ||econou.com^
 ||ecooil-export.cn^
 ||ecoporn.shop^
@@ -31878,7 +32138,6 @@
 ||edd24.de^
 ||eddies.co.jp^
 ||edelpornos.de^
-||edelschlampen.com^
 ||edenamateur.com^
 ||edenbradley.com^
 ||edenfantasys.com^
@@ -31899,6 +32158,9 @@
 ||edirneescortbayan.com^
 ||edirneescortgo.com^
 ||edirneescorthot2.com^
+||edirnexkizlar.site^
+||edirnexkizlari.site^
+||edirnexsitesi.xyz^
 ||edisons.mom^
 ||editworks.co.in^
 ||edmondsadultfamilyhomes.com^
@@ -31941,6 +32203,7 @@
 ||efhd.net^
 ||efidb.de^
 ||efotolab.net^
+||efraimdahl.com^
 ||efs58.com^
 ||efuckt.com^
 ||efukt.com^
@@ -31956,6 +32219,7 @@
 ||eggsroot.com^
 ||eginitiative.org^
 ||egirlfeed.com^
+||egirls.ai^
 ||egirls.wtf^
 ||egmarkett.com^
 ||ego-comme-x.com^
@@ -32048,11 +32312,13 @@
 ||ekocontent.pro^
 ||ekonova.pro^
 ||ekrasbeautymart.com^
+||ekrivefi.info^
+||eksizolukizmir.site^
+||eksperizmir.online^
 ||ekstrabladet.dk^
 ||ekstreanaliz.com^
 ||eksvideos.com^
 ||ektachopra.com^
-||ekull.itch.io^
 ||ekyolou.angelfire.com^
 ||el-ladies.com^
 ||el.nl^
@@ -32073,6 +32339,8 @@
 ||elazigescorthot2.com^
 ||elazigescortvitrin.com^
 ||elazigotoanahtarci.com^
+||elazigxkizlar.site^
+||elazigxsitesi.xyz^
 ||elban.ru^
 ||elblogdelnarco.com^
 ||elblogdepaula.com^
@@ -32114,6 +32382,7 @@
 ||elegantmatures.net^
 ||elegantwaysexquisiteaffairs.com^
 ||elektras.co.uk^
+||elektroniksigaraistanbul.uno^
 ||elektrosexinfo.com^
 ||elekzone.com.cn^
 ||element-beauty.com^
@@ -32148,6 +32417,7 @@
 ||elisgarage.com^
 ||elisitas.angelfire.com^
 ||elisiumescort.com^
+||elitankaraescort.com^
 ||elitarneporno.com^
 ||elitdmodels.com^
 ||elite-barcelona.com^
@@ -32243,6 +32513,7 @@
 ||ellorapediatriccare.com^
 ||ellyettesingleton.com^
 ||ellysbeautybar.com^
+||elmaestrodelporno.com^
 ||elmatadero.cat^
 ||elmundoporno.com^
 ||elneswangy.com^
@@ -32310,6 +32581,7 @@
 ||eminotobursa.com^
 ||emiratescort.com^
 ||emiratesexports.com^
+||emiremlakizmir.online^
 ||emkenobi.com^
 ||emma-wolf.net^
 ||emmadelvesbroughton.com^
@@ -32439,6 +32711,7 @@
 ||engybeauty.com^
 ||enhdsex.com^
 ||eniyierotikfilmler5.cc^
+||eniyiescortankara.com^
 ||enjoy.be^
 ||enjoy3dporn.com^
 ||enjoyangels.com^
@@ -32476,6 +32749,7 @@
 ||enotice.support^
 ||enoughporn.com^
 ||enpeta.com^
+||ensemble-sweet.com^
 ||ensembleitineraire.org^
 ||enslavr.com^
 ||enstagirls.com^
@@ -32528,6 +32802,7 @@
 ||enzorimenez.com^
 ||eo.glgporno.com^
 ||eoepa.cn^
+||eolostudios.itch.io^
 ||eonna69.com^
 ||eoquetemprahj.com^
 ||eorientalporn.com^
@@ -32686,6 +32961,7 @@
 ||erbomov.cc^
 ||ercdex.com^
 ||ercisescort.com^
+||erciyuanporn.top^
 ||erdbeermund.de^
 ||erdoll.com^
 ||ereaderotica.com^
@@ -32917,7 +33193,6 @@
 ||erogays.click^
 ||erogazo-sekurosu.com^
 ||erogazofile.com^
-||erogazoo.net^
 ||erogazoo555.com^
 ||erogazooo.club^
 ||erogazopple.com^
@@ -33032,6 +33307,7 @@
 ||eromanga-sora.com^
 ||eromanga-time.com^
 ||eromanga-umagoya.com^
+||eromanga-yasan.com^
 ||eromanga-yomitai.work^
 ||eromanga.bestadulthub.com^
 ||eromanga.biz^
@@ -33073,7 +33349,6 @@
 ||eromix.de^
 ||erommd-door.com^
 ||erommd-street.com^
-||eromo.org^
 ||eromodels.bz^
 ||eromodels.org^
 ||eromoment.com^
@@ -33083,6 +33358,7 @@
 ||eromotors.com^
 ||eromovi.com^
 ||eromovie-s.com^
+||eromporn.com^
 ||eromyporn.info^
 ||eronaiengineers.com^
 ||eronb.net^
@@ -33131,6 +33407,7 @@
 ||eroro.com^
 ||eros-and-grace.net^
 ||eros-cams.org^
+||eros-freaker.com^
 ||eros-guide.com^
 ||eros-waiblingen.de^
 ||eros.com^
@@ -33195,6 +33472,7 @@
 ||erosologirls.info^
 ||erospace.co^
 ||erosprepagos.com.co^
+||erosrookie.com^
 ||erossceny.ru^
 ||erossf.com^
 ||erosstar.cz^
@@ -33282,6 +33560,7 @@
 ||erotic-photos.net^
 ||erotic-pictures-blog.com^
 ||erotic-roulette.com^
+||erotic-roulette.space^
 ||erotic-toons.com^
 ||erotic-video-chat.ru^
 ||erotic.at^
@@ -33396,6 +33675,7 @@
 ||eroticfilm.tv^
 ||eroticfilms.com^
 ||eroticflex.xyz^
+||eroticforher.com^
 ||eroticfreelivesex.com^
 ||eroticfreewebcams.com^
 ||eroticfuckvids.com^
@@ -33457,7 +33737,6 @@
 ||eroticmassage.com^
 ||eroticmassage.org^
 ||eroticmassagealisa.com^
-||eroticmassageau.shop^
 ||eroticmassagebrazil.top^
 ||eroticmassagefingers.com.au^
 ||eroticmassagelondon.uk^
@@ -33635,6 +33914,7 @@
 ||erotikcam.info^
 ||erotikcams.info^
 ||erotikcamseite.com^
+||erotikchat.site^
 ||erotikclub-interlaken.ch^
 ||erotikclub7.pw^
 ||erotikdating.ro^
@@ -33660,6 +33940,7 @@
 ||erotikfilmsitesi5.cc^
 ||erotikfilmsitesi5.com^
 ||erotikfilmtube.com^
+||erotikfilmtv6.blog^
 ||erotikfind.at^
 ||erotikfind.ch^
 ||erotikforum.at^
@@ -33670,8 +33951,8 @@
 ||erotikgeschichten.tv^
 ||erotikgo.com^
 ||erotikgo.org^
+||erotikhikayem.com^
 ||erotikhistorie.dk^
-||erotikizle.click^
 ||erotikizle.shop^
 ||erotikizle.vip^
 ||erotikizle1.com^
@@ -33683,6 +33964,7 @@
 ||erotikle.click^
 ||erotikle.shop^
 ||erotikle3.lat^
+||erotikle4.lat^
 ||erotiklinjen.org^
 ||erotiklive.net^
 ||erotikmagaza.com^
@@ -33837,6 +34119,8 @@
 ||erzincanescorthot.com^
 ||erzincanescorthot2.com^
 ||erzincanescorts.com^
+||erzincanxkizlar.site^
+||erzincanxsitesi.xyz^
 ||erzurumescort.cfd^
 ||erzurumescort.net^
 ||erzurumescortbayan.org^
@@ -33849,6 +34133,7 @@
 ||erzurumescortvip.com^
 ||erzuruminsaat.com^
 ||erzurumsesveisik.com^
+||erzurumxkizlar.site^
 ||es-hentai.com^
 ||es-pornhub.milfamatuer.com^
 ||es.iporno.com.ar^
@@ -33862,6 +34147,7 @@
 ||escentmachine.com^
 ||escoflix.com^
 ||escogitare.com^
+||escooterizmir.xyz^
 ||escort--berlin.com^
 ||escort-360.de^
 ||escort-advisor.com^
@@ -33878,7 +34164,6 @@
 ||escort-berlin-net.de^
 ||escort-blackburn.com^
 ||escort-bln.com^
-||escort-blond.com^
 ||escort-book.com^
 ||escort-boys-xxx.ru^
 ||escort-breda.com^
@@ -33917,6 +34202,7 @@
 ||escort-guide.xxx^
 ||escort-gurgaon.com^
 ||escort-guru.com^
+||escort-hatun34.xyz^
 ||escort-heerlen.nl^
 ||escort-hellas.com^
 ||escort-helmond.nl^
@@ -33927,8 +34213,12 @@
 ||escort-in-thessaloniki.com^
 ||escort-index.com^
 ||escort-ireland.com^
+||escort-izmir-bayanlari.com^
+||escort-izmir-kizlar.com^
+||escort-izmir-kizlari.com^
 ||escort-kiel-net.de^
 ||escort-ladies-directory.com^
+||escort-ladies-freiburg.de^
 ||escort-ladyluck.com^
 ||escort-leipzig-net.de^
 ||escort-lelystad.nl^
@@ -33962,6 +34252,7 @@
 ||escort-service-amersfoort.nl^
 ||escort-service-delft.nl^
 ||escort-service-dordrecht.nl^
+||escort-service-freiburg.de^
 ||escort-service-goa.in^
 ||escort-service-gouda.nl^
 ||escort-service-heerlen.nl^
@@ -34069,6 +34360,8 @@
 ||escortankaraelden.cfd^
 ||escortankarali.biz^
 ||escortankarali.net^
+||escortankaraw.com^
+||escortankaraxx.com^
 ||escortannonce.net^
 ||escortantep.com^
 ||escortao.com^
@@ -34101,6 +34394,7 @@
 ||escortbayan.net^
 ||escortbayan.org^
 ||escortbayanankaratc.net^
+||escortbayanankaratr.com^
 ||escortbayanantalya.org^
 ||escortbayanardahan.cfd^
 ||escortbayanbayburt.cfd^
@@ -34109,6 +34403,7 @@
 ||escortbayankilis.cfd^
 ||escortbayankirsehir.cfd^
 ||escortbayanlar.com^
+||escortbayanlarankaratr.com^
 ||escortbayanlariz.net^
 ||escortbayanlarizmirde.com^
 ||escortbayanli.com^
@@ -34152,6 +34447,7 @@
 ||escortbursa16.com^
 ||escortbursada.com^
 ||escortbursali.com^
+||escortbursatc.com^
 ||escortcallgirl.in^
 ||escortcallgirlgurgaon.com^
 ||escortcallgirlservice.com^
@@ -34234,6 +34530,7 @@
 ||escortfr.net^
 ||escortfrance.fr^
 ||escortfrauen.de^
+||escortgaymx.com^
 ||escortgaziantep.com^
 ||escortgeel.be^
 ||escortgelderland.com^
@@ -34283,10 +34580,12 @@
 ||escorthub.info^
 ||escorthub.org^
 ||escorthub4u.com^
+||escorthulyaizmirr.com^
 ||escorthun.com^
 ||escortify.co.nz^
 ||escortify.com.au^
 ||escortify.dk^
+||escortilanizmir.com^
 ||escortily.com^
 ||escortily.dk^
 ||escortinamsterdam.net^
@@ -34325,6 +34624,7 @@
 ||escortizmirbayanlar.com^
 ||escortizmireleni.xyz^
 ||escortizmirilan.biz^
+||escortizmirvip.com^
 ||escortjest.com^
 ||escortjkkizlar.com^
 ||escortjobsindelhi.in^
@@ -34337,6 +34637,7 @@
 ||escortkirsehir.com^
 ||escortkisses.com^
 ||escortkiz.com^
+||escortkizlarizmir.com^
 ||escortklgirl2u.com^
 ||escortla.net^
 ||escortlabel.com^
@@ -34349,14 +34650,16 @@
 ||escortlandportugal.com^
 ||escortlandsweden.com^
 ||escortlar253.xyz^
+||escortlar349.xyz^
+||escortlar351.xyz^
 ||escortlar38.xyz^
 ||escortlar380.xyz^
 ||escortlar425.xyz^
-||escortlar430.xyz^
 ||escortlar431.xyz^
 ||escortlaradana.net^
 ||escortlarburda.com^
 ||escortlariyiz.com^
+||escortlarizmir.com^
 ||escortleeuwarden.love^
 ||escortleiden.love^
 ||escortlelystad.love^
@@ -34422,6 +34725,7 @@
 ||escortnoordholland.com^
 ||escortnorte.cl^
 ||escortofitaly.com^
+||escortonlineizmir.com^
 ||escortpasion.com^
 ||escortpasion.vip^
 ||escortperl.com^
@@ -34509,7 +34813,6 @@
 ||escortsathens.gr^
 ||escortsathens.net^
 ||escortsaussie.com^
-||escortsaustralia.com^
 ||escortsaz.com^
 ||escortsbabes.com^
 ||escortsbdsm.com^
@@ -34557,6 +34860,7 @@
 ||escortservice-almelo.vip^
 ||escortservice-almere.vip^
 ||escortservice-amersfoort.vip^
+||escortservice-amsterdam.vip^
 ||escortservice-apeldoorn.vip^
 ||escortservice-arnhem.vip^
 ||escortservice-breda.vip^
@@ -34643,6 +34947,7 @@
 ||escortsgirlsdelhi.com^
 ||escortsgirlslahore.com^
 ||escortsgle.com^
+||escortsgoa.biz^
 ||escortsgreeneyes.com^
 ||escortsgroup.com^
 ||escortsgurgaon.co.in^
@@ -34706,6 +35011,7 @@
 ||escortsinnainital.in^
 ||escortsinnoida.com^
 ||escortsinop.cfd^
+||escortsinpakistan.website^
 ||escortsinrotterdam.nl^
 ||escortsinschiphol.nl^
 ||escortsinshanghai.net^
@@ -34717,7 +35023,6 @@
 ||escortsiteamsterdam.com^
 ||escortsiteantalya.com^
 ||escortsiteantwerp.com^
-||escortsitebeirut.com^
 ||escortsiteburgas.com^
 ||escortsitecancun.com^
 ||escortsitecopenhagen.com^
@@ -34845,6 +35150,7 @@
 ||escortvinden.nl^
 ||escortvip.info^
 ||escortvipbayan.com^
+||escortvipizmir.com^
 ||escortvips.net^
 ||escortvp.com^
 ||escortwala.com^
@@ -34858,6 +35164,7 @@
 ||escortwiz.com^
 ||escortwp.com^
 ||escortws.com^
+||escortxankara.com^
 ||escortxguide.com^
 ||escortxxx.gr^
 ||escortyorkshire.info^
@@ -34909,7 +35216,9 @@
 ||eskisehirescorts.xyz^
 ||eskisehirescortsred.xyz^
 ||eskisehirhayal.com^
+||eskisehirxkizlar.site^
 ||eskisehiryenigun.com^
+||eskort.biz^
 ||eskortankara.cfd^
 ||eskortbayanankara.cfd^
 ||eskortbeylikduzu.com^
@@ -34939,6 +35248,7 @@
 ||esperature.lol^
 ||espiadinhas.com^
 ||esplerp.org^
+||esporntube.com^
 ||espornvideos.com^
 ||esposa-traer-cornudo-cum.porn-300-com.ru^
 ||esposasymaridos.com^
@@ -35002,7 +35312,6 @@
 ||ethicalporn.org^
 ||ethicalpornsites.com^
 ||ethiopianeroticmassage.com^
-||ethnic-gay.com^
 ||ethnic-hotel.com^
 ||ethnicangel.com^
 ||ethnicerotic.com^
@@ -35035,13 +35344,13 @@
 ||etuber.com^
 ||etuber.info^
 ||etuber.mobi^
+||eu-pornhub.com^
 ||eu-reliable.com^
 ||eu.dollstudio.org^
 ||eu71.com^
 ||eubiznis.com^
 ||eufory.de^
 ||eugenia.in^
-||eugenie-escort.com^
 ||eun952.com^
 ||eunosweb.org^
 ||euorpa.eu^
@@ -35563,7 +35872,6 @@
 ||extremechat.com^
 ||extremecockcontrol.com^
 ||extremecocktease.com^
-||extremecomicbook.com^
 ||extremedates.com^
 ||extremedildos.xxx^
 ||extremeebonysex.com^
@@ -35722,7 +36030,6 @@
 ||fabxh.site^
 ||face-pork.com^
 ||face-swap.com^
-||face-your-dreams.com^
 ||facebeautycase.com^
 ||faceboob.com^
 ||facebook-girl.com^
@@ -35846,6 +36153,7 @@
 ||faithbabes.xyz^
 ||faithhopenlove.org^
 ||faithvirgin.com^
+||faitube.com^
 ||faizanali.me^
 ||fak.xxx^
 ||fakboi.org^
@@ -36002,7 +36310,6 @@
 ||famosasnuas.blog^
 ||famosasnuas.blog.br^
 ||famosasnuas.net^
-||famosasnuas.vip^
 ||famosaspeladas.com.br^
 ||famosos-nus-portal.com^
 ||famososnus.blog^
@@ -36464,7 +36771,6 @@
 ||fapornot.com^
 ||fapornot.net^
 ||fappaizuri.me^
-||fappeando.com^
 ||fappedia.com^
 ||fappening.pw^
 ||fappeningb.com^
@@ -36581,6 +36887,7 @@
 ||fapzen.com^
 ||fapzly.com^
 ||fapzone.net^
+||fapzonexxx.com^
 ||fapzoo.com^
 ||fapzoo.fun^
 ||faq.porn^
@@ -36762,7 +37069,6 @@
 ||fatxxxfuck.com^
 ||fatxxxpics.com^
 ||fatxxxtube.com^
-||fatzips.com^
 ||faucetboss.com^
 ||faultlinebar.com^
 ||fauvor-analytics.org^
@@ -36928,7 +37234,6 @@
 ||feetwebcams.com^
 ||feetwonder.com^
 ||feetxxxtube.com^
-||feicuixue.com^
 ||feikras.org^
 ||feise.xyz^
 ||feketeszex.hu^
@@ -37058,7 +37363,6 @@
 ||femdomaiporn.com^
 ||femdomale.com^
 ||femdomball.com^
-||femdombest.com^
 ||femdombi.com^
 ||femdomcams.co.uk^
 ||femdomcamsites.com^
@@ -37111,6 +37415,7 @@
 ||femdomscattube.com^
 ||femdomsecrets.com^
 ||femdomsex.nl^
+||femdomspittingclips.com^
 ||femdomsquad.com^
 ||femdomss.com^
 ||femdomster.com^
@@ -37189,7 +37494,6 @@
 ||femscat.com^
 ||femsexyjoy.com^
 ||femsissy.com^
-||femsupreme.com^
 ||femtasy.com^
 ||femtrap.com^
 ||femwrestlingrooms.com^
@@ -37222,13 +37526,11 @@
 ||ferdafs.itch.io^
 ||ferebeegroupinsights.com^
 ||fergirls.top^
-||feriadelitago.com^
 ||fernandogonzalezdecanales.com^
 ||ferr-art.com^
 ||ferro-video.com^
 ||ferronetwork.com^
 ||ferroviafvm.it^
-||fervourtechnologies.com^
 ||fesselliebe.de^
 ||fessestivites.com^
 ||festadoprazer.com.br^
@@ -37324,6 +37626,7 @@
 ||fetish-xxxmovies.com^
 ||fetish-xxxsex.com^
 ||fetish-xxxtask.com^
+||fetish-xxxwork.com^
 ||fetish-zona.com^
 ||fetish.casa^
 ||fetish.com^
@@ -37548,7 +37851,6 @@
 ||fevrin.com^
 ||fewnewsex.com^
 ||fewporn.pro^
-||feyada.itch.io^
 ||ff-01.com^
 ||ff-03.com^
 ||ff14pvp.cn^
@@ -37600,6 +37902,7 @@
 ||fhg.stormmedia.com^
 ||fhg.trannysmuts.com^
 ||fhgte.com^
+||fhhardware.com^
 ||fhly.live^
 ||fhnation.live^
 ||fhofficial.com^
@@ -37696,7 +37999,6 @@
 ||fikfapcams.com^
 ||fikfaplive.com^
 ||fikfik.sk^
-||fikfok.net^
 ||filasex.top^
 ||file.al^
 ||file4all.com^
@@ -37742,7 +38044,6 @@
 ||filipinapornarchives.com^
 ||filipinapornpictures.com^
 ||filipinapussypatrol.com^
-||filipinasecretcams.com^
 ||filipinastripper.com^
 ||filipinasweetheart.com^
 ||filipinavirgin.net^
@@ -37751,7 +38052,6 @@
 ||filipinocupid.com^
 ||filipinofriendfinder.com^
 ||filipinofuck.com^
-||filipinogayporn.gay^
 ||filipinokisses.com^
 ||fille-en-direct-webcam.com^
 ||fille-sexy.org^
@@ -37896,7 +38196,6 @@
 ||filmitalianixxx.com^
 ||filmitalianixxx.top^
 ||filmizlebabam.icu^
-||filmizlefilmizle.com^
 ||filmizlego1.com^
 ||filmizleyiniz5.cc^
 ||filmleraltxxx1.shop^
@@ -38102,12 +38401,10 @@
 ||findhername.net^
 ||findhernudes.com^
 ||findhotmilf.com^
-||findhussies.com^
 ||findicons.com^
 ||findingbeautypodcast.com^
 ||findingpussy.com^
 ||findlawyersca.com^
-||findloveasia.com^
 ||findlovedate.org^
 ||findmasseurs.com^
 ||findmeadultdates.co.uk^
@@ -38143,6 +38440,7 @@
 ||findsav.com^
 ||findseniordating.com^
 ||findsex.ca^
+||findsexlive.com^
 ||findsexnearme.app^
 ||findsexonline.com^
 ||findsexparty.com^
@@ -38179,6 +38477,7 @@
 ||fineporn.xxx^
 ||finepornmovies.com^
 ||finepornvids.com^
+||finequim.com^
 ||finernudes.com^
 ||finesexmovies.com^
 ||finesextube.com^
@@ -38354,7 +38653,6 @@
 ||fitnudegirls.com^
 ||fitporntube.com^
 ||fitsid.com^
-||fitteasatismerkezi.com^
 ||fitteenbabes.com^
 ||fitting-room.com^
 ||fiu758.com^
@@ -38971,7 +39269,6 @@
 ||forumophilia.com^
 ||forumosexe.top^
 ||forumporn.org^
-||forumsextreme.com^
 ||forumsexyprimecom.com^
 ||forumtransexescort.it^
 ||forumyuristov.ru^
@@ -39030,7 +39327,6 @@
 ||fotosputas.net^
 ||fotosxxx.org^
 ||fotosxxxputas.com^
-||fotosychicas.blogspot.com^
 ||fotovoyeur.at.ua^
 ||fotox.io^
 ||fotoxai.com^
@@ -39167,6 +39463,7 @@
 ||franbaise.com^
 ||francais.top^
 ||francaisporno.fr^
+||france-invest-credit.fr^
 ||franceescortguide.com^
 ||francenudism.eu^
 ||francexe.com^
@@ -39366,6 +39663,7 @@
 ||free-strip-clubs.com^
 ||free-strip-games.com^
 ||free-teen-porn.org^
+||free-telefonsexlinks.com^
 ||free-toplisten.at^
 ||free-tube8.monster^
 ||free-txxx.monster^
@@ -39477,6 +39775,7 @@
 ||freeanimalpornclips.top^
 ||freeanimalspornmovies.com^
 ||freeanimehentai.net^
+||freeanimepassport.com^
 ||freeaporn.com^
 ||freearabianporn.com^
 ||freearabsex.org^
@@ -39606,7 +39905,6 @@
 ||freecscvideos.com^
 ||freeczech.com^
 ||freedailyerotic.com^
-||freedailymovies.net^
 ||freedailyvirgins.com^
 ||freedeepnude.com^
 ||freedesiporn.click^
@@ -40173,6 +40471,7 @@
 ||freepornhd.cc^
 ||freepornhd.pw^
 ||freepornhdonlinegay.com^
+||freepornhdxxx.com^
 ||freepornhelp.com^
 ||freepornhi.com^
 ||freepornhints.com^
@@ -40325,7 +40624,6 @@
 ||freeporntry.com^
 ||freeporntube.com^
 ||freeporntube.net^
-||freeporntube.su^
 ||freeporntube.tv^
 ||freeporntubes.world^
 ||freepornturn.com^
@@ -40427,7 +40725,6 @@
 ||freesex.su^
 ||freesex.watch^
 ||freesex.xxx^
-||freesex5.com^
 ||freesex500.com^
 ||freesexalbum.com^
 ||freesexarab.com^
@@ -40534,9 +40831,9 @@
 ||freeshemale.porn^
 ||freeshemalecams.net^
 ||freeshemalegalleries.org^
+||freeshemaleporn.club^
 ||freeshemaleporn.tv^
 ||freeshemalepornpics.com^
-||freeshemalesex.com^
 ||freeshemalesource.com^
 ||freeshemalespics.com^
 ||freeshemalesporno.com^
@@ -41089,7 +41386,6 @@
 ||fsiblog3.club^
 ||fsiblog4.beauty^
 ||fsiblog5.beauty^
-||fsiblog5.com^
 ||fsiblog5.net^
 ||fsiblogcom.com^
 ||fsiblogvideo.com^
@@ -41186,6 +41482,7 @@
 ||fuck-mother.com^
 ||fuck-my-wife.tv^
 ||fuck-porn-videos.com^
+||fuck-scene.com^
 ||fuck-sites.com^
 ||fuck-sites.net^
 ||fuck-suck.com^
@@ -41244,7 +41541,6 @@
 ||fuckattract.com^
 ||fuckatube.com^
 ||fuckbabes.pro^
-||fuckbbw.com^
 ||fuckbenjohnsonmd.com^
 ||fuckbestvideo.com^
 ||fuckblackgf.com^
@@ -41536,6 +41832,7 @@
 ||fuckmesensei.com^
 ||fuckmestud.com^
 ||fuckmetube.mobi^
+||fuckmilf.club^
 ||fuckmilfpics.com^
 ||fuckmilfvideos.com^
 ||fuckmimimi.com^
@@ -41606,7 +41903,6 @@
 ||fucks4me.com^
 ||fucksamples.com^
 ||fucksaz.com^
-||fuckserve.com^
 ||fucksexvideos.com^
 ||fucksexybabe.homes^
 ||fucksexybabes.com^
@@ -41881,6 +42177,7 @@
 ||fullscat.org^
 ||fullscatmovies.club^
 ||fullsceneporn.com^
+||fullsex.click^
 ||fullsex.hu^
 ||fullsex.me^
 ||fullsex.net^
@@ -42089,7 +42386,6 @@
 ||fuskator.me^
 ||fuskator.site^
 ||fusker.xxx^
-||fuskered.com^
 ||fussshaar.beauty^
 ||fustasex.com^
 ||futa.porn^
@@ -42108,6 +42404,7 @@
 ||futanariaiporn.com^
 ||futanariasex.com^
 ||futanaribigtits.com^
+||futanaribride.com^
 ||futanaridick.com^
 ||futanaridom.com^
 ||futanarihq.com^
@@ -42223,7 +42520,6 @@
 ||g2fame.com^
 ||g2h.tw^
 ||g433.com^
-||g4guyscom.lifestyle^
 ||g670.com^
 ||g6hentai.com^
 ||g769.com^
@@ -42257,6 +42553,7 @@
 ||gagthegirl.net^
 ||gai.vn^
 ||gai007.com^
+||gaiaontop.com^
 ||gaicaocap.xyz^
 ||gaichanh.co^
 ||gaidam18.com^
@@ -42505,7 +42802,6 @@
 ||gangbangsquad.com^
 ||gangbangvids.org^
 ||ganggay.cc^
-||ganggay.site^
 ||gangpartyporn.com^
 ||gangping.org.cn^
 ||gangporntube.com^
@@ -42658,6 +42954,7 @@
 ||gay-hookups.com^
 ||gay-ikemen.com^
 ||gay-indians.com^
+||gay-inside.de^
 ||gay-introductions.com^
 ||gay-jp.com^
 ||gay-kontakte.ch^
@@ -42813,7 +43110,6 @@
 ||gayamateurvideo.com^
 ||gayanalbunny.com^
 ||gayandlesbianhomestays.com^
-||gayannonces.com^
 ||gayanzeigen.ch^
 ||gayarabclub.com^
 ||gayarizona.com^
@@ -43072,7 +43368,6 @@
 ||gaydudes.online^
 ||gaydudesfucking.click^
 ||gaydudesfucking.com^
-||gaydudesfuckingcom.gay^
 ||gaydvdempire.click^
 ||gaydvdempire.com^
 ||gaydvds.co.uk^
@@ -43257,6 +43552,7 @@
 ||gayhubcams.com^
 ||gayhunks.pro^
 ||gayicony.com^
+||gayimages.net^
 ||gayimg.com^
 ||gayincestporn.net^
 ||gayindonesian.com^
@@ -43279,7 +43575,6 @@
 ||gayjpn.surf^
 ||gayjpnet.asia^
 ||gayjuice.com^
-||gayjungcom.shop^
 ||gaykinkyporn.click^
 ||gaykinkyporn.com^
 ||gaykinkystories.com^
@@ -43315,7 +43610,6 @@
 ||gaylordtheentertainer.com^
 ||gaylovexhub.com^
 ||gayltaylor.com^
-||gaylussite.com.cn^
 ||gaylusts.com^
 ||gaymachoporn.pro^
 ||gaymadoo.com^
@@ -43370,7 +43664,6 @@
 ||gaymenwebcams.net^
 ||gaymerfeet.com^
 ||gaymes.net^
-||gaymesnet.lol^
 ||gaymilehigh.com^
 ||gaymilitaryflix.com^
 ||gayminator.com^
@@ -43448,6 +43741,7 @@
 ||gayporn-desire.com^
 ||gayporn-effect.com^
 ||gayporn-entree.com^
+||gayporn-envoy.com^
 ||gayporn-factor.com^
 ||gayporn-fervor.com^
 ||gayporn-fuck.com^
@@ -43532,19 +43826,14 @@
 ||gayporncastng.xyz^
 ||gaypornchance.com^
 ||gaypornchina.com^
-||gaypornclipsden.click^
-||gaypornclipshall.click^
 ||gaypornclipslive.click^
 ||gaypornclipsnest.click^
 ||gaypornclipson.click^
 ||gaypornclipsplace.click^
-||gaypornclipsroad.click^
 ||gaypornclipsroom.click^
-||gaypornclipssoft.click^
 ||gaypornclipsspot.click^
 ||gaypornclipstrail.click^
 ||gaypornclipsup.click^
-||gaypornclipsway.click^
 ||gayporncloud.com^
 ||gaypornclub.cc^
 ||gayporncollegeboy.xyz^
@@ -43625,6 +43914,7 @@
 ||gaypornhotelrom.xyz^
 ||gaypornhotelroom.xyz^
 ||gaypornhouse.click^
+||gaypornhq.com^
 ||gaypornhub.pro^
 ||gaypornhub.xyz^
 ||gaypornhungdaddy.xyz^
@@ -43719,7 +44009,6 @@
 ||gaypornovideos.biz^
 ||gaypornoworld.com^
 ||gaypornoxxx.net^
-||gaypornpack.click^
 ||gaypornparty.com^
 ||gaypornpassionat.xyz^
 ||gaypornpassionate.xyz^
@@ -43835,6 +44124,7 @@
 ||gaypornvoyeurfn.xyz^
 ||gaypornvoyeurfun.xyz^
 ||gaypornwatch.com^
+||gaypornway.com^
 ||gaypornwebcamfn.xyz^
 ||gaypornwebcamfun.xyz^
 ||gaypornwebsite.com^
@@ -43946,22 +44236,15 @@
 ||gaysexclips.click^
 ||gaysexclipsall.click^
 ||gaysexclipsbeam.click^
-||gaysexclipsblock.click^
-||gaysexclipschest.click^
-||gaysexclipscore.click^
 ||gaysexclipscrate.click^
 ||gaysexclipsdomain.click^
 ||gaysexclipsfull.click^
-||gaysexclipsglow.click^
 ||gaysexclipsground.click^
 ||gaysexclipshall.click^
 ||gaysexclipshard.click^
 ||gaysexclipshome.click^
-||gaysexclipsin.click^
 ||gaysexclipslab.click^
-||gaysexclipsnext.click^
 ||gaysexclipsone.click^
-||gaysexclipspoint.click^
 ||gaysexclipsset.click^
 ||gaysexclipssmart.click^
 ||gaysexclipsspace.click^
@@ -44017,7 +44300,6 @@
 ||gaysexvideoskit.click^
 ||gaysexvideosmax.click^
 ||gaysexvideosmood.click^
-||gaysexvideosout.click^
 ||gaysexvideospath.click^
 ||gaysexvideospeak.click^
 ||gaysexvideosplus.click^
@@ -44074,7 +44356,6 @@
 ||gaysphoto.com^
 ||gayspiralstories.com^
 ||gaysplaylive.com^
-||gayspnk.com.cn^
 ||gaysporn.online^
 ||gaysporn.org^
 ||gayspornhub.com^
@@ -44216,7 +44497,6 @@
 ||gayvids.cam^
 ||gayvids.tube^
 ||gayvids.tv^
-||gayvids.xyz^
 ||gayvidsclub.cam^
 ||gayvidsclub.com^
 ||gayvidster.cc^
@@ -44263,7 +44543,6 @@
 ||gayxps.com^
 ||gayxsex.com^
 ||gayxtapes.tw^
-||gayxthai.quest^
 ||gayxtube.cc^
 ||gayxtv.com^
 ||gayxvideo.asia^
@@ -44295,15 +44574,11 @@
 ||gayxxxclipsbox.click^
 ||gayxxxclipscabin.click^
 ||gayxxxclipscloud.click^
-||gayxxxclipsnode.click^
 ||gayxxxclipspark.click^
 ||gayxxxclipspulse.click^
-||gayxxxclipsrealm.click^
 ||gayxxxclipsshell.click^
-||gayxxxclipsside.click^
 ||gayxxxclipsspark.click^
 ||gayxxxclipstip.click^
-||gayxxxclipsworld.click^
 ||gayxxxclipszone.click^
 ||gayxxxdream.com^
 ||gayxxxfilms.com^
@@ -44328,7 +44603,6 @@
 ||gayxxxvideos.click^
 ||gayxxxvideoscore.click^
 ||gayxxxvideoshall.click^
-||gayxxxvideosnet.click^
 ||gayxxxvideosone.click^
 ||gayxxxvideosstore.click^
 ||gayxxxvideosstudio.click^
@@ -44337,7 +44611,6 @@
 ||gayxxxvids.click^
 ||gayxxxwave.click^
 ||gayxxxway.cc^
-||gayxxxway.click^
 ||gayxxxworld.com^
 ||gayxxxxhd.com^
 ||gayxxxxtube.com^
@@ -44449,7 +44722,6 @@
 ||gefickt.online^
 ||geficktporno.com^
 ||gegtop.ru^
-||gehazk.com^
 ||geheimedates.net^
 ||geheimeflirts.net^
 ||geheimelust.net^
@@ -44486,7 +44758,6 @@
 ||geilegratisporno.com^
 ||geilehoeren.net^
 ||geilehuren.net^
-||geilekontakte.ch^
 ||geileladyboys.nl^
 ||geileleraressen.nl^
 ||geilemaedchen.com^
@@ -44855,6 +45126,7 @@
 ||gfbug.com^
 ||gfcxx.com^
 ||gfd725.com^
+||gfdick.com^
 ||gfdicks.com^
 ||gfdir.com^
 ||gfdisk.com^
@@ -44870,9 +45142,11 @@
 ||gflashy.com^
 ||gfleaks.com^
 ||gfmaps.com^
+||gfmaths.com^
 ||gfmethod.com^
 ||gfmh.app^
 ||gfmovietube.com^
+||gfmp4.com^
 ||gfnudephotos.com^
 ||gfnyt.com^
 ||gfpics.com^
@@ -44910,7 +45184,6 @@
 ||ggccxpj004.xyz^
 ||ggccxpj005.xyz^
 ||ggccxpj006.xyz^
-||ggchzzz.com^
 ||ggdcontest.com^
 ||ggffcc.com^
 ||ggffx.com^
@@ -44935,7 +45208,6 @@
 ||ggvn.xyz^
 ||ggwhw.com.cn^
 ||ggwlive.com^
-||ggxiyou.xyz^
 ||gh12653.com^
 ||ghanacbc.org^
 ||ghanahookup.com^
@@ -44949,6 +45221,7 @@
 ||ghettoblacktail.com^
 ||ghettodoorway.com^
 ||ghettoebonyporn.com^
+||ghettogagger.com^
 ||ghettogaggers.com^
 ||ghettogaggersblog.com^
 ||ghettogaggerstube.com^
@@ -44974,6 +45247,7 @@
 ||giantessa.net^
 ||giantessbooru.com^
 ||giantesscity.com^
+||giantessdebora.com^
 ||giantessfan.com^
 ||giantessfetishvids.com^
 ||giantesskatelyn.com^
@@ -45077,7 +45351,6 @@
 ||gigapornstars.com^
 ||gigapron.com^
 ||gigasex.hu^
-||gigaxxx.com^
 ||giggleofgays.com^
 ||giggles.com^
 ||gighd.me^
@@ -45175,7 +45448,6 @@
 ||girl-pix.to^
 ||girl-rape.com^
 ||girl.live^
-||girl4escort.com^
 ||girl4fun.co.in^
 ||girl543.com^
 ||girla.me^
@@ -45341,7 +45613,6 @@
 ||girlsbush.com^
 ||girlsbusiness.xyz^
 ||girlscafe.xyz^
-||girlscam.net^
 ||girlscandals.com^
 ||girlscanner.cc^
 ||girlscanner.com^
@@ -45626,6 +45897,7 @@
 ||glamourbabes.net^
 ||glamourbabez.com^
 ||glamourcon.com^
+||glamouresse-fetishescort.com^
 ||glamourfilms.com^
 ||glamourgirlsofthesilverscreen.com^
 ||glamourholes.com^
@@ -45673,7 +45945,6 @@
 ||globaldatingrevolution.com^
 ||globalebony.com^
 ||globalfastenersexports.com^
-||globalgayclub.com^
 ||globalgirlescort.com^
 ||globalgirlsorg.com^
 ||globalheroes.casa^
@@ -45798,7 +46069,6 @@
 ||goadult.org^
 ||goadultcams.com^
 ||goaescort.co.in^
-||goaescort.net^
 ||goaescortclub.com^
 ||goaescorts69.com^
 ||goaescortsagency.in^
@@ -46160,6 +46430,7 @@
 ||goodbro98.xyz^
 ||gooddykeporn.com^
 ||goodfon.com^
+||goodgay.click^
 ||goodgay.work^
 ||goodgayp.click^
 ||goodgaysex.com^
@@ -46367,6 +46638,7 @@
 ||gotanynudes.tv^
 ||gotasex.com^
 ||gotblop.com^
+||gotd.us^
 ||goteen.top^
 ||gotfilled.com^
 ||gotgaymen.com^
@@ -46479,6 +46751,7 @@
 ||grababevv.com^
 ||grabporn.me^
 ||grabpussy.com^
+||graby.org^
 ||gracefullysingle.org^
 ||gracefulmilf.com^
 ||gracefulmom.com^
@@ -46588,7 +46861,6 @@
 ||granniepornvideo.com^
 ||grannies.xxx^
 ||granniesfucked.com^
-||granniesfuckmeet.com^
 ||granniessex.net^
 ||granny-anal.com^
 ||granny-bestporn.com^
@@ -46613,7 +46885,6 @@
 ||granny-xxx.pro^
 ||granny-xxxmovies.com^
 ||granny-xxxporn.com^
-||granny-xxxsex.com^
 ||granny-xxxtube.com^
 ||granny-xxxvideos.com^
 ||granny-zoekt-sex.nl^
@@ -46927,6 +47198,7 @@
 ||gratispornofilm.top^
 ||gratispornofilmen.com^
 ||gratispornofilmen.net^
+||gratispornofilmen.org^
 ||gratispornofilmer.com^
 ||gratispornogirls.com^
 ||gratispornos.xxx^
@@ -47089,6 +47361,7 @@
 ||grieflovegoddess.com^
 ||grigtube.com^
 ||grimacesantanallc.com^
+||grimdark-studios.itch.io^
 ||grimexcrew.com^
 ||grimexxxcrew2.com^
 ||grimhelm.wordpress.com^
@@ -47253,7 +47526,6 @@
 ||guiagay.com^
 ||guiagaycolombia.com^
 ||guialuxacompanhantes.com.br^
-||guidaerotica.com^
 ||guidedbyglow.com^
 ||guidelagodicomo.com^
 ||guidelinesweet.xyz^
@@ -47301,13 +47573,11 @@
 ||guochanmengnangaygayxxgv.cn^
 ||guochanyoudayouhaokandepptmo8e.asia^
 ||guofengyuju.com^
-||guosejiaren.cn^
 ||guoshitc.com^
 ||guoyou.lat^
 ||gupchup.app^
 ||guppy.live^
 ||guradoruinochi.com^
-||gurgaon-escorts.biz^
 ||gurgaoncallgirlagency.in^
 ||gurgaoncallgirlnumber.com^
 ||gurgaoncallgirls.in^
@@ -47359,6 +47629,7 @@
 ||guyanawiki.org^
 ||guyatv.cc^
 ||guybone.com^
+||guyformatures.com^
 ||guygay.blue^
 ||guyplace.com^
 ||guyporntube.com^
@@ -47369,6 +47640,7 @@
 ||guysgonaked.com^
 ||guysinfohub.com^
 ||guysinsweatpants.com^
+||guysloveguysblog.com^
 ||guysnextdoor.blogspot.com^
 ||guysnightlife.com^
 ||guyspy.com^
@@ -47396,7 +47668,6 @@
 ||gvnvh18.com^
 ||gvol.gay^
 ||gvt6s.gay^
-||gvv3r.gay^
 ||gvwfl.gay^
 ||gw76h.com^
 ||gwa-industrietechnik.ru^
@@ -47474,7 +47745,6 @@
 ||h2porn.com^
 ||h2porn.mobi^
 ||h379.com^
-||h4610.com^
 ||h4g3z1-nsfw.web.app^
 ||h4o4.com^
 ||h5-galaxy.com^
@@ -47807,7 +48077,6 @@
 ||handjoblibrary.com^
 ||handjoblover.com^
 ||handjoborgy.com^
-||handjobporn.click^
 ||handjobporn.top^
 ||handjobqueens.com^
 ||handjobreviewer.com^
@@ -47816,6 +48085,7 @@
 ||handjobsexmovies.com^
 ||handjobtube4free.com^
 ||handjobxxx.com^
+||handmades.shop^
 ||handpaintedswinger.com^
 ||handsfromheaven.ca^
 ||handsoffmyporn.com^
@@ -48731,6 +49001,7 @@
 ||hdporn92.cc^
 ||hdporn92.center^
 ||hdporn92.com^
+||hdporn92.net^
 ||hdporn92.to^
 ||hdporn97.com^
 ||hdporna.site^
@@ -48812,7 +49083,6 @@
 ||hdpornofilmek.hu^
 ||hdpornoguru51.click^
 ||hdpornoguru58.click^
-||hdpornoguru73.click^
 ||hdpornoizle.xxx^
 ||hdpornoizleabi.com^
 ||hdpornok.com^
@@ -48831,6 +49101,7 @@
 ||hdpornox.com^
 ||hdpornoxvideos.com^
 ||hdpornpack.com^
+||hdpornparty.com^
 ||hdpornpics.com^
 ||hdpornpics.tv^
 ||hdpornpics.xxx^
@@ -48849,6 +49120,7 @@
 ||hdpornstarz.com^
 ||hdpornsx.com^
 ||hdpornt.com^
+||hdpornteen.com^
 ||hdporntop.com^
 ||hdporntube.mobi^
 ||hdporntube.vip^
@@ -49206,7 +49478,6 @@
 ||healthytravelbeautytips.info^
 ||healthywealthyloved.com^
 ||heardandloved.org^
-||hearingaidsolutionsfla.com^
 ||hearsaybeauty.com^
 ||heartbeatmoment.love^
 ||heartbreakers.gallery^
@@ -49440,6 +49711,7 @@
 ||hentai-cosplays.com^
 ||hentai-covers.site^
 ||hentai-dude.ru^
+||hentai-e.org^
 ||hentai-fap.fr^
 ||hentai-flash.com^
 ||hentai-for.net^
@@ -49482,6 +49754,7 @@
 ||hentai-party.com^
 ||hentai-party.net^
 ||hentai-pass.com^
+||hentai-passion.net^
 ||hentai-pics.com^
 ||hentai-pics.info^
 ||hentai-pictures.com^
@@ -49506,6 +49779,7 @@
 ||hentai-top100.com^
 ||hentai-video-xxx.com^
 ||hentai-vids.com^
+||hentai-vostfr.net^
 ||hentai-witch.com^
 ||hentai-zona.com^
 ||hentai-zona.ru^
@@ -49696,6 +49970,7 @@
 ||hentaidestiny.com^
 ||hentaidiaries.com^
 ||hentaidirectory.org^
+||hentaidl.site^
 ||hentaidls.com^
 ||hentaido.com^
 ||hentaidream.fun^
@@ -49936,6 +50211,7 @@
 ||hentaiporn.com^
 ||hentaiporn.com.es^
 ||hentaiporn.fans^
+||hentaiporn.li^
 ||hentaiporn.me^
 ||hentaiporn.one^
 ||hentaiporn.tube^
@@ -50399,6 +50675,7 @@
 ||heyuri.net^
 ||heyzo.com^
 ||heyzoo.net^
+||hftcomics.com^
 ||hfygha.cn^
 ||hg-deli.com^
 ||hg88533.com^
@@ -50434,7 +50711,6 @@
 ||hi-ass.com^
 ||hi-bana.com^
 ||hi-bed.com^
-||hi-bee.com^
 ||hi-bug.com^
 ||hi-cafe.com^
 ||hi-chu.jp^
@@ -50653,7 +50929,6 @@
 ||hindimom.icu^
 ||hindiporn.com.es^
 ||hindiporn.rodeo^
-||hindiporn.shop^
 ||hindiporn.site^
 ||hindiporn.su^
 ||hindiporn.top^
@@ -50910,12 +51185,14 @@
 ||hittaporr.eu^
 ||hitx.xxxstatistics.com^
 ||hitxhot.org^
+||hitxxx.com^
 ||hitzefrei.com^
 ||hiveworkscomics.com^
 ||hiwebxseries.hot^
 ||hiyopi.com^
 ||hizketan.com^
 ||hjd2048.com^
+||hjertelysten.no^
 ||hjq.org.cn^
 ||hjsq16.cc^
 ||hjsq17.cc^
@@ -51019,7 +51296,6 @@
 ||hohojtv.online^
 ||hokagay.com^
 ||hokagay.ru^
-||hokagaycom.gay^
 ||hokitimesweet.com^
 ||hokusetsu-blenda.jp^
 ||holaporno.xxx^
@@ -51276,7 +51552,6 @@
 ||homosexualsvideo.com^
 ||homosexualtube.com^
 ||homosexuapiens.com^
-||homosexuele.nl^
 ||homosexuellporno.com^
 ||homosrus.com^
 ||homotography.blogspot.com^
@@ -51350,6 +51625,7 @@
 ||hookup-sites.net^
 ||hookup-websites.com^
 ||hookup.com^
+||hookupcam.com^
 ||hookupeasytonight.com^
 ||hookupfriendfinder.net^
 ||hookupgeek.com^
@@ -51381,7 +51657,6 @@
 ||hooves-art.newgrounds.com^
 ||hopaescort.cfd^
 ||hopaescortbayanlar.xyz^
-||hopdem.net^
 ||hopelovecommunitycare.com^
 ||hopequestgroup.org^
 ||hopingforsex.com^
@@ -51393,7 +51668,6 @@
 ||hormuzgays.com^
 ||hormuzgayz.com^
 ||hornbunny.com^
-||hornedlizardstudios.itch.io^
 ||horneyhd.com^
 ||horniestcams.com^
 ||hornstown.com^
@@ -51734,6 +52008,7 @@
 ||hot-sex-videos.com^
 ||hot-sex-videos.net^
 ||hot-sex.link^
+||hot-sexlinks.com^
 ||hot-sexy-teen.com^
 ||hot-sexyteens.com^
 ||hot-sexyxx.com^
@@ -51801,7 +52076,6 @@
 ||hotamateurmilfs.blogspot.com^
 ||hotamateurpictures.com^
 ||hotamateurpornpics.com^
-||hotanalporn.com^
 ||hotanalpornvideos.com^
 ||hotanalvids.com^
 ||hotanalxxx.com^
@@ -51919,6 +52193,7 @@
 ||hotcandyland.com^
 ||hotcartoon.com.br^
 ||hotcartoonblog.com^
+||hotcartoonpornpics.com^
 ||hotcartoonstore.com^
 ||hotcast.fr^
 ||hotcelebrities-vk.com^
@@ -51977,7 +52252,6 @@
 ||hotdirtymom.com^
 ||hotdreamgirls.com^
 ||hotdreams.com.br^
-||hotdreamsxxx.com^
 ||hotdrillporn.com^
 ||hote-hel.com^
 ||hotebonycamgirls.com^
@@ -52298,7 +52572,6 @@
 ||hotmilfhunter.com^
 ||hotmilfnude.com^
 ||hotmilfphotos.com^
-||hotmilfphotos.online^
 ||hotmilfpics.com^
 ||hotmilfpics.net^
 ||hotmilfpics.xyz^
@@ -52938,7 +53211,6 @@
 ||hpjav.tv^
 ||hplives.com^
 ||hporn.org^
-||hprpc.cn^
 ||hpyjmp.com^
 ||hpyrdr.com^
 ||hpyww.cn^
@@ -53324,20 +53596,15 @@
 ||huangguoai.fit^
 ||huangguoaiduanjujiao.site^
 ||huangguoaijubensheng.site^
-||huangguoaijukan.com^
 ||huangguodrama.ai^
 ||huangguoduanjupingta.site^
-||huangguojuchangkan.com^
-||huangguojule.com^
 ||huangguojulin.com^
-||huangguojushe.com^
 ||huangguojuxiang.com^
 ||huangse.love^
 ||huanhuai.cn^
 ||huanlanwang.com^
 ||huaqun88.com^
 ||huarenfm.com^
-||huase3.vip^
 ||huashi6.com^
 ||huaxiagirls.com^
 ||huaxiangjiaqi.com^
@@ -53533,7 +53800,6 @@
 ||hunksnation.com^
 ||hunkycams.com^
 ||hunkypinoy.tv^
-||hunkypinoytv.asia^
 ||hunners.com^
 ||hunqz.com^
 ||hunsex.com^
@@ -53771,6 +54037,7 @@
 ||i-v.jp^
 ||i-videos.jp^
 ||i-wank.ru^
+||i-xxx.info^
 ||i-xxxvideos.xyz^
 ||i.4cdn.org^
 ||i.bcicdn.com^
@@ -53838,10 +54105,10 @@
 ||iamxxx.com^
 ||ianlovesmusic.com^
 ||ianrequireadult.com^
-||iapornsites.com^
 ||iartmall.cn^
 ||iasianxxx.com^
 ||iasmedical.com^
+||iavtv.net^
 ||ib.dt.btmnd.com^
 ||ibabes.ai^
 ||ibadetbeauty.com^
@@ -53908,6 +54175,7 @@
 ||icepornlive.com^
 ||iceporns.com^
 ||iceposter.com^
+||icerain.vip^
 ||icerikanaliz.com^
 ||icestv.com^
 ||icetranny.com^
@@ -54118,7 +54386,6 @@
 ||ignore4k.com^
 ||ignoringhandjobs.com^
 ||igo-bokep.rest^
-||igodesu.tv^
 ||igomexicoxxxping.net^
 ||igooned.com^
 ||igorsclouds.com^
@@ -54254,6 +54521,7 @@
 ||iloveadamproject.com^
 ||ilovealisonangel.com^
 ||iloveallycym.com^
+||iloveasiancams.com^
 ||iloveatheists.org^
 ||iloveauthority.xyz^
 ||iloveawardcams.com^
@@ -54470,6 +54738,7 @@
 ||imap.online.fr^
 ||imbesharam.com^
 ||imctrck.com^
+||imeetings.se^
 ||imeetzu.com^
 ||imeighteentoday.com^
 ||img-egc.xnxx-cdn.com.home^
@@ -54551,7 +54820,6 @@
 ||immersiveporn.com^
 ||immobiliare-ruscigni.com^
 ||immorallive.com^
-||immoralmatures.com^
 ||immoralstudios.itch.io^
 ||immxdzc.angelfire.com^
 ||imnotyourmommy.com^
@@ -54576,17 +54844,16 @@
 ||impregnationporngame.com^
 ||impresivedate.com^
 ||imprinttalk.com^
-||improv-ac.com^
 ||improvsex.net^
 ||improvyourself.fr^
 ||impulse247.co.uk^
 ||impulsiondaffaires.com^
+||imsproav.com^
 ||imx.to^
 ||imx.tw^
 ||imxxxvideos.com^
 ||imzog.com^
 ||in-charge.net^
-||in-fetish.com^
 ||in-gay.xvideos100.net^
 ||in-her-eyes.com^
 ||in-philippines.com^
@@ -54795,6 +55062,7 @@
 ||incestxxxtube.com^
 ||incestyou.com^
 ||incestzone.com^
+||incetongames.com^
 ||incext.com^
 ||incezt.cc^
 ||incezt.net^
@@ -54997,7 +55265,6 @@
 ||indiangaysite.beauty^
 ||indiangaysite.com^
 ||indiangaysite.guru^
-||indiangaysite.live^
 ||indiangaysite2.com^
 ||indiangfporn.com^
 ||indiangfvideos.com^
@@ -55024,7 +55291,6 @@
 ||indianhiddencams.com^
 ||indianhomevideo.com^
 ||indianhotpics.com^
-||indianhotporn.net^
 ||indianhotsex.net^
 ||indianhotsex.pro^
 ||indianhottube.com^
@@ -55344,7 +55610,6 @@
 ||indianvideo.me^
 ||indianvideos.pro^
 ||indianvillage.onl^
-||indianviralsex.guru^
 ||indianviralsex.space^
 ||indianviralvideo.com^
 ||indianvtube.com^
@@ -55393,6 +55658,7 @@
 ||indianxxxbf.com^
 ||indianxxxbhabhi.com^
 ||indianxxxcloud.com^
+||indianxxxfilms.com^
 ||indianxxxfuck.com^
 ||indianxxxfucking.com^
 ||indianxxxgirlfriend.com^
@@ -55715,6 +55981,7 @@
 ||insignious.blogspot.com^
 ||inspectorcams.com^
 ||inspiredxh.world^
+||insrtd.com^
 ||inssia.com^
 ||insta-cams.com^
 ||instabang.com^
@@ -55764,6 +56031,7 @@
 ||intcams.com^
 ||inteentube.com^
 ||integralexecute.com^
+||integralporn.com^
 ||integratedtherapeuticflow.org^
 ||integrityglove.com^
 ||integrityinc.org^
@@ -56011,7 +56279,6 @@
 ||iporn.info^
 ||iporn.quest^
 ||iporn.win^
-||iporn12.buzz^
 ||iporn88.net^
 ||ipornbase.com^
 ||ipornbase.xyz^
@@ -56256,7 +56523,6 @@
 ||istanbuladres.com^
 ||istanbularel.com^
 ||istanbularsaofis.com^
-||istanbulbayanescort.org^
 ||istanbulbayanescortum.com^
 ||istanbulbeylikduzuescort.com^
 ||istanbulcatalcaescort.com^
@@ -56283,6 +56549,7 @@
 ||istanbulescortmasoz.com^
 ||istanbulescortnet.com^
 ||istanbulescortpinar2.com^
+||istanbulescorts2.net^
 ||istanbulescortses.com^
 ||istanbulescortsexy.info^
 ||istanbulescortshub.com^
@@ -56609,7 +56876,6 @@
 ||izlepornoseks.site^
 ||izlesimdiporno.com^
 ||izmedjusnaijave.rs^
-||izmir-cigli-escort.com^
 ||izmir-sexy-escort.com^
 ||izmiralsancakescortlar.com^
 ||izmirbayrakliescort.xyz^
@@ -56625,7 +56891,6 @@
 ||izmirescorthot2.com^
 ||izmirescortilanlari.com^
 ||izmirescortkrali.com^
-||izmirescortpartner.com^
 ||izmirescorts.win^
 ||izmirescortsitesi.com^
 ||izmirgrupescort.com^
@@ -56773,7 +57038,6 @@
 ||jakechirak.com^
 ||jakemalone.com^
 ||jakereddick.com^
-||jakolhubcom.shop^
 ||jakolman.com^
 ||jalandharescorts.com^
 ||jalandharescortsagency.in^
@@ -56801,6 +57065,7 @@
 ||jamie-young.com^
 ||jamiegillisporn.com^
 ||jamieyoung.de^
+||jamleng.itch.io^
 ||jammuescort.com^
 ||jammuescorts.co.in^
 ||jammufun.in^
@@ -57100,6 +57365,7 @@
 ||japanhdv.com^
 ||japanhentai.org^
 ||japanhookers.com^
+||japanhotpics.com^
 ||japanhqporn.com^
 ||japanhqsex.com^
 ||japanhqx.com^
@@ -57116,7 +57382,6 @@
 ||japanlust.com^
 ||japanmadness.com^
 ||japanmasaj.com^
-||japanmassagesex.com^
 ||japanmaturesex.click^
 ||japanmaturesex.shop^
 ||japanmaturexxx.click^
@@ -57222,6 +57487,7 @@
 ||japansex.pics^
 ||japansex.pro^
 ||japansex.shop^
+||japansexart.com^
 ||japansexchat.org^
 ||japansexcontent.com^
 ||japansexfilms.com^
@@ -57704,7 +57970,6 @@
 ||javfor.tv^
 ||javforme.com^
 ||javforme.ninja^
-||javfoxy.com^
 ||javfr.com^
 ||javfree-xxx.com^
 ||javfree.asia^
@@ -58136,9 +58401,6 @@
 ||javporn.yachts^
 ||javporn18.com^
 ||javporn365.com^
-||javporn40.xyz^
-||javporn41.xyz^
-||javporn42.xyz^
 ||javpornclips.com^
 ||javpornclub.com^
 ||javpornfree.com^
@@ -58231,7 +58493,6 @@
 ||javsextubes.com^
 ||javsexvideos.click^
 ||javsexvn.com^
-||javsexx.shop^
 ||javsexxx.com^
 ||javshare.info^
 ||javshare.pro^
@@ -58310,7 +58571,6 @@
 ||javthaisex.com^
 ||javthay.net^
 ||javthe.com^
-||javtheater.com^
 ||javthou.com^
 ||javtiful.best^
 ||javtiful.com^
@@ -58368,7 +58628,6 @@
 ||javvids.com^
 ||javvids.net^
 ||javvietnam.net^
-||javvietsub.kim^
 ||javvmoi.xyz^
 ||javvn.info^
 ||javvn.org^
@@ -58705,6 +58964,7 @@
 ||jgtgp.com^
 ||jgxsjsh.cn^
 ||jhili.in^
+||jhon-capybara.itch.io^
 ||jhonbeauty.com^
 ||jhxl.org^
 ||jiaali.com^
@@ -58819,6 +59079,7 @@
 ||jizzbomb.com^
 ||jizzboom.com^
 ||jizzbox.com^
+||jizzbug.com^
 ||jizzbunker.com^
 ||jizzbunker.net^
 ||jizzbunker2.com^
@@ -58832,6 +59093,7 @@
 ||jizzfall.com^
 ||jizzfan.com^
 ||jizzfarm.com^
+||jizzfun.com^
 ||jizzgayporn.com^
 ||jizzgaypornmovies.click^
 ||jizzgaypornvideos.click^
@@ -58862,6 +59124,7 @@
 ||jizzru.com^
 ||jizzsun.com^
 ||jizzteenporn.com^
+||jizztub.com^
 ||jizztube.tv^
 ||jizztubeporn.com^
 ||jizztwinkporn.click^
@@ -58874,6 +59137,7 @@
 ||jizzxxia.com^
 ||jizzy.org^
 ||jizzywhores.com^
+||jj023.com^
 ||jjavbooks.com^
 ||jjavhd.net^
 ||jjb88.com^
@@ -59095,7 +59359,6 @@
 ||joonmali.com^
 ||joosst.nl^
 ||jopa.tv^
-||jopaonline.link^
 ||jopaonline.mobi^
 ||jopatube.org^
 ||joporn.art^
@@ -59147,7 +59410,6 @@
 ||joy-escort.ch^
 ||joy-of-life.at^
 ||joy-reactor.ru^
-||joya-br.com^
 ||joyangeles.com^
 ||joybear.com^
 ||joycinema.de^
@@ -59487,6 +59749,7 @@
 ||justasianporn.com^
 ||justbang.com^
 ||justbarelylegal.com^
+||justbbwsite.com^
 ||justbeenpaid.com^
 ||justbesweetbakery.com^
 ||justbesweetbakery.info^
@@ -59663,7 +59926,6 @@
 ||jygtjd.com^
 ||jymgirls.com^
 ||jyotisingh.in^
-||jysperm.me^
 ||jyukujyoerotvmovie.com^
 ||jyukujyomanko.com^
 ||jyukujyowareme.com^
@@ -59704,7 +59966,6 @@
 ||k9lady.com^
 ||k9monster.net^
 ||k9sex.com^
-||k9vids.com^
 ||k9vidz.com^
 ||ka.porntamilvideo.com^
 ||ka25.ru^
@@ -59769,13 +60030,13 @@
 ||kahramanmarasescort.com^
 ||kahramanmarasescortgo.com^
 ||kahtaescortadresi.xyz^
+||kaian.site^
 ||kaijucute.xyz^
 ||kaijuwife.xyz^
 ||kaikoi.com^
 ||kailitezhuanyi.cn^
 ||kainpepe.net^
 ||kainpopoy.com^
-||kainpopoycom.homes^
 ||kairareedy.com^
 ||kairazyy.site^
 ||kairomanhwa.com^
@@ -59889,7 +60150,6 @@
 ||kamli.in^
 ||kammarizebeauty.com^
 ||kamnadelhiescorts.co.in^
-||kamoo.itch.io^
 ||kampalaxxx.com^
 ||kamporn.mobi^
 ||kampungtoto88.lol^
@@ -59952,7 +60212,6 @@
 ||kannadapornvideos.com^
 ||kannadasex.cyou^
 ||kannadasex.one^
-||kannadasex.shop^
 ||kannadasexkathegalu.com^
 ||kannadasexstories.one^
 ||kannadasexstories.pro^
@@ -59965,7 +60224,6 @@
 ||kanpurcallgirls.in^
 ||kanqi.com.cn^
 ||kansaspermittest.com^
-||kanshanxian.com^
 ||kanshu2024.com^
 ||kantorppat-iwankurniawan.online^
 ||kantotbabe.com^
@@ -59983,7 +60241,6 @@
 ||kantotvids.org^
 ||kantutan.cc^
 ||kantutan.vip^
-||kantutanboys.shop^
 ||kanyingw.com^
 ||kanzenin.info^
 ||kanzhun.com^
@@ -60001,7 +60258,6 @@
 ||kaputik.net^
 ||karabaglarescortgo.xyz^
 ||karabukescort.cfd^
-||karabukescort.com^
 ||karabukescort.info^
 ||karabukescortgo.com^
 ||karabukescorthot2.com^
@@ -60156,7 +60412,6 @@
 ||katiereynolds.com^
 ||katietheporchlady.com^
 ||katitube.com^
-||katja-minx.com^
 ||katolmebel.ru^
 ||katomporn.com^
 ||katorporn.com^
@@ -60165,7 +60420,6 @@
 ||katorsex.fit^
 ||katorsex.me^
 ||katorsex.ph^
-||katorsexme.quest^
 ||katporn.com^
 ||katrin4you.ch^
 ||katykiss.net^
@@ -60464,6 +60718,7 @@
 ||khohieu.com^
 ||khongche.net^
 ||khopal.com^
+||khophimle.net^
 ||khophimsex18.com^
 ||khosex.cc^
 ||khosex.lol^
@@ -60507,7 +60762,6 @@
 ||kickin.info^
 ||kickitorcelebtate.com^
 ||kickoutgastriccancerwithyourhighheels.com^
-||kickporn.com^
 ||kickstartjobs.in^
 ||kickuptube.com^
 ||kiddingherself.com^
@@ -60518,6 +60772,7 @@
 ||kidstoloveorg.com^
 ||kidtoyology.com^
 ||kidzilla.info^
+||kiest.org^
 ||kieunuvadaigia.xyz^
 ||kiev-girls.info^
 ||kievescort.club^
@@ -60576,6 +60831,7 @@
 ||kim-throne.de^
 ||kimaai.com^
 ||kimberleelive.com^
+||kimberlylovexxx.com^
 ||kimberlypolizzi.com^
 ||kimchi.mom^
 ||kimchi.tv^
@@ -60751,7 +61007,6 @@
 ||kinky.nl^
 ||kinky4ever.com^
 ||kinkyadult.com^
-||kinkyadultfun.com^
 ||kinkyangels.com^
 ||kinkyanimalsex.com^
 ||kinkycam.nl^
@@ -61217,7 +61472,6 @@
 ||kolkatarussian.com^
 ||kolkatasex.best^
 ||kolkatasex.hair^
-||kolkatasex.skin^
 ||kolkatasex.watch^
 ||kolkatasexvideo.best^
 ||kolkatasexybabes.com^
@@ -61588,7 +61842,6 @@
 ||krasporn.com^
 ||krasporn.fun^
 ||krasporno.com^
-||kraspornos.icu^
 ||kraspornos.lol^
 ||kraspornoz.run^
 ||krassdolls.org^
@@ -61653,6 +61906,7 @@
 ||kualalumpurescortmodel.com^
 ||kualalumpurmalay.com^
 ||kuanteendermg.online^
+||kubomov.cc^
 ||kucukcekmeceescort.com^
 ||kucukcekmeceescortbul.com^
 ||kucukcekmeceescortgo.xyz^
@@ -61857,6 +62111,7 @@
 ||labporn.in^
 ||labporn.info^
 ||labporn.org^
+||labporno.fans^
 ||labporno.net^
 ||labporno.top^
 ||labporntube.com^
@@ -62285,14 +62540,11 @@
 ||lansingnerdysingles.com^
 ||lanternroadanalytics.com^
 ||lanwang1.com^
-||lanwang3.com^
-||lanwang5.com^
 ||lanwang9.com^
 ||lanyangg.sbs^
 ||lanyokneked.hu^
 ||lanzhoujob.com.cn^
 ||laobabelove.com^
-||laoda01.com^
 ||laodynasty.com^
 ||laogewenl5y26s.com^
 ||laogewenq1z1.com^
@@ -62487,13 +62739,13 @@
 ||latinafeed.com^
 ||latinafucktour.com^
 ||latinagirls.com^
-||latinahomesextube.com^
 ||latinaicharts.com^
 ||latinalive.cam^
 ||latinamericaimpactinvesting.com^
 ||latinamericancupid.com^
 ||latinamericanpeptides.com^
 ||latinamilfpics.com^
+||latinamilftube.com^
 ||latinamomporn.com^
 ||latinanakedpics.com^
 ||latinanal.xyz^
@@ -62914,7 +63166,6 @@
 ||lejourjour.com^
 ||lek.no^
 ||lekbb.com^
-||lekdate.no^
 ||lekkeradverteren.nl^
 ||lekkeremilfs.nl^
 ||lekkereshemales.nl^
@@ -62948,6 +63199,7 @@
 ||lemonwife.xyz^
 ||lemovies.net^
 ||lenalandbeautysupply.com^
+||lenanitro.live^
 ||lenanitro.xxx^
 ||lenatoplist.com^
 ||lenawethole.com^
@@ -63278,6 +63530,7 @@
 ||lesbianxporn.com^
 ||lesbianxvideos.fun^
 ||lesbianxxx.pro^
+||lesbianxxxclips.com^
 ||lesbianxxxfilms.com^
 ||lesbianxxxmovies.net^
 ||lesbianxxxpics.com^
@@ -63567,10 +63820,8 @@
 ||lhentai.com^
 ||lhentai.org^
 ||lhjcn.com^
-||lhrescorts.com^
 ||lhrluxe.com^
 ||li5269.pro^
-||li52sexxxx.pro^
 ||lia-fox.org^
 ||lia-models.com^
 ||liaengel.club^
@@ -63679,7 +63930,6 @@
 ||lifesex.net^
 ||lifesexplicit.com^
 ||lifesextorso.com^
-||lifesextoy.co.uk^
 ||lifestartherapy.com^
 ||lifestyledistributing.com^
 ||lifestylelounge.club^
@@ -63715,7 +63965,6 @@
 ||ligustica.mom^
 ||liheli.cc^
 ||liisex.com^
-||lijituan.net^
 ||likaescort.nl^
 ||like-porno.org^
 ||like-sexmovies.com^
@@ -63773,6 +64022,7 @@
 ||lilith-kawagoe.com^
 ||lilith-soft.com^
 ||lilithsthrone.blogspot.com^
+||lilithunleashed.net^
 ||liliweb.com^
 ||liliyoung.pw^
 ||lilly-lil.rocks^
@@ -64028,7 +64278,6 @@
 ||litevids.top^
 ||lithree.com^
 ||litosantiago112233blog.blogspot.com^
-||little-bitch.com^
 ||little-lupe.info^
 ||little-virgins.da.ru^
 ||littleamateurgirls.com^
@@ -64260,6 +64509,7 @@
 ||livecamgirls247.com^
 ||livecamgirlsex.net^
 ||livecamguru.com^
+||livecamhot.biz^
 ||livecamhot.com^
 ||livecamhot.me^
 ||livecamitalia.it^
@@ -64328,6 +64578,7 @@
 ||livedaddies.com^
 ||livede55.com^
 ||livedesichat.com^
+||livedesk.xyz^
 ||livedolls.tv^
 ||livedreams.ai^
 ||liveebonycam.net^
@@ -64643,7 +64894,6 @@
 ||livesexly.com^
 ||livesexmobile.org^
 ||livesexmodels.cam^
-||livesexon.net^
 ||livesexone.com^
 ||livesexonly.com^
 ||livesexonnet.com^
@@ -64668,9 +64918,8 @@
 ||livesexvn.com^
 ||livesexwebcamera.com^
 ||livesexx.cam^
+||livesexx.com^
 ||livesexx.net^
-||livesexx.online^
-||livesexx.space^
 ||livesexxx.com^
 ||livesexycam.nl^
 ||livesexycamchat.com^
@@ -64884,7 +65133,6 @@
 ||localsluts.net^
 ||localsluts.org^
 ||localsluts.uk^
-||localslutsau.fans^
 ||localteen.name^
 ||localtemptation.com^
 ||localvibesconnection.com^
@@ -64931,7 +65179,6 @@
 ||lokalelust.com^
 ||lokalereifefrauen.com^
 ||lokalerflirt.com^
-||lokalesexkontakte.at^
 ||lokalesexkontakte.com^
 ||lokalpride.live^
 ||lokipokiescorts.com^
@@ -65164,7 +65411,6 @@
 ||lookxxxmovies.com^
 ||loopcams.com^
 ||looporn.com^
-||loot-swap.com^
 ||lootedpinay.com^
 ||looti.net^
 ||looti.org^
@@ -65591,7 +65837,6 @@
 ||loveinnewport.com^
 ||loveinthebody.com^
 ||loveinthehillsrp.com^
-||loveintimatestore.com^
 ||loveisclear.online^
 ||loveisfurever.com^
 ||loveisgreenht.com^
@@ -65740,7 +65985,6 @@
 ||lovelysparkles.com^
 ||lovelyteensex.com^
 ||lovelytoursfilm.com^
-||lovelytoys.mn^
 ||lovelytoystores.com^
 ||lovelytrannys.com^
 ||lovelyvirtual.xyz^
@@ -65968,7 +66212,6 @@
 ||lovespiralsdownwards.info^
 ||lovesporno.com^
 ||lovespurt.xyz^
-||lovessa.com^
 ||lovessecondname.com^
 ||lovessia.com^
 ||lovestagesafety.com^
@@ -65986,7 +66229,6 @@
 ||lovestruckfoods.com^
 ||lovesummer.me^
 ||loveswayart.com^
-||loveswipecritic.com^
 ||lovesymbiose.com^
 ||lovesyncstudio.com^
 ||lovetailwags.com^
@@ -66026,7 +66268,6 @@
 ||lovetoyshub.nl^
 ||lovetoyshub.se^
 ||lovetoytest.net^
-||lovetoytw.com^
 ||lovetrack.online^
 ||lovetransex.com^
 ||lovetravelexpeditions.com^
@@ -66475,6 +66716,7 @@
 ||lustseries.com^
 ||lustsets.com^
 ||lustship.com^
+||lustsir.com^
 ||lustsky.com^
 ||lusttaboo.com^
 ||lustteens.net^
@@ -66685,10 +66927,8 @@
 ||m21.top^
 ||m2f-body-swap-caption-by-ag.blogspot.com^
 ||m2gsquirt.com^
-||m2mcitycom.click^
 ||m2mclub.com^
 ||m2mdvd.blogspot.com^
-||m2mpinoyporn.asia^
 ||m36w.com^
 ||m3uonline.com^
 ||m4ex.com^
@@ -66751,6 +66991,7 @@
 ||mad1080p.com^
 ||mad352.com^
 ||mad3dbdsm.com^
+||mad720p.com^
 ||madadult.com^
 ||madafakazooporn.com^
 ||madakstory.com^
@@ -67051,7 +67292,6 @@
 ||maitresse-domi.com^
 ||maitressenuit.com^
 ||maitresses.nl^
-||maizijiaohuan2guoyuzhen17.cn^
 ||maja-meer.net^
 ||majalahseks18.blogspot.com^
 ||majalis.itch.io^
@@ -67131,7 +67371,6 @@
 ||malayalamsexvideo.work^
 ||malayalamsexvideos.best^
 ||malayalamsexvideos.hair^
-||malayescort.click^
 ||malayescortamoi.com^
 ||malayescortguide.com^
 ||malayescortincall.com^
@@ -67245,7 +67484,6 @@
 ||malluporn.team^
 ||malluporn.watch^
 ||mallusex.best^
-||mallusex.cyou^
 ||mallusex.hair^
 ||mallusex.me^
 ||mallusex.one^
@@ -67256,7 +67494,6 @@
 ||mallusexporn.top^
 ||mallusexvideo.cam^
 ||mallusexvideo.digital^
-||mallusexvideo.guru^
 ||mallusexvideo.homes^
 ||mallusexvideo.rest^
 ||mallusexvideo.team^
@@ -67586,7 +67823,6 @@
 ||manhwaclub.net^
 ||manhwaddict.com^
 ||manhwaepisodes.com^
-||manhwahentai.io^
 ||manhwahentai.me^
 ||manhwahentai.to^
 ||manhwahub.net^
@@ -67680,7 +67916,6 @@
 ||manupfilms.com^
 ||manurefetish.com^
 ||manvikakkar.com^
-||manwamanwa3guanwangz.site^
 ||many.xxx^
 ||manyacg.top^
 ||manybigflix.com^
@@ -67736,7 +67971,6 @@
 ||marathisexvideo.baby^
 ||marathisexvideo.beauty^
 ||marathisexvideo.cyou^
-||marathisexvideo.online^
 ||marathisexvideo.rest^
 ||marathisexvideo.rodeo^
 ||marathisexvideo.team^
@@ -67937,7 +68171,6 @@
 ||massage-parlor.com^
 ||massage-porn.com^
 ||massage-rooms.ru^
-||massage-sexy.com^
 ||massage-x.com^
 ||massage.de^
 ||massage.forum^
@@ -67977,7 +68210,6 @@
 ||massagescortgrl.com^
 ||massagesexgirls.com^
 ||massagesexkr.lat^
-||massagesexvideos.com^
 ||massagesins.com^
 ||massagestern.de^
 ||massagetannoi24h.com^
@@ -68198,6 +68430,7 @@
 ||mature-porn.top^
 ||mature-porn.video^
 ||mature-pornclips.com^
+||mature-pornxxx.com^
 ||mature-portal.com^
 ||mature-retro.com^
 ||mature-sex-milfs.com^
@@ -68471,6 +68704,7 @@
 ||maturenakedsluts.com^
 ||maturenakedwomen.info^
 ||maturenearby.com^
+||maturenest.com^
 ||maturenetworks.com^
 ||maturenewpics.com^
 ||maturenextdoor.com^
@@ -68735,7 +68969,6 @@
 ||maturesexhookup.com^
 ||maturesexhotel.shop^
 ||maturesexhub.click^
-||maturesexhub.com^
 ||maturesexhub.shop^
 ||maturesexhunter.com^
 ||maturesexi.com^
@@ -68855,6 +69088,7 @@
 ||maturetubelust.com^
 ||maturetubenow.com^
 ||maturetubeporn.com^
+||maturetubes.pro^
 ||maturetubexxx.net^
 ||matureup.com^
 ||matureuporn.com^
@@ -68973,6 +69207,7 @@
 ||maturingmaples.com^
 ||maturosexy.com^
 ||maturs.net^
+||maullidos.com^
 ||maulon.pro^
 ||mauraskinandbeauty.com^
 ||mauritiustrip.online^
@@ -69068,7 +69303,6 @@
 ||maxthepornguy.com^
 ||maxtube.mobi^
 ||maxvulva.com^
-||maxxbang.com^
 ||maxxescortsbcn.com^
 ||maxxstoner.com^
 ||maxxx-clips.com^
@@ -69146,7 +69380,6 @@
 ||mcmb.com.cn^
 ||mcmbusinessexit.com^
 ||mcnfreepics.com^
-||mcoy.com.cn^
 ||mcrugermasta.itch.io^
 ||mcstories.com^
 ||mcyacg.com^
@@ -69213,7 +69446,6 @@
 ||meatspin.com^
 ||meatspinhd.com^
 ||meatyhunks.com^
-||meatyhunkscom.best^
 ||mebeautylabs.com^
 ||mebelovesk.click^
 ||mebelretro.ru^
@@ -69427,7 +69659,6 @@
 ||megaindiancams.com^
 ||megaindianporn.net^
 ||megainterracialcomics.com^
-||megakazan.com^
 ||megakut.nl^
 ||megalatinatube.com^
 ||megaleaks.vip^
@@ -69793,7 +70024,6 @@
 ||mersinescortlar.com^
 ||mersinescortlari.com^
 ||mersinescorts.com^
-||mersinescortum.com^
 ||mersinforum.net^
 ||mersinipekgayrimenkul.com^
 ||mersinpartners.com^
@@ -69809,8 +70039,6 @@
 ||mesex.tv^
 ||meshikcharcuteria.com^
 ||meshporn.com^
-||meslibertines.blog^
-||meslibertines.club^
 ||mesmeratrix.com^
 ||mespetitsrois.com^
 ||mesquirt.com^
@@ -69858,7 +70086,6 @@
 ||metartdb.com^
 ||metartgalleries.net^
 ||metarthunter.com^
-||metartlive.com^
 ||metartmoney.com^
 ||metartnetwork.com^
 ||metartnews.com^
@@ -69888,7 +70115,6 @@
 ||metnude.net^
 ||metranny.com^
 ||metrigridanalytics.com^
-||metrobaycomix.com^
 ||metrodigi.com^
 ||metrohd.com^
 ||metropagan.lol^
@@ -70482,6 +70708,7 @@
 ||milfpornvideo.com^
 ||milfpornvideo.net^
 ||milfpornvideos.cc^
+||milfpornvideos.club^
 ||milfpornvideoxxx.com^
 ||milfporrbilder.com^
 ||milfpower.com^
@@ -70620,6 +70847,7 @@
 ||milftube.mobi^
 ||milftube.site^
 ||milftube.su^
+||milftube.top^
 ||milftube1.one^
 ||milftubeonline.com^
 ||milftugs.com^
@@ -70735,7 +70963,6 @@
 ||milliondollarporn.com^
 ||millionescorts.com^
 ||millionsexvids.com^
-||milmilfan.com^
 ||milovana.com^
 ||milpasiones.com^
 ||milta1980.co.uk^
@@ -70771,7 +70998,6 @@
 ||mindrunway.ru^
 ||mindseye-analog.com^
 ||mindundermaster.com^
-||mindysporn.com^
 ||minecraft-porn.com^
 ||minegaysexvideos.click^
 ||mineiroloko.co^
@@ -70797,7 +71023,6 @@
 ||mingratisporr.eu^
 ||mingziba.com^
 ||minhamulher.com^
-||minhatatuagem.com^
 ||mini-diva.ru^
 ||miniauraperu.com^
 ||minicamstore.com^
@@ -70957,7 +71182,6 @@
 ||misseroticaustralia.com^
 ||missestelle.ch^
 ||missfemdom.li^
-||missglambeauty.online^
 ||missgorgeous.co^
 ||missguineeusapageant.com^
 ||missguwahati.com^
@@ -70994,6 +71218,7 @@
 ||missmeher.com^
 ||missmiami305.com^
 ||missmistykolkata.com^
+||missmortelle.com^
 ||missmountabu.com^
 ||missmumbai.com^
 ||missmumbai.in^
@@ -71079,6 +71304,7 @@
 ||mistressharley.com^
 ||mistressivy.co.uk^
 ||mistressjennifercams.com^
+||mistresskennya.com^
 ||mistresskrush.com^
 ||mistresskym.com^
 ||mistresslilyana.com^
@@ -71140,7 +71366,6 @@
 ||mixcam.net^
 ||mixdaputaria.com^
 ||mixedbattles.com^
-||mixedcoupleporn.com^
 ||mixedloveworld.com^
 ||mixedmagazine.live^
 ||mixedpornvids.com^
@@ -71354,6 +71579,7 @@
 ||mobile-porn.club^
 ||mobile-porn.net^
 ||mobile-porn.pro^
+||mobile-pornvideos.com^
 ||mobile-xnxx.com^
 ||mobile-xvideos.com^
 ||mobile-xxxtube.com^
@@ -71682,6 +71908,7 @@
 ||momboysex.cc^
 ||momboytaboo.com^
 ||momboyxxx.net^
+||mombunny.com^
 ||momcest.net^
 ||momcheatingsex.com^
 ||momcock.com^
@@ -72094,6 +72321,7 @@
 ||monkey-porn.com^
 ||monkeyanimalporn.com^
 ||monkeycock.net^
+||monkeygirls.xyz^
 ||monkeyinacage.com^
 ||monkeymommycrafts.com^
 ||monlapinrose.com^
@@ -72372,7 +72600,6 @@
 ||movie2porn.com^
 ||movie4days.com^
 ||movieaccess.com^
-||movieadultfree.com^
 ||movieaiporn.com^
 ||moviebox.com^
 ||moviebrazzer.ru^
@@ -72390,7 +72617,6 @@
 ||moviemonster.com^
 ||movienaked.com^
 ||movienue.com^
-||moviepink.net^
 ||movieplaces.tv^
 ||movieporn.biz^
 ||movieporn.com^
@@ -72410,9 +72636,7 @@
 ||movies4adults.com^
 ||moviesand.com^
 ||moviesbdsm.com^
-||moviesbysms.net^
 ||moviesex.site^
-||moviesexfree.com^
 ||moviesexserver.com^
 ||moviesextube.com^
 ||moviesgaybears.com^
@@ -72430,12 +72654,9 @@
 ||moviesporn.net^
 ||moviesporn.org^
 ||moviespornfree.com^
-||moviespornhd.com^
-||moviespornhd.net^
 ||moviesporno.org^
 ||moviespornov.com^
 ||moviespornxxx.com^
-||moviessexfree.com^
 ||moviessexscenes.com^
 ||moviesteen.eu^
 ||moviesteen.pro^
@@ -72443,13 +72664,11 @@
 ||moviesvintage.com^
 ||moviesxxx.cc^
 ||moviesxxx.org^
-||moviesxxxfree.com^
 ||movietitan.com^
 ||moviexhub.net^
 ||moviexxx.mobi^
 ||moviexxx.org^
 ||moviexxx.pro^
-||moviexxxhd.com^
 ||moviezentral.com^
 ||movilhentai.com^
 ||movinginnorthernvirginia.com^
@@ -72500,7 +72719,6 @@
 ||mpeghd.com^
 ||mpeghere.com^
 ||mpegok.com^
-||mpegoutlet.net^
 ||mpegsdb.com^
 ||mpgcafe.com^
 ||mplay67.com^
@@ -72753,7 +72971,6 @@
 ||mujeresdesnudas.club^
 ||mujeresdesnudas.org^
 ||mujeresdesnudasenlaplaya.com^
-||mujeresfollando.net^
 ||mujeresmaduras.info^
 ||mujiqlo.jp^
 ||mukeai.app^
@@ -72845,7 +73062,6 @@
 ||mumbaiescortsqueen.co.in^
 ||mumbaiescortss.net^
 ||mumbaiescortsservice.info^
-||mumbaifemaleescorts.com^
 ||mumbaifemalemassage.com^
 ||mumbaigf.com^
 ||mumbaiglamour.com^
@@ -72977,6 +73193,7 @@
 ||muslimbusinessexchange.com^
 ||muslims.mom^
 ||muslimsexwebcams.com^
+||muslimsporno.com^
 ||muslimwifey.com^
 ||mustangranchbrothel.com^
 ||mustaquico.blog^
@@ -73372,6 +73589,7 @@
 ||mydreamsex.com^
 ||mydriveconnect.uk^
 ||mydrm.ai^
+||mydrtuber.com^
 ||myebonygf.com^
 ||myebonyteenporn.com^
 ||myenchantedbutterfly.com^
@@ -73390,6 +73608,7 @@
 ||myescortsgirls.com^
 ||myescortzone.com^
 ||myessentiallove.org^
+||myevilangel.com^
 ||myfaceanalysis.com^
 ||myfairy.tv^
 ||myfakedude.com^
@@ -73468,6 +73687,7 @@
 ||mygaycams.net^
 ||mygaycash.com^
 ||mygaychef.com^
+||mygaycum.com^
 ||mygaymachine.com^
 ||mygayporn.cc^
 ||mygayporn.click^
@@ -73782,6 +74002,7 @@
 ||mypornfox.com^
 ||myporngay.com^
 ||myporngaynow.com^
+||mypornhd.mom^
 ||mypornhd.net^
 ||mypornhd.pics^
 ||mypornhere.com^
@@ -73899,6 +74120,7 @@
 ||mysexgamer.ru^
 ||mysexgames.com^
 ||mysexhdhub.com^
+||mysexhost.com^
 ||mysexlifewithlola.com^
 ||mysexmovs.com^
 ||mysexparties.com^
@@ -74089,7 +74311,6 @@
 ||mywonderdoll.com^
 ||mywowbeauty.com^
 ||myxcamspower.com^
-||myxclip.com^
 ||myxeromovie.com^
 ||myxh.live^
 ||myxlogs.com^
@@ -74097,6 +74318,7 @@
 ||myxnxx.pro^
 ||myxnxxvideos.cc^
 ||myxtoplist.com^
+||myxtrem.com^
 ||myxvideos.com^
 ||myxvideos.org^
 ||myxvids.com^
@@ -74179,7 +74401,6 @@
 ||nacharulesexplorer.info^
 ||nachbarnsex.de^
 ||nachbeautywellness.com^
-||nachosex.com^
 ||nachovidalhardcore.com^
 ||nachtloungebabes.nl^
 ||nacionalporno.com^
@@ -74611,7 +74832,6 @@
 ||nakedtube.com^
 ||nakedukrainiangirls.com^
 ||nakedusa.com^
-||nakedvaginapics.com^
 ||nakedversion.com^
 ||nakedwealthsociety.com^
 ||nakedwench.com^
@@ -75105,6 +75325,7 @@
 ||nayarataxiservicemangalore.com^
 ||nayhentai.si^
 ||nayloncorapxxx.sbs^
+||nayporno.net^
 ||nayraescorts.com^
 ||naysexydelicius.com.br^
 ||naz.org.uk^
@@ -75254,7 +75475,6 @@
 ||neko-hentai.net^
 ||nekohentai.net^
 ||nekohouse.su^
-||nekomagames.itch.io^
 ||nekomanga88.blogspot.com^
 ||nekonsfw.newgrounds.com^
 ||nekopoi.care^
@@ -75490,12 +75710,10 @@
 ||newbokepofficial.xyz^
 ||newbokepresmi.live^
 ||newbokepresmi.site^
-||newboobstube.com^
 ||newboys.biz^
 ||newbrazz.com^
 ||newbrporno.biz^
 ||newbrporno.org^
-||newcamgals.com^
 ||newcenturysf.com^
 ||newchat.flirt.ru^
 ||newchinagaysex.cc^
@@ -75621,7 +75839,6 @@
 ||newpcollection.com^
 ||newpfactory.com^
 ||newpinkpussy.com^
-||newpinoygaysex.quest^
 ||newpissing.com^
 ||newplaygirl.net^
 ||newporn.club^
@@ -75863,7 +76080,6 @@
 ||nhentai.org^
 ||nhentai.pro^
 ||nhentai.rest^
-||nhentai.site^
 ||nhentai.space^
 ||nhentai.to^
 ||nhentai.top^
@@ -76073,7 +76289,6 @@
 ||nightcashpayment.com^
 ||nightclub.eu^
 ||nightcms.ru^
-||nightdesire.top^
 ||nightdreambabe.com^
 ||nightdress.pk^
 ||nightescortsclub.com^
@@ -76381,7 +76596,6 @@
 ||nocfsb.com^
 ||nochesporno.com^
 ||noctellebeautyco.online^
-||nocturne.rip^
 ||nocturnhq.com^
 ||nocutporn.com^
 ||nodbb.com^
@@ -78242,6 +78456,7 @@
 ||oichin.net^
 ||oideyasuane.com^
 ||oideyasuanemone.com^
+||oilblock.live^
 ||oiledangels.com^
 ||oiledxxx.com^
 ||oilsextube.com^
@@ -78784,7 +78999,6 @@
 ||onani.me^
 ||onanibang.com^
 ||onanismkit.com^
-||onanismus.com^
 ||onanistov.net^
 ||onanizm.club^
 ||onanthebarbarian.com^
@@ -79405,6 +79619,7 @@
 ||onnudestar.top^
 ||onona.ru^
 ||onporn.fun^
+||onporn.vip^
 ||onporno.net^
 ||onpornpics.com^
 ||onporntube.com^
@@ -79719,6 +79934,7 @@
 ||oriental-porn.buzz^
 ||oriental-porn.pro^
 ||oriental-porno.com^
+||oriental-porno.mom^
 ||oriental-sex.com^
 ||oriental-slut.com^
 ||oriental-tube.com^
@@ -80045,7 +80261,6 @@
 ||ozporn.com^
 ||ozporno.com^
 ||ozporno.net^
-||ozsluts.shop^
 ||ozv.me^
 ||ozzieflirts.com^
 ||p-a-c-k-s.com^
@@ -80057,6 +80272,7 @@
 ||p-hub.net^
 ||p-o-r-n.pro^
 ||p-p-p.tv^
+||p-partners.com^
 ||p-video.ru^
 ||p.1ts17.top^
 ||p.hecams.com^
@@ -80121,6 +80337,7 @@
 ||packsvids.com^
 ||packswithlove.org^
 ||packsxxx.lat^
+||packsxxx.vip^
 ||packzin.com.br^
 ||pacogilfoto.com^
 ||pacoloca.angelfire.com^
@@ -80161,7 +80378,6 @@
 ||painanal.net^
 ||painaspleasure.com^
 ||painbdsm.tv^
-||painden.com^
 ||painet.com.cn^
 ||painforge.ru^
 ||painfulhentai.com^
@@ -80196,6 +80412,7 @@
 ||pakistandesivideo.com^
 ||pakistani-xnxx.com^
 ||pakistaniporn.me^
+||pakistaniporn.mobi^
 ||pakistaniporn.tv^
 ||pakistaniporn2.com^
 ||pakistanipornhub.com^
@@ -80261,7 +80478,6 @@
 ||palimas.tv^
 ||palimpsestousach.cl^
 ||palivideo.com^
-||palk.in^
 ||pallabioberoi.com^
 ||palladium-au.ch^
 ||palladynetech.com^
@@ -80333,6 +80549,7 @@
 ||panporno.xyz^
 ||pansexualdating.org^
 ||pansexualx.com^
+||pansuto.me^
 ||pantanalistudio.com^
 ||pantheontherapeutics.com^
 ||pantherapep.com^
@@ -80436,6 +80653,7 @@
 ||papporn.com^
 ||paprikolu.net^
 ||papryczki.pl^
+||papumdesign.com^
 ||paqueradolado.com.br^
 ||paqueravizinha.com.br^
 ||parabeautyalipos.shop^
@@ -80454,6 +80672,7 @@
 ||paraescorts.com^
 ||paragayx.com^
 ||paragonanalytics.xyz^
+||paraisovip.com^
 ||paraisowebcams.com^
 ||parallel-soft.net^
 ||parallelanalogue.com^
@@ -80780,7 +80999,6 @@
 ||peachyforum.com^
 ||peachypop34.newgrounds.com^
 ||peachytube.com^
-||peachyvideo.com^
 ||peacockadvisorygroup.com^
 ||peacockalleyhome.com^
 ||peacockvita.com^
@@ -80887,6 +81105,7 @@
 ||penadventures.blogspot.com^
 ||penalba.info^
 ||pendejeando.net^
+||pendikescort.ist^
 ||pendikescort.vip^
 ||pendikescortbayan34.com^
 ||pendikescortgo.xyz^
@@ -81200,7 +81419,6 @@
 ||peternorth.com^
 ||peternorthdvd.com^
 ||peterskingdom.com^
-||petescollision.com^
 ||petewillcocks.com^
 ||petipon.blog^
 ||petitabricot.com^
@@ -81323,7 +81541,6 @@
 ||phe69.cc^
 ||phe69.de^
 ||phe69.fit^
-||phe69.gay^
 ||phe69.nl^
 ||phe69.shop^
 ||phe69.ws^
@@ -81542,6 +81759,7 @@
 ||phimsex69.one^
 ||phimsex69.pro^
 ||phimsex69.top^
+||phimsex7.net^
 ||phimsex77.com^
 ||phimsex888.com^
 ||phimsex9.com^
@@ -81623,7 +81841,6 @@
 ||phimsexhaymoi.com^
 ||phimsexhaynha.com^
 ||phimsexhaynhanh.com^
-||phimsexhaynhat.top^
 ||phimsexhaynhatban.cyou^
 ||phimsexhaynhatban.top^
 ||phimsexhaynung.com^
@@ -81678,6 +81895,7 @@
 ||phimsexjavhd.blogspot.com^
 ||phimsexjavhd.com^
 ||phimsexjavhd.one^
+||phimsexkche.top^
 ||phimsexkhongche.biz^
 ||phimsexkhongche.cc^
 ||phimsexkhongche.club^
@@ -82002,6 +82220,7 @@
 ||photogirls.net^
 ||photomodels.com.pt^
 ||photonaturals.com^
+||photonude.top^
 ||photoonlinehhifk.blogspot.com^
 ||photopersonals.co.uk^
 ||photopornhub.xyz^
@@ -82328,7 +82547,6 @@
 ||pinayporno.com^
 ||pinayporno.net^
 ||pinaypornsite.com^
-||pinaypornsitecom.shop^
 ||pinaypornvideo.com^
 ||pinaypuke.com^
 ||pinayrare.net^
@@ -82396,6 +82614,7 @@
 ||pinkcityescort.com^
 ||pinkclassifieds.co.uk^
 ||pinkclips.mobi^
+||pinkcream.top^
 ||pinkcuffs.com^
 ||pinkdating.nl^
 ||pinkeanimsmc.newgrounds.com^
@@ -82428,7 +82647,6 @@
 ||pinkoclub.com^
 ||pinkotgirls.com^
 ||pinkpalace.tv^
-||pinkpalmproduction.itch.io^
 ||pinkpantherlover.com^
 ||pinkpark-tv.com^
 ||pinkpeck.com^
@@ -82483,23 +82701,9 @@
 ||pinkyxxx.com^
 ||pinkyxxx.top^
 ||pinnacletechtrades.com^
-||pinoygaycom.lol^
-||pinoygaykantutan.gay^
-||pinoygaypirn.lol^
-||pinoygayporn.gay^
 ||pinoygayporn.work^
-||pinoygaysex.site^
-||pinoygaysexvideo.click^
-||pinoygaystoriescom.site^
-||pinoygaytube.site^
-||pinoyjakol.space^
-||pinoyjakolhub.click^
 ||pinoykorengay.online^
-||pinoym2mporn.cam^
-||pinoym2mpornvideos.cam^
-||pinoymaleporn.site^
 ||pinoymalesex.cam^
-||pinoypornhub.click^
 ||pinoytwinkasian.online^
 ||pinpointsex.com^
 ||pinporn.app^
@@ -82520,6 +82724,7 @@
 ||pinxporn.net^
 ||pinxta.com^
 ||pioncoo.net^
+||pioner.site^
 ||pipasexpressgdl.com^
 ||pipeporntube.com^
 ||piporno.com^
@@ -82700,6 +82905,7 @@
 ||planet-randy.live^
 ||planet1hentai.blogspot.com^
 ||planetaescort.cl^
+||planetaescorts.com^
 ||planetanime.ru^
 ||planetarydominance.com^
 ||planetclimax.com^
@@ -82774,6 +82980,7 @@
 ||playareas.com^
 ||playav.tv^
 ||playav01.com^
+||playbboy.com^
 ||playblog.org^
 ||playblog.ws^
 ||playblue.ie^
@@ -82914,6 +83121,7 @@
 ||playstage-y.com^
 ||playteens.xyz^
 ||playteentube.com^
+||playtgirls.com^
 ||playtube.co.za^
 ||playvdphe3x.xyz^
 ||playvid.com^
@@ -82955,6 +83163,7 @@
 ||pleasurevibes.in^
 ||pleasurewala.com^
 ||plentypornpics.com^
+||plentysingles.com^
 ||plescort.com^
 ||plexstorm.com^
 ||plexxxx.org^
@@ -83322,6 +83531,7 @@
 ||porn-city.com^
 ||porn-click.com^
 ||porn-clips.homes^
+||porn-clips.lol^
 ||porn-clips.mobi^
 ||porn-clips.pro^
 ||porn-clips.video^
@@ -83538,7 +83748,6 @@
 ||porn-tubing.ru^
 ||porn-turk-tr.store^
 ||porn-tv.net^
-||porn-tv.xyz^
 ||porn-twinks.com^
 ||porn-uk.com^
 ||porn-upload.com^
@@ -83602,13 +83811,13 @@
 ||porn-xxx.help^
 ||porn-xxx.info^
 ||porn-xxx.jp.net^
+||porn-xxx.mom^
 ||porn-xxx.online^
 ||porn-xxx.video^
 ||porn-xxx.xyz^
 ||porn-xxxl.com^
 ||porn-xxxmovies.com^
 ||porn-xxxsex.com^
-||porn-xxxvideos.com^
 ||porn-young.top^
 ||porn.ai^
 ||porn.amlar.top^
@@ -83983,7 +84192,6 @@
 ||pornallurex.net^
 ||pornallurex18.com^
 ||pornally.com^
-||pornalot.com^
 ||pornalphabet.com^
 ||pornalternatives.com^
 ||pornalty.com^
@@ -84167,6 +84375,7 @@
 ||pornbly.com^
 ||pornbm.com^
 ||pornbnb.com^
+||pornboar.com^
 ||pornboard.in^
 ||pornboard.us^
 ||pornbobo.com^
@@ -84261,7 +84470,6 @@
 ||porncastingsite.com^
 ||porncastle.com^
 ||porncastlex.com^
-||porncat.net^
 ||porncat.tech^
 ||porncenterq.com^
 ||porncentratv.shop^
@@ -84497,6 +84705,7 @@
 ||porndex.com^
 ||porndex.hu^
 ||porndhvideo.com^
+||porndicks.com^
 ||porndict.xyz^
 ||porndictator.com^
 ||porndiff.com^
@@ -84518,7 +84727,6 @@
 ||porndio.club^
 ||porndior.com^
 ||porndiq.com^
-||porndir.net^
 ||porndirectorpodcast.com^
 ||porndirectory.xyz^
 ||porndiscount.org^
@@ -84568,6 +84776,7 @@
 ||porndotcom.net^
 ||porndotcom.org^
 ||porndownload.net^
+||porndownload.org^
 ||porndoxy.com^
 ||porndoze.com^
 ||porndoze.mobi^
@@ -84822,10 +85031,6 @@
 ||pornfilesarchive.com^
 ||pornfilm.cc^
 ||pornfilm.pro^
-||pornfilmcx19.cfd^
-||pornfilmcx19.cyou^
-||pornfilmcx20.click^
-||pornfilmcx20.cyou^
 ||pornfilmcx21.cfd^
 ||pornfilmcx21.click^
 ||pornfilmcx22.cfd^
@@ -84857,7 +85062,6 @@
 ||pornfiv.info^
 ||pornfixy.com^
 ||pornflair.com^
-||pornflakes.cam^
 ||pornflash.top^
 ||pornflexible.com^
 ||pornflicks.tv^
@@ -85048,13 +85252,11 @@
 ||porngay.yachts^
 ||porngaybox.click^
 ||porngaydaddy.com^
-||porngayfilipino.space^
 ||porngayfree.click^
 ||porngayhub.click^
 ||porngayhubz.com^
 ||porngayman.com^
 ||porngaymovies.click^
-||porngaypinoy.best^
 ||porngaypinoy.cc^
 ||porngaypornmovies.click^
 ||porngayrough.com^
@@ -85082,6 +85284,7 @@
 ||porngenxxx.com^
 ||porngeorgian.top^
 ||porngerx.com^
+||porngfy.com^
 ||porngh.com^
 ||pornghar.com^
 ||pornghettoblack.com^
@@ -85154,7 +85357,6 @@
 ||porngroupslinks.com^
 ||porngub.com^
 ||porngugu.mobi^
-||porngui.xyz^
 ||pornguide.blog^
 ||pornguide.com^
 ||pornguide.nl^
@@ -85175,7 +85377,6 @@
 ||pornhab.click^
 ||pornhab.fyi^
 ||pornhab.pro^
-||pornhab.vip^
 ||pornhaggle.com^
 ||pornhail.com^
 ||pornhall.com^
@@ -85212,7 +85413,6 @@
 ||pornhat.net^
 ||pornhat.one^
 ||pornhat.pro^
-||pornhat.skin^
 ||pornhat.surf^
 ||pornhat.top^
 ||pornhat.tv^
@@ -85341,7 +85541,6 @@
 ||pornhk.org^
 ||pornhoard.com^
 ||pornhoarder.com^
-||pornhoarder.domains^
 ||pornhoarder.gd^
 ||pornhoarder.io^
 ||pornhoarder.net^
@@ -85509,7 +85708,6 @@
 ||pornhub4.pro^
 ||pornhub4u.com^
 ||pornhub5f.xyz^
-||pornhub6.com^
 ||pornhub666.cc^
 ||pornhub666.com^
 ||pornhub69.com^
@@ -85598,7 +85796,6 @@
 ||pornhubmilf.icu^
 ||pornhubmix.com^
 ||pornhubmm.com^
-||pornhubmm.site^
 ||pornhubmovies.ru^
 ||pornhubmx.top^
 ||pornhubn.com^
@@ -85668,6 +85865,7 @@
 ||pornhubx.video^
 ||pornhubx.xxx^
 ||pornhubxrp.xyz^
+||pornhubxvideos.com^
 ||pornhubxx.com^
 ||pornhubxxl.com^
 ||pornhubxxx.co^
@@ -85876,7 +86074,6 @@
 ||pornjke.com^
 ||pornjob.net^
 ||pornjog.com^
-||pornjourney-ai.eu^
 ||pornjourney.ai^
 ||pornjourney.app^
 ||pornjourney.com^
@@ -86084,7 +86281,6 @@
 ||pornlogicvo.net^
 ||pornlolly.com^
 ||pornlong.com^
-||pornlookalike.net^
 ||pornlookout.com^
 ||pornloom.com^
 ||pornlop.lat^
@@ -86130,7 +86326,6 @@
 ||pornmaki.com^
 ||pornmamas.com^
 ||pornmanhua.com^
-||pornmani.com^
 ||pornmania.cc^
 ||pornmania.space^
 ||pornmaniac.tv^
@@ -86252,6 +86447,7 @@
 ||pornmother.xyz^
 ||pornmotion.com^
 ||pornmotors.com^
+||pornmov.net^
 ||pornmov.xyz^
 ||pornmovie-tube.com^
 ||pornmovie.click^
@@ -86345,7 +86541,6 @@
 ||pornmovzuhd.com^
 ||pornmoza.com^
 ||pornmsb.com^
-||pornmsb.shop^
 ||pornmsc.com^
 ||pornmult.life^
 ||pornmult.org^
@@ -86773,10 +86968,6 @@
 ||porno2d.com^
 ||porno2tube.com^
 ||porno31.fun^
-||porno31ca.cfd^
-||porno31ch.lat^
-||porno31cz.click^
-||porno31cz.cyou^
 ||porno31da.lat^
 ||porno31df.click^
 ||porno31df.cyou^
@@ -87391,7 +87582,6 @@
 ||pornodomobilu.cz^
 ||pornodomobilu.eu^
 ||pornodon.net^
-||pornodorp.com^
 ||pornodot.net^
 ||pornodotelegram.com.br^
 ||pornodouche.com^
@@ -87439,11 +87629,6 @@
 ||pornoespanol.org^
 ||pornoespanollatino.com^
 ||pornoeuro.com^
-||pornoevooli33.cfd^
-||pornoevooli33.cyou^
-||pornoevooli34.click^
-||pornoevooli34.lat^
-||pornoevooli35.cfd^
 ||pornoevooli36.cyou^
 ||pornoevooli37.cfd^
 ||pornoevooli37.click^
@@ -87456,7 +87641,6 @@
 ||pornoeye.com^
 ||pornofaker.net^
 ||pornofakings.com^
-||pornofakt.com^
 ||pornofaltos.net^
 ||pornofamosas.xyz^
 ||pornofan.pl^
@@ -87913,13 +88097,8 @@
 ||pornokase18.cfd^
 ||pornokase18.lat^
 ||pornokase19.click^
-||pornokase24.cyou^
-||pornokase24.lat^
-||pornokase25.cfd^
-||pornokase25.click^
 ||pornokase26.cfd^
 ||pornokase26.click^
-||pornokase26.lat^
 ||pornokase27.cyou^
 ||pornokase27.lat^
 ||pornokase28.click^
@@ -88245,6 +88424,7 @@
 ||pornonvidz.com^
 ||pornony.com^
 ||pornooblako.live^
+||pornooblako.site^
 ||pornooblako.space^
 ||pornooffice.com^
 ||pornoohd.xy^
@@ -88543,6 +88723,7 @@
 ||pornosexoamador.com^
 ||pornosexohd.com^
 ||pornosexrolik.info^
+||pornoseyred.com^
 ||pornoseyret.net^
 ||pornoseyretin.net^
 ||pornosfera.mobi^
@@ -88564,7 +88745,6 @@
 ||pornosisi.net^
 ||pornosiski.net^
 ||pornosiski.top^
-||pornosite.uk^
 ||pornosite.vip^
 ||pornositesearch.com^
 ||pornoskachat.com^
@@ -89006,6 +89186,7 @@
 ||pornoz.mobi^
 ||pornoz.sbs^
 ||pornoza.beauty^
+||pornoza.help^
 ||pornoza.net^
 ||pornozabava.ru^
 ||pornozaglot.ru^
@@ -89032,7 +89213,6 @@
 ||pornozaz21.site^
 ||pornozaz35.shop^
 ||pornozaz85.shop^
-||pornozaz88.online^
 ||pornozdarma.cz^
 ||pornozebra.com^
 ||pornozec.com^
@@ -89288,7 +89468,6 @@
 ||pornproxy.gay^
 ||pornproxy.info^
 ||pornproxy.me^
-||pornproxy.org^
 ||pornproxy.page^
 ||pornproxy.xyz^
 ||pornproxysite.com^
@@ -89336,6 +89515,7 @@
 ||pornrank.top^
 ||pornranklio.net^
 ||pornrankora.net^
+||pornranks.com^
 ||pornrape.org^
 ||pornrape.tv^
 ||pornrapes.com^
@@ -89543,7 +89723,6 @@
 ||pornsheriff.com^
 ||pornship.com^
 ||pornshocked.com^
-||pornshop.blog^
 ||pornshoplyfter.com^
 ||pornshort.com^
 ||pornshorts.xyz^
@@ -89636,6 +89815,7 @@
 ||pornsos.ru^
 ||pornsoul.org^
 ||pornsouth.com^
+||pornsouthern.com^
 ||pornsoviet.com^
 ||pornsow.com^
 ||pornsoymilk.net^
@@ -89710,7 +89890,6 @@
 ||pornstarjustice.com^
 ||pornstarleaks.com^
 ||pornstarlegends.com^
-||pornstarline.com^
 ||pornstarlove.com^
 ||pornstarloverz.com^
 ||pornstarmasters.com^
@@ -90300,6 +90479,7 @@
 ||pornvideos-bunch.com^
 ||pornvideos-cove.com^
 ||pornvideos-dot.com^
+||pornvideos-free.com^
 ||pornvideos-fun.com^
 ||pornvideos-gate.com^
 ||pornvideos-gay.com^
@@ -90473,7 +90653,6 @@
 ||pornvio.com^
 ||pornviola.com^
 ||pornviora.com^
-||pornviral.shop^
 ||pornviralx.info^
 ||pornviro.com^
 ||pornviro69.com^
@@ -90559,7 +90738,6 @@
 ||pornwl.com^
 ||pornwoody.com^
 ||pornwool.com^
-||pornworks-ai.eu^
 ||pornworks.ai^
 ||pornworks.app^
 ||pornworks.com^
@@ -90573,7 +90751,6 @@
 ||pornworldfilms.com^
 ||pornworms.com^
 ||pornwritivo.com^
-||pornwu8.com^
 ||pornx-ai.com^
 ||pornx-ai.net^
 ||pornx.ai^
@@ -91026,7 +91203,6 @@
 ||povpow.com^
 ||povr.com^
 ||povrz.com^
-||povsexhub.com^
 ||povsexvideos.com^
 ||povstate.com^
 ||povtgirls.com^
@@ -91300,6 +91476,7 @@
 ||pricila.jp^
 ||prick-hole.com^
 ||prick.top^
+||prickly-team.itch.io^
 ||pridedrawing.itch.io^
 ||pridegayflix.com^
 ||pridehub.tv^
@@ -91479,6 +91656,7 @@
 ||privater-camchat.com^
 ||privaterecords.life^
 ||privates.cam^
+||privates.co.uk^
 ||privatesangels.com^
 ||privatesex.com.br^
 ||privatesexanzeigen.net^
@@ -91600,6 +91778,7 @@
 ||proerotic.com.uy^
 ||profaro.net^
 ||profesjonellbeauty.com^
+||profesorjav.com^
 ||professional-analysis-network.com^
 ||professionalescortsservices.com^
 ||professionalmistresses.co.uk^
@@ -91637,6 +91816,7 @@
 ||promatel.com.ec^
 ||promatureporn.com^
 ||promescent.com^
+||prometheusevn.itch.io^
 ||prometheusxl.com^
 ||promilfporn.com^
 ||promiporn.com^
@@ -91832,7 +92012,6 @@
 ||prostitutkibiyskawomen.info^
 ||prostitutkibryansk.com^
 ||prostitutkibryanska.com^
-||prostitutkibryanskacool.info^
 ||prostitutkibugulmyexcite.info^
 ||prostitutkicasa.com^
 ||prostitutkicheboksaryfun.net^
@@ -91869,6 +92048,7 @@
 ||prostitutkikieva.bid^
 ||prostitutkikieva.info^
 ||prostitutkikieva.men^
+||prostitutkikirovaboom.org^
 ||prostitutkikrasnodara24.men^
 ||prostitutkikrasnodaracase.net^
 ||prostitutkikrasnodaragood.com^
@@ -91894,7 +92074,6 @@
 ||prostitutkinalchikaexcite.net^
 ||prostitutkinizhnegonovgorodavisit.info^
 ||prostitutkinizhnegotagilarelax.info^
-||prostitutkinizhnevartovska.party^
 ||prostitutkinizhnevartovska2022.com^
 ||prostitutkinorilska2024.net^
 ||prostitutkinovgoroda.com^
@@ -91902,7 +92081,6 @@
 ||prostitutkinovogourengoyaxxx.com^
 ||prostitutkinovokuznetskaonline.net^
 ||prostitutkinovokuznetskayes.com^
-||prostitutkinovorossijskaxxx.net^
 ||prostitutkinovosibirskahelp.com^
 ||prostitutkinovosibirskahot.info^
 ||prostitutkiodessy.men^
@@ -91920,7 +92098,6 @@
 ||prostitutkipyatigorskaarea.org^
 ||prostitutkipyatigorskadate.com^
 ||prostitutkipyatigorskahim.com^
-||prostitutkipyatigorskasex.net^
 ||prostitutkipyatigorskastay.net^
 ||prostitutkipyatigorskax.net^
 ||prostitutkirostovago.com^
@@ -92085,6 +92262,7 @@
 ||psmdb.com^
 ||psplesbians.com^
 ||psschlampen.com^
+||psshunt.com^
 ||pstictic.com^
 ||psvrouxzlvix.beauty^
 ||psvrporno.com^
@@ -92095,7 +92273,6 @@
 ||psychics.com^
 ||psycho-thrillersfilms.com^
 ||psychoduck.net^
-||psychofoxone.itch.io^
 ||psychotherapeutictranceworks.com^
 ||pt-pornhub.indianfetish.net^
 ||pt.simpleescort.com^
@@ -92816,6 +92993,7 @@
 ||qjys.cc^
 ||qkrth1984.com^
 ||qkyoku.net^
+||qled-info.com^
 ||qlporn.com^
 ||qltone.com^
 ||qlust.com^
@@ -93028,7 +93206,6 @@
 ||quoka.de^
 ||quoraa.co.in^
 ||quotably.com^
-||quotesyo.com^
 ||qwankidofrance.com^
 ||qwankidofranceofficiel.online^
 ||qwbabes.com^
@@ -93047,7 +93224,6 @@
 ||qyule.tv^
 ||qyxc.com.cn^
 ||qz49.vip^
-||qzckb1333.com^
 ||qzin.jp^
 ||qzlcam.com^
 ||qzsp13.com^
@@ -93081,6 +93257,7 @@
 ||r39.org^
 ||r4qipx.vip^
 ||r51.com^
+||r6.pics^
 ||ra536.top^
 ||ra68a.com^
 ||raajrani.net^
@@ -93360,7 +93537,6 @@
 ||rapidpornvideos.com^
 ||rapidradio.co.nz^
 ||rapidrouteenterprise.com^
-||rapidsharesex.net^
 ||rapidzona.tv^
 ||rapingscene.com^
 ||raplady.com^
@@ -93655,6 +93831,7 @@
 ||realanalmovies.net^
 ||realandnatural.com^
 ||realarabianporn.com^
+||realarabporn.com^
 ||realasian.icu^
 ||realasianexposed.com^
 ||realasianxxxvideos.click^
@@ -93835,6 +94012,7 @@
 ||realmencams.com^
 ||realmenfuck.com^
 ||realmilfporn.click^
+||realminvader.itch.io^
 ||realmodelsnude.com^
 ||realmomandsonfuck.com^
 ||realmomandsonporn.com^
@@ -94526,7 +94704,6 @@
 ||remittancegirl.com^
 ||remixxxgod.com^
 ||remixxxmob.com^
-||remo-wind.itch.io^
 ||remoteanalytics.xyz^
 ||remoteendo.com^
 ||removeclothes.ai^
@@ -94638,7 +94815,6 @@
 ||respectfulbondage.com^
 ||responsibleadulting.org^
 ||ressim.net^
-||restaraunt.org^
 ||reste-ficken.com^
 ||resteficken.com^
 ||restituda.blogspot.com^
@@ -94724,7 +94900,6 @@
 ||retrovideopost.com^
 ||retrovideos.pro^
 ||retrovideotube.com^
-||retrovids.pro^
 ||retroxclips.com^
 ||retroxtube.com^
 ||retroxxxmovs.com^
@@ -94806,12 +94981,11 @@
 ||riay.cn^
 ||ribaysteak.ru^
 ||ribbonyachts.nl^
-||ribenyoudayouhaokandepptmobahq.asia^
-||ribenyoudayouhaokandepptmobav0.asia^
 ||ricams.com^
 ||ricandi.com^
 ||ricci-arte.com^
 ||rich-flavours.com^
+||rich2016.jp^
 ||richaescort.net^
 ||richaescorts.com^
 ||richaescorts.in^
@@ -94939,7 +95113,6 @@
 ||ripe-freeporn.com^
 ||ripe-pornvideos.com^
 ||ripemom.com^
-||ripepussy.com^
 ||ripherup.com^
 ||ripland.net^
 ||ripnsfw.com^
@@ -95677,23 +95850,14 @@
 ||runetki.com^
 ||runetki.sexy^
 ||runetki.tv^
-||runetki11.com^
-||runetki17.com^
 ||runetki18.com^
-||runetki19.com^
 ||runetki2.com^
-||runetki23.com^
 ||runetki3.com^
-||runetki34.com^
-||runetki38.com^
 ||runetki46.com^
 ||runetki5.com^
 ||runetki59.com^
 ||runetki6.com^
-||runetki64.com^
 ||runetki68.com^
-||runetki71.com^
-||runetki72.com^
 ||runetki95.com^
 ||runetkim.com^
 ||runeygames.itch.io^
@@ -95856,7 +96020,6 @@
 ||russiangirls.co.in^
 ||russiangirlsdelhi.com^
 ||russiangirlsporno.com^
-||russianhistory.org^
 ||russiankitties.com^
 ||russiankitties.dirtylittleasians.xyz^
 ||russianlivecam.com^
@@ -96071,7 +96234,7 @@
 ||s1.pics^
 ||s1.wlresources.com^
 ||s10.watchfreejavonline.com^
-||s169bbs.store^
+||s1ex.com^
 ||s1s1s1.com^
 ||s2.cdnv365.com^
 ||s3.cdnv365.com^
@@ -96098,6 +96261,7 @@
 ||sa-ra-sa.com^
 ||sa7you.com^
 ||saafe.info^
+||saanvibiosciences.com^
 ||saauk.info^
 ||sabai-di.ru^
 ||sabaw.net^
@@ -96265,7 +96429,6 @@
 ||salonfryzjerskialewlos.pl^
 ||saloniverma.in^
 ||salonporn.com^
-||salonpricelists.com^
 ||salonsaloon.info^
 ||salopepoitrine.angelfire.com^
 ||salosex.com^
@@ -96635,6 +96798,7 @@
 ||sb-cd.com^
 ||sb-unpretei.com^
 ||sb250.website^
+||sb82.com^
 ||sbbporn.com^
 ||sbcsoap.jp^
 ||sbeautyclinic.com^
@@ -96681,7 +96845,6 @@
 ||scanale.com^
 ||scandal-planet.ru^
 ||scandalbeauties.com^
-||scandalousfetish.com^
 ||scandalousgfs.com^
 ||scandalplanet.com^
 ||scandalpost.com^
@@ -97354,7 +97517,6 @@
 ||seksporno1.com^
 ||sekspornofilmovi.sbs^
 ||sekspornovideo.com^
-||sekspornox.info^
 ||seksprice.com^
 ||seksshopistanbul.net^
 ||seksstories.com^
@@ -97406,7 +97568,6 @@
 ||selenagomeznude.club^
 ||selenalovesu.com^
 ||selenaryantv.com^
-||selendemir.com^
 ||selesion.lol^
 ||self-help-sexuality.com^
 ||self-shot.biz^
@@ -97451,6 +97612,7 @@
 ||selvaporno.com^
 ||selvaporno.xxx^
 ||semahotsite.com^
+||semanasantapopayan.com^
 ||semangatkentodterus.online^
 ||semaozy1.com^
 ||semaozy2.com^
@@ -98479,6 +98641,7 @@
 ||sexbazar.org^
 ||sexbbwhot.com^
 ||sexbdsm.com^
+||sexbdsmtube.com^
 ||sexbea.com^
 ||sexbeauty.net^
 ||sexbebin.com^
@@ -98615,6 +98778,7 @@
 ||sexcamgirls24.net^
 ||sexcamgold.com^
 ||sexcamhub.org^
+||sexcamist.com^
 ||sexcamit.com^
 ||sexcamjunkie.com^
 ||sexcamkostenlos.net^
@@ -98776,7 +98940,6 @@
 ||sexchen.de^
 ||sexchich.com^
 ||sexchich.pro^
-||sexchild.com^
 ||sexchina.lol^
 ||sexchina3x.com^
 ||sexchinaav.com^
@@ -98825,7 +98988,6 @@
 ||sexcnx.com^
 ||sexcoach.berlin^
 ||sexcoachu.com^
-||sexcock.com^
 ||sexcoin.info^
 ||sexcom.cam^
 ||sexcom.cfd^
@@ -98952,6 +99114,7 @@
 ||sexdesiporn.pro^
 ||sexdesitube.com^
 ||sexdiary.cc^
+||sexdiary.info^
 ||sexdiary.pro^
 ||sexdiaryx.net^
 ||sexdiaryz.fun^
@@ -99072,6 +99235,7 @@
 ||sexedijon.eu^
 ||sexedtalk.com^
 ||sexedwithjulia.com^
+||sexeesti.ee^
 ||sexeey.com^
 ||sexefelin.com^
 ||sexefemme.eu^
@@ -99369,6 +99533,7 @@
 ||sexgirls.video^
 ||sexgirlservice.com^
 ||sexgirlsfucking.com^
+||sexgirlspics.com^
 ||sexglid.com^
 ||sexglossary.com^
 ||sexgofree.com^
@@ -99805,14 +99970,11 @@
 ||sexlistclub.com^
 ||sexlive-cam.com^
 ||sexlive-cam.eu^
-||sexlive.casa^
 ||sexlive.com^
-||sexlive.cyou^
 ||sexlive.de^
 ||sexlive.ltd^
 ||sexlive.me^
 ||sexlive.porn^
-||sexlive.site^
 ||sexlive.top^
 ||sexlivecamsites.com^
 ||sexlivemoi.com^
@@ -99834,7 +99996,6 @@
 ||sexlonto.net^
 ||sexlora.com^
 ||sexlounge.net^
-||sexlove.ai^
 ||sexlove.site^
 ||sexloverfury.com^
 ||sexloving.net^
@@ -99854,6 +100015,7 @@
 ||sexmaharim.com^
 ||sexmake-jp.com^
 ||sexmalishki.ru^
+||sexmall.net^
 ||sexmalt.com^
 ||sexmama.link^
 ||sexmama.org^
@@ -99880,6 +100042,7 @@
 ||sexmbbg.org^
 ||sexmcn.com^
 ||sexme.co^
+||sexmeal.com^
 ||sexmeet.com^
 ||sexmeetup.co.uk^
 ||sexmekoritsia.gr^
@@ -100001,6 +100164,7 @@
 ||sexmovies247.com^
 ||sexmoviesbar.com^
 ||sexmoviesbox.com^
+||sexmoviescloud.com^
 ||sexmoviesdeed.com^
 ||sexmoviesdot.com^
 ||sexmovieseffect.com^
@@ -100287,7 +100451,6 @@
 ||sexorama.net^
 ||sexorc.net^
 ||sexoreal.com.br^
-||sexorgie.com^
 ||sexorigin.com^
 ||sexoro.com^
 ||sexorpass.com^
@@ -100726,6 +100889,7 @@
 ||sexshopcity.nl^
 ||sexshopcuiaba.com.br^
 ||sexshopcyprus.com.cy^
+||sexshopdreams.com^
 ||sexshopelche.com^
 ||sexshopgay.nl^
 ||sexshophans.nl^
@@ -100742,7 +100906,6 @@
 ||sexshops-amsterdam.nl^
 ||sexshops-eindhoven.nl^
 ||sexshopsexshop.cz^
-||sexshopsexy.com^
 ||sexshoptoulouse.com^
 ||sexshoptoulouse.org^
 ||sexshotporn.com^
@@ -101084,7 +101247,6 @@
 ||sextoysonline.se^
 ||sextoysperth.com.au^
 ||sextoysporno.com^
-||sextoysquebec.com^
 ||sextoysratings.com^
 ||sextoyssydney.com.au^
 ||sextoystores.info^
@@ -101145,6 +101307,7 @@
 ||sextrungquochay.pro^
 ||sextrungquocmoi.com^
 ||sextrungquocmoi.vip^
+||sextrungvn.blog^
 ||sextruyen.com^
 ||sextstrangers.com^
 ||sextu.com^
@@ -101295,7 +101458,6 @@
 ||sexuitutrecht.nl^
 ||sexujte.cz^
 ||sexumahat.com^
-||sexuous.com^
 ||sexupied.com^
 ||sexuporn.com^
 ||sexuria-net.ru^
@@ -101369,7 +101531,6 @@
 ||sexvideo.vip^
 ||sexvideo.wtf^
 ||sexvideo10.com^
-||sexvideo10.pro^
 ||sexvideo12.com^
 ||sexvideo12com1.pro^
 ||sexvideoall.com^
@@ -101410,12 +101571,12 @@
 ||sexvideos-kostenlos.net^
 ||sexvideos-line.com^
 ||sexvideos-lug.com^
-||sexvideos-mature.com^
 ||sexvideos-ok.com^
 ||sexvideos-okay.com^
 ||sexvideos-peep.com^
 ||sexvideos-point.com^
 ||sexvideos-scan.com^
+||sexvideos-scape.com^
 ||sexvideos-side.com^
 ||sexvideos-top.com^
 ||sexvideos-xxx.com^
@@ -101711,7 +101872,6 @@
 ||sexxcum.com^
 ||sexxes.co.il^
 ||sexxes.com.ua^
-||sexxesev.online^
 ||sexxhay.vip^
 ||sexxhd.de^
 ||sexxhd.net^
@@ -101744,6 +101904,7 @@
 ||sexxss.net^
 ||sexxtub.com^
 ||sexxtubes.com^
+||sexxtvx.com^
 ||sexxuria.com^
 ||sexxusev.one^
 ||sexxusev.online^
@@ -101762,7 +101923,6 @@
 ||sexxxcam.co^
 ||sexxxcam.com^
 ||sexxxclusive-search.de^
-||sexxxesev.online^
 ||sexxxesimf.life^
 ||sexxxfuck.net^
 ||sexxxgays.com^
@@ -101925,6 +102085,7 @@
 ||sexy-porn.video^
 ||sexy-public.org^
 ||sexy-sexy.com^
+||sexy-shoes.net^
 ||sexy-singers.top^
 ||sexy-streaming.com^
 ||sexy-teacher.info^
@@ -102070,7 +102231,6 @@
 ||sexycams.stream^
 ||sexycams.tv^
 ||sexycams69.com^
-||sexycamslife.com^
 ||sexycamweb.com^
 ||sexycamx.com^
 ||sexycandidgirls.com^
@@ -102701,10 +102861,12 @@
 ||shadbase.info^
 ||shadbase.us^
 ||shadbase.xxx^
+||shadbasecomics.com^
 ||shaddyshow.com^
 ||shademanga.com^
 ||shadow-affairs.com^
 ||shadowanalytics.org^
+||shadowporn.com^
 ||shadowslaves.com^
 ||shadycorner.com^
 ||shadymotion.com^
@@ -102814,6 +102976,7 @@
 ||sharpxxxtube.com^
 ||shaveasians.com^
 ||shaved.pics^
+||shavedgoat.com^
 ||shavedjapanesegirl.com^
 ||shavedjav.com^
 ||shavedpics.com^
@@ -102906,7 +103069,6 @@
 ||shemale-club.com^
 ||shemale-clubs.com^
 ||shemale-date.com^
-||shemale-escorts-southampton.com^
 ||shemale-escorts.nl^
 ||shemale-hookup.xyz^
 ||shemale-introductions.com^
@@ -103135,6 +103297,7 @@
 ||shemaleporntube.tv^
 ||shemaleporntube.xxx^
 ||shemaleporntubes.com^
+||shemalepornup.com^
 ||shemalepornvideo.com^
 ||shemalepornvideo.xyz^
 ||shemalepornvideos.cc^
@@ -103373,7 +103536,6 @@
 ||shiofukikantei.com^
 ||shiofuky.com^
 ||shiou-shian.com^
-||shipmysextoys.com^
 ||shipranoida.in^
 ||shipsterlove.com^
 ||shiptome.ru^
@@ -103402,7 +103564,6 @@
 ||shitjav.com^
 ||shitporno.net^
 ||shitslave.com^
-||shittinghd.net^
 ||shittingpaysites.com^
 ||shittokuadult.net^
 ||shittytube.com^
@@ -103703,6 +103864,7 @@
 ||siirtescorts.com^
 ||siirtlibozkurtlar.com^
 ||siitake.cn^
+||sijagoweb.com^
 ||sikhaa.in^
 ||sikhajain.com^
 ||sikisegel.com^
@@ -104064,6 +104226,7 @@
 ||sipsap.com^
 ||sipstitchandbitch.com^
 ||sipur.blue^
+||sir-dammed.itch.io^
 ||sir4all.com^
 ||siratydo.mom^
 ||siray.ai^
@@ -104165,6 +104328,7 @@
 ||sissysocial.net^
 ||sissytrainingvideos.com^
 ||sissyville.com^
+||sistaqui.com^
 ||sistas.com^
 ||sistemantalya.com^
 ||sister-brother-sex.com^
@@ -104212,7 +104376,6 @@
 ||sites-portal.com^
 ||sites.just-nude.com^
 ||sites2rencontre.fr^
-||sites4singles.com^
 ||sitescrack.host^
 ||sitesporno.com^
 ||sitesrip.org^
@@ -104765,6 +104928,7 @@
 ||smotretporno.watch^
 ||smotretporno.world^
 ||smotretpornohd.com^
+||smotretpornovideo.ru^
 ||smotretseks.click^
 ||smotri.com^
 ||smotricams.com^
@@ -104927,6 +105091,7 @@
 ||soamadorasbr.com^
 ||soamazing.com^
 ||soap-info.com^
+||soapland-c.com^
 ||soapland-net.com^
 ||soapwalker.com^
 ||soapymassage.com^
@@ -105039,6 +105204,7 @@
 ||sohbethattiucuz.info^
 ||sohentais.com^
 ||sohimi.com^
+||sohosoriginaladultstore.com^
 ||sohot.cyou^
 ||sohuxxx.com^
 ||soidc.com^
@@ -105095,7 +105261,6 @@
 ||soloporno.miporno.gay^
 ||soloporno.org^
 ||soloporno.xxx^
-||solopornoitaliani.info^
 ||solopornoitaliani.xxx^
 ||solopornoitalianicams.com^
 ||solopornoitaliano.it^
@@ -105141,7 +105306,6 @@
 ||sometimesgrandma.com^
 ||sometimesgrandma.xyz^
 ||sometraf.com^
-||somexxxtubes.com^
 ||somexxxtubes.life^
 ||somka08.itch.io^
 ||sommalombardo.info^
@@ -105512,7 +105676,6 @@
 ||spankingonline.com^
 ||spankingpartner.net^
 ||spankingpicture.net^
-||spankingporn.vip^
 ||spankings.net^
 ||spankingsarah.com^
 ||spankingsarah.info^
@@ -105524,7 +105687,6 @@
 ||spankingveronica.com^
 ||spankingwall.com^
 ||spankingwishes.com^
-||spankjizz.com^
 ||spankmeharder.com^
 ||spankmeharderdaddy.com^
 ||spankmonster.com^
@@ -105668,7 +105830,6 @@
 ||spicyamateursex.com^
 ||spicyandventures.com^
 ||spicyasianporn.com^
-||spicyasians.net^
 ||spicyass.com^
 ||spicybabe.net^
 ||spicybigbutt.com^
@@ -105704,7 +105865,6 @@
 ||spicymature.com^
 ||spicymatureencounters.com^
 ||spicymaturepussy.com^
-||spicymilf.tv^
 ||spicymilfs.com^
 ||spicymms.com^
 ||spicymmsx.guru^
@@ -105904,7 +106064,6 @@
 ||squirtalicious.com^
 ||squirtbabes.com^
 ||squirtcams.cc^
-||squirtcams.live^
 ||squirtdisgrace.com^
 ||squirted.com^
 ||squirted.net^
@@ -105957,6 +106116,7 @@
 ||ssardarian.ru^
 ||ssbbw.vip^
 ||ssbbwaiporn.com^
+||ssbbwanal.com^
 ||ssccxx.com^
 ||ssdhzl.com^
 ||ssege.shop^
@@ -106074,7 +106234,6 @@
 ||starsandstripestrees.com^
 ||starscams.com^
 ||starsessions.sbs^
-||starsex.pl^
 ||starsexvideos.com^
 ||starsfrance.com^
 ||starsgf.pw^
@@ -106316,7 +106475,6 @@
 ||stooorage.com^
 ||stop-it.be^
 ||stop-sex.com^
-||stop-tube.com^
 ||stopandsmellthegrapes.com^
 ||stopdatingyourwound.com^
 ||stopdeclaw.com^
@@ -106886,7 +107044,6 @@
 ||succubus.bot^
 ||succubus3d.newgrounds.com^
 ||succubx.com^
-||succumdev.itch.io^
 ||suchablog.com^
 ||suchamylf.com^
 ||suchbiene.de^
@@ -107142,7 +107299,6 @@
 ||super101.cn^
 ||super21sextury.com^
 ||super30modelescorts.com^
-||superacompanhantes.com^
 ||superaisex.com^
 ||superamateurtube.com^
 ||superannuncixxx.com^
@@ -107160,7 +107316,6 @@
 ||superchat.webcam^
 ||superchatlive.com^
 ||superclover.win^
-||superclub-amatrices.com^
 ||supercumtube.com^
 ||supercuteclub.com^
 ||superdream.idv.tw^
@@ -108130,6 +108285,7 @@
 ||szpleasuretoys.com^
 ||szsdh8.top^
 ||szt85xtu.cn^
+||szuzek.com^
 ||szyuanyi.com^
 ||szyuewei.com^
 ||szzzjt.com^
@@ -108438,7 +108594,6 @@
 ||tamilauntytube.com^
 ||tamilauntyxnxx.com^
 ||tamilfuckvideos.com^
-||tamilfunchat.com^
 ||tamilhotmovies.net^
 ||tamilhotsex2021.com^
 ||tamilkamaveri.com^
@@ -108468,7 +108623,6 @@
 ||tamilsex.pro^
 ||tamilsex.top^
 ||tamilsex24.cc^
-||tamilsexclips.site^
 ||tamilsexhd.com^
 ||tamilsexhub.com^
 ||tamilsexmovies.me^
@@ -108772,6 +108926,7 @@
 ||teaspill.games^
 ||teatlde.com^
 ||teatrodelporno.com^
+||teatroporno.cc^
 ||teatroporno.com^
 ||teatroporno.yachts^
 ||teatruterapeutic.org^
@@ -109027,6 +109182,7 @@
 ||teencumpot.com^
 ||teencumpot.fun^
 ||teencumpot.vip^
+||teencums.com^
 ||teencunt.net^
 ||teencuntpics.com^
 ||teencurves.com^
@@ -109222,7 +109378,6 @@
 ||teenlolly.com^
 ||teenlov.vc^
 ||teenlovedreams.com^
-||teenlovefucking.top^
 ||teenloveporn.com^
 ||teenlover.top^
 ||teenloverclub.com^
@@ -109268,7 +109423,6 @@
 ||teenova.online^
 ||teenpattiapphub.com^
 ||teenpattibestpk.com^
-||teenpattigoldvip.bet^
 ||teenpattimaster-hub.com^
 ||teenpattisuperking.com^
 ||teenpayperview.com^
@@ -109522,7 +109676,6 @@
 ||teensexdrive.com^
 ||teensexenergy.com^
 ||teensexfiles.com^
-||teensexfolder.top^
 ||teensexgalleries.net^
 ||teensexgame.com^
 ||teensexgirl.net^
@@ -109655,7 +109808,6 @@
 ||teensporn.xyz^
 ||teensporn18.com^
 ||teensporn19.com^
-||teenspornfuck.top^
 ||teenspornmovie.org^
 ||teensporno.me^
 ||teensporno.pro^
@@ -109854,7 +110006,6 @@
 ||tegos.club^
 ||tehnika-dom.ru^
 ||tehodoki.com^
-||teicusensations.com.mx^
 ||tejaslatina.com^
 ||tekirdagemlakcilar.com^
 ||tekirdagescort.biz^
@@ -110153,7 +110304,6 @@
 ||temagay.org.es^
 ||temanahok.com^
 ||temasex.com^
-||temeruk.com^
 ||tempatbokep.com^
 ||tempel.at^
 ||tempelgirls.ch^
@@ -110374,7 +110524,6 @@
 ||tgzleif.angelfire.com^
 ||th-porn.com^
 ||th4k.com^
-||thaemeethiago.com.br^
 ||thahen.com^
 ||thai-cuties.com^
 ||thai-girls.org^
@@ -110388,8 +110537,6 @@
 ||thai-tube.org^
 ||thai-x.com^
 ||thai18.tv^
-||thaiboygayporn.shop^
-||thaiboysfucking.click^
 ||thaichix.com^
 ||thaicupid.com^
 ||thaicuties.com^
@@ -110409,7 +110556,6 @@
 ||thaihubx.tv^
 ||thailadyboys.xxx^
 ||thailandadulttoy.com^
-||thailandboyxxx.site^
 ||thailandescortspage.com^
 ||thailandsexchat.com^
 ||thailandshemale.com^
@@ -110588,6 +110734,7 @@
 ||theannuityanalyzer.com^
 ||theanswerreturntolove.online^
 ||theanxiousblackgirls.com^
+||thearcadean.itch.io^
 ||theartemixxx.com^
 ||theartporn.com^
 ||theasianporndude.com^
@@ -110727,6 +110874,7 @@
 ||thecargosecurity.company^
 ||thecartoonporntube.com^
 ||thecartoonsex.net^
+||thecasinoroyal.net^
 ||thecastingroom.net^
 ||thecasuallounge.at^
 ||thecasuallounge.ch^
@@ -110874,7 +111022,6 @@
 ||thefoxxx.com^
 ||thefranchiseaffair.com^
 ||thefrappening.so^
-||thefreeadult.com^
 ||thefreeadultcam.com^
 ||thefreecams.net^
 ||thefreecamsecret.com^
@@ -110908,6 +111055,7 @@
 ||thegay.tube^
 ||thegay.yachts^
 ||thegay1.tombyronporn.com^
+||thegayagendalive.com^
 ||thegaycam.com^
 ||thegaycamchat.com^
 ||thegaydude.com^
@@ -111003,6 +111151,7 @@
 ||thehun.net^
 ||thehustlercode.org^
 ||thehyderabadescort.com^
+||thehypnocollective.com^
 ||theidolbase.com^
 ||theincest.net^
 ||theindecent.me^
@@ -111110,7 +111259,6 @@
 ||theluxurycompanion.eu^
 ||theluxurylendinglady.com^
 ||thelymphfilady.com^
-||themajor.online^
 ||themalerose.com^
 ||themall.sexy^
 ||themangal.pro^
@@ -111135,6 +111283,7 @@
 ||themilf.net^
 ||themilfmovies.com^
 ||themilfmovies.pro^
+||theminidoll.com^
 ||themissoftcore.com^
 ||themistress.de^
 ||themjav.com^
@@ -111600,6 +111749,7 @@
 ||thexxxblogs.com^
 ||thexxxgaypics.blogspot.com^
 ||thexxxporn.net^
+||thexxxvids.com^
 ||theyaregays.com^
 ||theyarehuge.com^
 ||theyarehuge.net^
@@ -111805,7 +111955,6 @@
 ||threesomer.org^
 ||threesomery.com^
 ||threesomerz.com^
-||threesomesex.com^
 ||threesomexl.com^
 ||threexvideo.com^
 ||thresholdcelebrant.com^
@@ -112254,7 +112403,6 @@
 ||tittenwebcam.com^
 ||titterest.com^
 ||titti.co.il^
-||tittiesnsuch.com^
 ||tittiporn.com^
 ||titty-twister.vip^
 ||titty.com^
@@ -112394,6 +112542,7 @@
 ||todaygirls.co.uk^
 ||todayhentai.com^
 ||toddsbeer.org^
+||todominate.org^
 ||todoporn.com^
 ||todorelatos.com^
 ||todosexi.com^
@@ -112499,7 +112648,6 @@
 ||tokyosexxxx.com^
 ||tokyosporn.com^
 ||tokyostyle-delivery.jp^
-||tokyoswingers.com^
 ||tokyosxxx.com^
 ||tokyoteenies.com^
 ||tokyotosho.info^
@@ -112628,6 +112776,7 @@
 ||toonson.com^
 ||toonspicsporn.com^
 ||toonswithporn.com^
+||toontraffic.com^
 ||toonx.net^
 ||toophishy.com^
 ||toopla.com^
@@ -112773,6 +112922,7 @@
 ||topcunts.com^
 ||topdailymoviz.xyz^
 ||topdamas.com^
+||topdatingsites-usa.com^
 ||topdebrasilia.com.br^
 ||topdelhigirls.com^
 ||topdesifuck.com^
@@ -113129,6 +113279,7 @@
 ||topxxxhd.com^
 ||topxxxhindi.com^
 ||topxxxhub.com^
+||topxxxlist.net^
 ||topxxxporn.cc^
 ||topxxxpornvids.com^
 ||topxxxsites.xyz^
@@ -113483,7 +113634,6 @@
 ||trannymovielist.com^
 ||trannymovies.ws^
 ||trannymovs.com^
-||trannyneuken.nl^
 ||trannyok.com^
 ||trannyone.work^
 ||trannyone.yachts^
@@ -113666,6 +113816,7 @@
 ||transhosting.com^
 ||transhub.to^
 ||transhub.video^
+||transienttheatre.com^
 ||transiki.pro^
 ||transiki.vip^
 ||transikoff.com^
@@ -113684,6 +113835,7 @@
 ||transneuken.nl^
 ||transnificent.com^
 ||transor.se^
+||transpacificgirls.com^
 ||transparty.net^
 ||transpleasure.com^
 ||transporn.cc^
@@ -113717,6 +113869,7 @@
 ||transsexuallive.com^
 ||transsexualporn.net^
 ||transsexualroadtrip.com^
+||transsexuals-porn.com^
 ||transsexualsporno.com^
 ||transsexueel.net^
 ||transsexuelen.net^
@@ -113789,7 +113942,6 @@
 ||trefferchat.com^
 ||trehtube.com^
 ||treklijst.nl^
-||tremmigames.itch.io^
 ||trenchcoatx.com^
 ||trend-arabic.com^
 ||trend.porn^
@@ -113845,7 +113997,6 @@
 ||triosporno.com^
 ||tripforfuck.com^
 ||triplegangers.com^
-||triplel.co.uk^
 ||triplemedia.al^
 ||triplexangels.com^
 ||triplexbooks.com^
@@ -114157,6 +114308,7 @@
 ||trytwinkvideos.click^
 ||trytwinkxxx.click^
 ||trytwinkxxxvideos.click^
+||trywegovy.com^
 ||tryworldporn.com^
 ||tryxxx.net^
 ||tryxxxindian.pro^
@@ -114930,7 +115082,6 @@
 ||tubexxxvideo.com^
 ||tubexxxvideo.xyz^
 ||tubexxxvideos.net^
-||tubexxxvip.com^
 ||tubexxxx.com^
 ||tubexxxzone.com^
 ||tubeyouporn.com^
@@ -114974,6 +115125,7 @@
 ||tuesdaynighttech.com^
 ||tufos.com.br^
 ||tuga.chat^
+||tugbro.com^
 ||tugcasting.com^
 ||tugoclock.com^
 ||tugpass.com^
@@ -115461,6 +115613,7 @@
 ||tymanga.com^
 ||tymobeautypolska.com^
 ||tynulis.com^
+||tyoujyouken.work^
 ||tyoukyou-av.com^
 ||typ.al^
 ||typicaltanya.com^
@@ -115735,6 +115888,7 @@
 ||ukuz.cn^
 ||ukvaperwholesale.co.uk^
 ||ukviva.com^
+||ukwivespics.com^
 ||ukxxxpass.xxx^
 ||ukxxxrated.co.uk^
 ||ulanalauhala.com^
@@ -115929,7 +116083,6 @@
 ||uncutmaza.today^
 ||uncutmaza.xxx^
 ||uncutmaza.xyz^
-||uncutmaza1.com^
 ||uncutmazaa.com^
 ||uncutnow.net^
 ||uncutpapa.mom^
@@ -115951,7 +116104,6 @@
 ||underlena.com^
 ||undernavi.com^
 ||undernylon.com^
-||underpantie.com^
 ||undertable.co^
 ||underthebed.com^
 ||undertheumbrella.eu^
@@ -116192,6 +116344,7 @@
 ||upscale-online-dating.com^
 ||upshemale.com^
 ||upshemaleporn.com^
+||upskirt-times.com^
 ||upskirt.top^
 ||upskirt.tv^
 ||upskirtclothes.com^
@@ -116426,7 +116579,6 @@
 ||uxxxxvideos.live^
 ||uy65m.com^
 ||uy66y.com^
-||uyeshare.site^
 ||uyk68.com^
 ||uz-porn.com^
 ||uz-porno.com^
@@ -116643,6 +116795,7 @@
 ||vanessadelrio.com^
 ||vanessadelriomovies.com^
 ||vanessakiss.net^
+||vanessaveracruz.com^
 ||vangoren.com^
 ||vanh.site^
 ||vanhelsingkdw.blogspot.com^
@@ -116850,6 +117003,7 @@
 ||ver-mangas-porno.com^
 ||veraezz.angelfire.com^
 ||veralty.fr^
+||verasex.com^
 ||verbalangels.com^
 ||vercomics.xxx^
 ||vercomicsporno.com^
@@ -116899,6 +117053,7 @@
 ||vervesex.com^
 ||vervideosxxx.net^
 ||verwebcams.com^
+||very-app.com^
 ||very-highend.com^
 ||very.mx^
 ||veryav.tv^
@@ -117013,7 +117168,6 @@
 ||vicigirls.com^
 ||vicinese.lol^
 ||vicinipiccanti.com^
-||viciousspanking.com^
 ||vickyathome.com^
 ||vickygayle.com^
 ||vickyporn.com^
@@ -118172,6 +118326,7 @@
 ||viralbocil.ink^
 ||viralbokep.com^
 ||viralcam.sbs^
+||viralcam.top^
 ||viralchut.com^
 ||viraldong.tv^
 ||viralencuss.pro^
@@ -119000,6 +119155,7 @@
 ||voyeurjpg.com^
 ||voyeurking.com^
 ||voyeurlust.com^
+||voyeurmix.net^
 ||voyeurmonkey.com^
 ||voyeurmonkey.net^
 ||voyeurmonkey.photos^
@@ -119512,6 +119668,7 @@
 ||wanye68.com^
 ||wanyuyan.cn^
 ||wanz-factory.com^
+||wap-movies.com^
 ||wap-wynn.com^
 ||wap-xxx-tube.com^
 ||wapafon.ru^
@@ -119566,7 +119723,6 @@
 ||warringtonescorts.co.uk^
 ||warriorgoddessco.com^
 ||warsclerotic.com^
-||wartawarganews.com^
 ||warubokep.com^
 ||warungjavsub.com^
 ||wasd.ms^
@@ -119778,6 +119934,7 @@
 ||weareshemale.com^
 ||wearforza.com^
 ||wearfourteensix.com^
+||wearitout.com.au^
 ||wearlovelife.com^
 ||wearloveover.com^
 ||wearnudedude.com^
@@ -120185,7 +120342,6 @@
 ||weheartbdsm.com^
 ||wehirestrippers.com^
 ||weibomn.com^
-||weikun.org.cn^
 ||weincam.com^
 ||weinisirenguanfangzhengbanwangzhan.com^
 ||weiposhop.com.tw^
@@ -120195,6 +120351,7 @@
 ||weirdpicturearchive.com^
 ||weirdporn.net^
 ||weirdsexfetishes.com^
+||weirdworld.itch.io^
 ||weisgay.com^
 ||weisser-schwan-dresden.de^
 ||weitzlux.com^
@@ -120292,7 +120449,6 @@
 ||wet-vagina.com^
 ||wet.com.au^
 ||wet3dporn.com^
-||wetandkinky.com^
 ||wetandmessy.org^
 ||wetandpissy.com^
 ||wetandpuffy.com^
@@ -120395,6 +120551,7 @@
 ||wettwinksex.click^
 ||wettwinkxxx.click^
 ||wettynyt.com^
+||wetvag.com^
 ||wetvirgin.net^
 ||wetvirgins.com^
 ||wetvr.com^
@@ -120485,7 +120642,6 @@
 ||whisra.com^
 ||whitebitchs.com^
 ||whitecamgirls.com^
-||whitecasse.com^
 ||whitecatchel.ru^
 ||whitecockatoohotel.com.au^
 ||whitecocksupreme.com^
@@ -120653,7 +120809,6 @@
 ||wifefuckingboy.com^
 ||wifefuckings.com^
 ||wifefuckpics.com^
-||wifegf.com^
 ||wifegoblack.com^
 ||wifegoeswild.com^
 ||wifeguns.com^
@@ -121046,6 +121201,7 @@
 ||wonder7.com^
 ||wonderasian.com^
 ||wonderchopchicago.com^
+||wonderfulbreast.com^
 ||wonderfuldogsexpress.com^
 ||wonderfullook.top^
 ||wonderhandsbygladys.com^
@@ -121308,6 +121464,7 @@
 ||wtfuq.net^
 ||wtlx.buzz^
 ||wts.sexrouter.net^
+||wtyg.org^
 ||wuboyz.com^
 ||wuchte.com^
 ||wudpic.com^
@@ -121459,7 +121616,6 @@
 ||www.7porntube.com^
 ||www.7xxxsexmovies.com^
 ||www.7xxxvideos.com^
-||www.a-shemaletube.com^
 ||www.aa-club.com.cn^
 ||www.abby-winters.net^
 ||www.abestporno.com^
@@ -121569,7 +121725,6 @@
 ||www.av-hibino.com^
 ||www.av-karma.com^
 ||www.av-th.net^
-||www.avgle.org^
 ||www.avngel.com^
 ||www.avs-video.com^
 ||www.awesomepornpics.com^
@@ -122030,6 +122185,7 @@
 ||www.h-moe.com^
 ||www.h0230.com^
 ||www.h0874.com^
+||www.h4610.com^
 ||www.haarige-fotzen-pornos.com^
 ||www.haarigemuschiporno.com^
 ||www.hackerpornfest.com^
@@ -122512,7 +122668,6 @@
 ||www.pornmail.com^
 ||www.pornmatureclips.com^
 ||www.pornmehd.com^
-||www.pornmov.net^
 ||www.pornmoviegallery.com^
 ||www.pornmovies.ninja^
 ||www.pornmoviescave.com^
@@ -122970,7 +123125,6 @@
 ||www.topporn.mobi^
 ||www.topszexvideok.hu^
 ||www.toptitsporn.com^
-||www.topxxxlist.net^
 ||www.town-net.jp^
 ||www.toxxxy.com^
 ||www.tradepornlist.com^
@@ -123205,6 +123359,7 @@
 ||www.xxvideo.fun^
 ||www.xxvideos.casa^
 ||www.xxx^
+||www.xxx-3d.com^
 ||www.xxx-comics.pro^
 ||www.xxx-desi.com^
 ||www.xxx-free.yachts^
@@ -123439,6 +123594,7 @@
 ||wwwsex.fans^
 ||wwwsex.name^
 ||wwwsex.xyz^
+||wwwsexstories.com^
 ||wwwsexvideo.cc^
 ||wwwsexvideo.org^
 ||wwwsexvideos.fans^
@@ -123660,6 +123816,7 @@
 ||x6camsy.com^
 ||x6dh.com^
 ||x7324.com^
+||x7h.org^
 ||x81.cc^
 ||x82.cc^
 ||x87.cc^
@@ -123894,7 +124051,6 @@
 ||xchina.tube^
 ||xchina001.ink^
 ||xchina001.online^
-||xchina01.com^
 ||xchinesegayporn.com^
 ||xchinesehd.com^
 ||xchineseporn.com^
@@ -124145,7 +124301,6 @@
 ||xgaylist.com^
 ||xgays.net^
 ||xgays.org^
-||xgays.pro^
 ||xgaysworld.net^
 ||xgaytube.com^
 ||xgaytube.tv^
@@ -124252,6 +124407,7 @@
 ||xhamster.estate^
 ||xhamster.fitness^
 ||xhamster.fm^
+||xhamster.fr^
 ||xhamster.gold^
 ||xhamster.hair^
 ||xhamster.help^
@@ -124657,12 +124813,12 @@
 ||xiantao.cc^
 ||xiaobaihf.com^
 ||xiaocaoav.com^
-||xiaohkms.cyou^
 ||xiaohuangshu.me^
 ||xiaohuangtong.cn^
 ||xiaohuangya824.xyz^
 ||xiaojizy.live^
 ||xiaolan1.com^
+||xiaoliyu.shop^
 ||xiaommm.top^
 ||xiaoou.tv^
 ||xiaoshuohai.com^
@@ -124700,7 +124856,6 @@
 ||xingnanwang.cn^
 ||xingse71.cc^
 ||xinindia.com^
-||xinjinfx.com.cn^
 ||xinlingw.cc^
 ||xinmeitulu.com^
 ||xinmiaobige.net^
@@ -125458,7 +125613,6 @@
 ||xnxx.moda^
 ||xnxx.monster^
 ||xnxx.motorcycles^
-||xnxx.movie^
 ||xnxx.net^
 ||xnxx.news^
 ||xnxx.now^
@@ -125644,6 +125798,7 @@
 ||xnxxdesitape.com^
 ||xnxxdeutsch.net^
 ||xnxxdev.dev^
+||xnxxdev.org^
 ||xnxxdev.pro^
 ||xnxxdump.com^
 ||xnxxes.live^
@@ -125941,6 +126096,7 @@
 ||xnxxx.space^
 ||xnxxx.su^
 ||xnxxx.tech^
+||xnxxx.today^
 ||xnxxx.top^
 ||xnxxx.win^
 ||xnxxx.work^
@@ -126105,7 +126261,6 @@
 ||xpervmom.com^
 ||xpervs.com^
 ||xpetitetime.com^
-||xpframe.cn^
 ||xpharmatherapeutics.com^
 ||xphimsex.blog^
 ||xphimsex.me^
@@ -126209,7 +126364,6 @@
 ||xporno-ru.org^
 ||xporno-video.com^
 ||xporno.blog^
-||xporno.cfd^
 ||xporno.com.ar^
 ||xporno.fun^
 ||xporno.gratis^
@@ -126219,6 +126373,7 @@
 ||xporno.online^
 ||xporno.pl^
 ||xporno.pt^
+||xporno.site^
 ||xporno.space^
 ||xporno.su^
 ||xporno.top^
@@ -126461,7 +126616,6 @@
 ||xtoplist.com^
 ||xtoplists.com^
 ||xtorjack.com^
-||xtorjackcom.click^
 ||xtorrent.net^
 ||xtorso.com^
 ||xtoys.app^
@@ -126717,6 +126871,7 @@
 ||xvideos-zoo.com^
 ||xvideos.app.br^
 ||xvideos.art.br^
+||xvideos.beer^
 ||xvideos.biz^
 ||xvideos.blog^
 ||xvideos.blog.br^
@@ -126805,6 +126960,7 @@
 ||xvideos10.ru^
 ||xvideos11.net^
 ||xvideos123.org^
+||xvideos15.com^
 ||xvideos18.blog.br^
 ||xvideos18.com.br^
 ||xvideos18.mobi^
@@ -127061,6 +127217,7 @@
 ||xvideoz.win^
 ||xvideoz.yachts^
 ||xvideoz.zone^
+||xvideoze.com^
 ||xvidexa.com^
 ||xvidgay.click^
 ||xvidgay.com^
@@ -127456,7 +127613,6 @@
 ||xxx-18-teen.com^
 ||xxx-18-video.com^
 ||xxx-3-videos.com^
-||xxx-3d.com^
 ||xxx-3d.ru^
 ||xxx-4.com^
 ||xxx-4k.ru^
@@ -127574,7 +127730,6 @@
 ||xxx-loft.com^
 ||xxx-magic.com^
 ||xxx-man.com^
-||xxx-manga.com^
 ||xxx-maturepics.com^
 ||xxx-milf.net^
 ||xxx-mkv.xyz^
@@ -127713,6 +127868,7 @@
 ||xxx-videos.me^
 ||xxx-videos.name^
 ||xxx-videos.one^
+||xxx-videos.org^
 ||xxx-videos.rodeo^
 ||xxx-videos.su^
 ||xxx-videos.top^
@@ -127855,7 +128011,6 @@
 ||xxx8899.buzz^
 ||xxx8899.com^
 ||xxx8k.net^
-||xxx8kvideos.com^
 ||xxx99porn.com^
 ||xxxa.com^
 ||xxxa.net^
@@ -127899,6 +128054,7 @@
 ||xxxaqua.com^
 ||xxxarab.casa^
 ||xxxarabgirls.com^
+||xxxarabic.com^
 ||xxxarabsex.to^
 ||xxxarabtube.com^
 ||xxxarchive.xyz^
@@ -128202,6 +128358,7 @@
 ||xxxdesisex.pro^
 ||xxxdesisexvideos.com^
 ||xxxdesitube.mobi^
+||xxxdesitube2.com^
 ||xxxdesixxx.com^
 ||xxxdesiz.com^
 ||xxxdessert.com^
@@ -128258,6 +128415,7 @@
 ||xxxfamily.fun^
 ||xxxfans.club^
 ||xxxfans.to^
+||xxxfans.top^
 ||xxxfans.tube^
 ||xxxfantasyland.com^
 ||xxxfap.cc^
@@ -128794,7 +128952,6 @@
 ||xxxmom.name^
 ||xxxmom.net^
 ||xxxmom.pro^
-||xxxmom.site^
 ||xxxmom.su^
 ||xxxmom.tube^
 ||xxxmom.tv^
@@ -128939,6 +129096,7 @@
 ||xxxneoncity.com^
 ||xxxneonplanet.com^
 ||xxxner.com^
+||xxxneverseen.com^
 ||xxxnew.sexy^
 ||xxxnhatban.com^
 ||xxxnhatban.cyou^
@@ -129204,6 +129362,7 @@
 ||xxxpornvideos.online^
 ||xxxpornvideos.su^
 ||xxxpornway.com^
+||xxxpornx.com.es^
 ||xxxpornxvideos.com^
 ||xxxpornxxx.blog.hu^
 ||xxxpornxxx.net^
@@ -129548,7 +129707,6 @@
 ||xxxtube-fap.com^
 ||xxxtube-fun.com^
 ||xxxtube-hit.com^
-||xxxtube-hot.com^
 ||xxxtube-hq.com^
 ||xxxtube-japan.com^
 ||xxxtube-key.com^
@@ -129620,6 +129778,7 @@
 ||xxxtubegate.com^
 ||xxxtubegf.com^
 ||xxxtubegist.com^
+||xxxtubegoal.com^
 ||xxxtubeguru.com^
 ||xxxtubehq.com^
 ||xxxtubehub.com^
@@ -129647,6 +129806,7 @@
 ||xxxtuberec.com^
 ||xxxtubered.com^
 ||xxxtubereview.com^
+||xxxtubereward.com^
 ||xxxtuberise.com^
 ||xxxtubes.biz^
 ||xxxtubes.click^
@@ -129665,9 +129825,7 @@
 ||xxxtubestar.com^
 ||xxxtubestars.com^
 ||xxxtubestock.com^
-||xxxtubestream.com^
 ||xxxtubesum.com^
-||xxxtubesunlimited.com^
 ||xxxtubeteens.com^
 ||xxxtubethrill.com^
 ||xxxtubevideo.net^
@@ -129675,6 +129833,7 @@
 ||xxxtubevideos.eu^
 ||xxxtubevideos.net^
 ||xxxtubeview.com^
+||xxxtubevista.com^
 ||xxxtubewiki.com^
 ||xxxtubex.info^
 ||xxxtubexo.com^
@@ -129821,6 +129980,7 @@
 ||xxxvideos-bunch.com^
 ||xxxvideos-club.com^
 ||xxxvideos-dot.com^
+||xxxvideos-dump.com^
 ||xxxvideos-gate.com^
 ||xxxvideos-gay.com^
 ||xxxvideos-hide.com^
@@ -129833,6 +129993,7 @@
 ||xxxvideos-pass.com^
 ||xxxvideos-point.com^
 ||xxxvideos-porn.icu^
+||xxxvideos-run.com^
 ||xxxvideos-scape.com^
 ||xxxvideos-sex.com^
 ||xxxvideos-side.com^
@@ -130096,7 +130257,6 @@
 ||xxxxxl19dhexxxxxl20dqubiebai7n.asia^
 ||xxxxxx.gay^
 ||xxxxxx.hu^
-||xxxxxx.jp^
 ||xxxxxx.name^
 ||xxxxxx.pl^
 ||xxxxxx.world^
@@ -130258,7 +130418,6 @@
 ||yaeby.org^
 ||yaeby.pro^
 ||yaeby.work^
-||yaebymob.com^
 ||yagahentai.com^
 ||yagaisex.com^
 ||yailinbeauty.com^
@@ -130402,7 +130561,6 @@
 ||ydhw.lol^
 ||ydmon22.com^
 ||yeabunny.com^
-||yeahtube.net^
 ||yeapornpls.com^
 ||year2100.eu^
 ||yeaxxx.com^
@@ -130634,7 +130792,6 @@
 ||ymature.com^
 ||ymd738.com^
 ||ymgal.games^
-||ymjh0n6gg0o3.xyz^
 ||ymk.us^
 ||ymlp111.net^
 ||ymlporn.com^
@@ -130713,6 +130870,7 @@
 ||yolili.top^
 ||yolivecams.com^
 ||yollo.ai^
+||yolo.tech^
 ||yolopussy.com^
 ||yoloselfie.com^
 ||yolove.top^
@@ -130795,10 +130953,12 @@
 ||youhdporno.com^
 ||youhentai.org^
 ||youho.com^
-||youjavporn.com^
 ||youjianwangluo.com^
 ||youjiz.world^
+||youjizz-china.com^
+||youjizz-japanese.com^
 ||youjizz-pornos.biz^
+||youjizz-vidz.com^
 ||youjizz.best^
 ||youjizz.bond^
 ||youjizz.casa^
@@ -130833,7 +130993,6 @@
 ||youjizztube.me^
 ||youjizzz.club^
 ||youknowmomlovesmefirst.com^
-||youku-tube.space^
 ||youleaked.com^
 ||youlikeboys.com^
 ||youlovejack.com^
@@ -131388,7 +131547,6 @@
 ||yourgaylover.com^
 ||yourgirl.org^
 ||yourgonnajizz.com^
-||yourgoonspace.com^
 ||yourgrannyporn.com^
 ||yourhandjob.com^
 ||yourhentaipics.com^
@@ -131527,7 +131685,6 @@
 ||yozgatescort.net^
 ||yozgatescortbayanlar.com^
 ||yozgatescortgo.com^
-||yozgatescorthot2.com^
 ||yozgatescorts.com^
 ||yphdt.com^
 ||yphimsex.cc^
@@ -131586,7 +131743,6 @@
 ||yufap.com^
 ||yufengfeiye.cn^
 ||yugaladating.com^
-||yugioh-hentai.net^
 ||yugkkyy.com^
 ||yuhuage007.xyz^
 ||yuira.jp^
@@ -132002,6 +132158,7 @@
 ||zirakpurescortservice.in^
 ||zishy.com^
 ||zishynow.com^
+||zisisex.com^
 ||zitz.ru^
 ||zivafeyxxx.com^
 ||ziyaasen.com^
@@ -132013,7 +132170,6 @@
 ||zizki.com^
 ||zizporno.cc^
 ||zj-rj.com^
-||zj0760.com^
 ||zjaxyb.cn^
 ||zjcy2021.com^
 ||zjgsyds.cn^
@@ -132083,7 +132239,6 @@
 ||zona-masajes.com^
 ||zona-xxx.ru^
 ||zona.co.il^
-||zona.com.br^
 ||zonadivas.mx^
 ||zonadosexo.com^
 ||zonagayhot.com^
@@ -132134,7 +132289,6 @@
 ||zoo4all.top^
 ||zooanimalporn.club^
 ||zooanimalporn.life^
-||zooanimalpornsex.cool^
 ||zooanimalsex.top^
 ||zooanimalsexporn.com^
 ||zoobeeg.net^
@@ -132418,7 +132572,6 @@
 ||zzerotik.com^
 ||zzgays.click^
 ||zzgays.com^
-||zzgayscom.lol^
 ||zzhentai.com^
 ||zzitube.com^
 ||zzjj.live^
